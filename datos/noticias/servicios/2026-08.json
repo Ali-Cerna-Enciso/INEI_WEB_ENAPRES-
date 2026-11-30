@@ -1,6 +1,6 @@
 {
   "mes": "2026-08",
-  "actualizado": "2026-11-29 17:13",
+  "actualizado": "2026-11-29 21:54",
   "items": [
     {
       "id": "bb9b57aa4ebf0c95",
@@ -4449,6 +4449,28 @@
       "agregado": "2026-11-29 17:13"
     },
     {
+      "id": "ec1764545ae1d28d",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ce55773574d059d3bb692fecc81a0&url=https%3a%2f%2fwww.iagua.es%2fnoticias%2fredaccion%2fperu-impulsa-17-proyectos-de-agua-y-saneamiento-por-us-5-700-millones&c=1187784902998694764&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ce55773574d059d3bb692fecc81a0&url=https%3A%2F%2Fwww.iagua.es%2Fnoticias%2Fredaccion%2Fperu-impulsa-17-proyectos-de-agua-y-saneamiento-por-us-5-700-millones&c=1187784902998694764&mkt=es-us",
+      "titulo": "Perú impulsa 17 proyectos de agua y saneamiento por US$ 5.700 millones",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-08-31",
+      "fecha_hecho": null,
+      "snippet": "La Agencia de Promoción de la Inversión Privada (PROINVERSIÓN), entidad adscrita al Ministerio de Economía y Finanzas de Perú, promueve una cartera de 17 proyectos de agua y saneamiento con una ...",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:\"agua y saneamiento\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-11-29 21:54"
+    },
+    {
       "id": "8b29e2d63381b7f4",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVjlaYmtXQTZXWXJKbE03dDc4cU5MczludnZrMDZpUk9UYXZWVlA4Z2hCUmpZY21HbGtQVHpxTFh5NktLRVY0M2p1VHdxWUF5UjhEZkZQZ09JYkpHTFBHZ3VWbWM5R2xKZFdWTnpvVzVuWTZBckRpYzNlQ0xDUmt2ZkpHbncxT1hUc3FoNGtkbVkxSktiOUpMak9uSHhSVEJIRm9jcnVxcG9kWU9peVVYd3piRktTelNWd19hd0RXUk9sSnhlTHp6S3NNaXVMbFZxMHRGM0N2aHhGNUE?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVjlaYmtXQTZXWXJKbE03dDc4cU5MczludnZrMDZpUk9UYXZWVlA4Z2hCUmpZY21HbGtQVHpxTFh5NktLRVY0M2p1VHdxWUF5UjhEZkZQZ09JYkpHTFBHZ3VWbWM5R2xKZFdWTnpvVzVuWTZBckRpYzNlQ0xDUmt2ZkpHbncxT1hUc3FoNGtkbVkxSktiOUpMak9uSHhSVEJIRm9jcnVxcG9kWU9peVVYd3piRktTelNWd19hd0RXUk9sSnhlTHp6S3NNaXVMbFZxMHRGM0N2aHhGNUE",
@@ -4517,6 +4539,31 @@
       "agregado": "2026-09-18 12:32",
       "tipo_fuente": "Noticias/reportes",
       "descartar": false
+    },
+    {
+      "id": "98ac0b1592a4fa26",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ce54505c04136b9bffb7ceb82eea1&url=https%3a%2f%2fwww.infobae.com%2fperu%2f2026%2f08%2f31%2fsedapal-que-pasaria-con-el-agua-de-lima-ante-un-terremoto-informe-revela-el-35-de-las-tuberias-de-lima-ya-supero-su-vida-util-y-colectores-con-hasta-100-anos%2f&c=18091781949273981706&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ce54505c04136b9bffb7ceb82eea1&url=https%3A%2F%2Fwww.infobae.com%2Fperu%2F2026%2F08%2F31%2Fsedapal-que-pasaria-con-el-agua-de-lima-ante-un-terremoto-informe-revela-el-35-de-las-tuberias-de-lima-ya-supero-su-vida-util-y-colectores-con-hasta-100-anos%2F&c=18091781949273981706&mkt=es-us",
+      "titulo": "Sedapal: ¿Qué pasaría con el agua de Lima ante un terremoto? el 35% de las tuberías de Lima ya superó su vida útil y colectores con hasta 100 años",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-08-30",
+      "fecha_hecho": null,
+      "snippet": "Reportaje de Punto Final puso bajo la lupa un informe de transferencia de Sedapal, donde se detallan problemas de antigüedad, deterioro y capacidad en puntos clave del sistema de agua y alcantarillado ...",
+      "temas": [
+        "Agua por red pública",
+        "Alcantarillado"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 4,
+      "query": "bing:Sedapal",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-11-29 21:54"
     },
     {
       "id": "2c9f1dfcfd6d73af",
@@ -20482,6 +20529,28 @@
       "agregado": "2026-11-29 17:13"
     },
     {
+      "id": "3e400dbe205adf4b",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ce549def94b458b595622b7a2dac3&url=https%3a%2f%2fwww.infobae.com%2fvideo%2factualidad%2fasi-se-vivio-el-apagon-en-la-rambla-san-borja%2fa9eveaVn%2f&c=18107217371874696151&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ce549def94b458b595622b7a2dac3&url=https%3A%2F%2Fwww.infobae.com%2Fvideo%2Factualidad%2Fasi-se-vivio-el-apagon-en-la-rambla-san-borja%2Fa9eveaVn%2F&c=18107217371874696151&mkt=es-us",
+      "titulo": "Así se vivió el apagón en La Rambla San Borja",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-08-12",
+      "fecha_hecho": null,
+      "snippet": "Según constató Infobae Perú, el corte de energía se produjo de forma inesperada mientras se proyectaba la película Spiderman: A Brand New Day. (Crédito: Infobae Perú) Actualidad 2:01 Min Actualidad 31 ...",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:apagón Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-11-29 21:54"
+    },
+    {
       "id": "d339a850e4333ad2",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOaEUwODRBMDEteEJXZXlSSm0xNGlWRUpjcVdhRVZtSGRXVWM5aHBNdGEzV3NvWmFyRkt2amt0ZGdYU1BQZ0hEbElfWW83S3l4QlNyTjJSMXZ5S2pKTFRKMzhPbXBJd3VORldaVGM2a3pwTnVPZmlEMzJ0X1pnNW8wZUtxY21BT1p6cTRXMkhEdVdaVGQybGllTHpjazVHSzBFMjU0STNscnN0R0F2c1QzQUpMQnk0dkZzNElHYTJxd0hneHFMMGtIRmFQYmZYV3RqcmhqdU1Cd1BPOE81NGdSdWlIWHMtOVE0Mm5DVGFuNFhJdW9vbXFTMXB4WHA?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOaEUwODRBMDEteEJXZXlSSm0xNGlWRUpjcVdhRVZtSGRXVWM5aHBNdGEzV3NvWmFyRkt2amt0ZGdYU1BQZ0hEbElfWW83S3l4QlNyTjJSMXZ5S2pKTFRKMzhPbXBJd3VORldaVGM2a3pwTnVPZmlEMzJ0X1pnNW8wZUtxY21BT1p6cTRXMkhEdVdaVGQybGllTHpjazVHSzBFMjU0STNscnN0R0F2c1QzQUpMQnk0dkZzNElHYTJxd0hneHFMMGtIRmFQYmZYV3RqcmhqdU1Cd1BPOE81NGdSdWlIWHMtOVE0Mm5DVGFuNFhJdW9vbXFTMXB4WHA",
@@ -22353,5 +22422,5 @@
       "descartar": false
     }
   ],
-  "n": 979
+  "n": 982
 }
