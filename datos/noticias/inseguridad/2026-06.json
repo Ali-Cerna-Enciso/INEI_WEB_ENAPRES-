@@ -1,6 +1,6 @@
 {
   "mes": "2026-06",
-  "actualizado": "2026-12-01 18:23",
+  "actualizado": "2026-12-02 06:04",
   "items": [
     {
       "id": "26d94905d70f5f18",
@@ -7758,6 +7758,31 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-01 18:23"
+    },
+    {
+      "id": "527ba74ea87f6302",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ffb2b777e41a192dbd82fe03bfe1c&url=https%3a%2f%2fwww.msn.com%2fes-es%2fnoticias%2fespana%2fla-fiscal%25C3%25ADa-de-per%25C3%25BA-pide-35-a%25C3%25B1os-de-c%25C3%25A1rcel-por-secuestro-y-extorsi%25C3%25B3n-para-alias-el-monstruo%2far-AA25vpEr&c=1769700965695595391&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ffb2b777e41a192dbd82fe03bfe1c&url=https%3A%2F%2Fwww.msn.com%2Fes-es%2Fnoticias%2Fespana%2Fla-fiscal%25C3%25ADa-de-per%25C3%25BA-pide-35-a%25C3%25B1os-de-c%25C3%25A1rcel-por-secuestro-y-extorsi%25C3%25B3n-para-alias-el-monstruo%2Far-AA25vpEr&c=1769700965695595391&mkt=es-us",
+      "titulo": "La Fiscalía de Perú pide 35 años de cárcel por secuestro y extorsión para alias 'El Monstruo'",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-06-12",
+      "fecha_hecho": null,
+      "snippet": "El fiscal provincial de Condevilla Porfirio Capcha así lo ha pedido al considerar que el también conocido con el alias de 'El Monstruo' lideró el secuestro de los empresarios Erick Trujillo y César ...",
+      "temas": [
+        "Extorsión",
+        "Secuestro"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Trujillo"
+      ],
+      "score": 5,
+      "query": "bing:secuestro Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 06:04"
     },
     {
       "id": "ff8c37d5956cf0e1",
@@ -21845,5 +21870,5 @@
       "descartar": false
     }
   ],
-  "n": 956
+  "n": 957
 }

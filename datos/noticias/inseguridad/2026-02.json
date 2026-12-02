@@ -1,6 +1,6 @@
 {
   "mes": "2026-02",
-  "actualizado": "2026-12-01 18:23",
+  "actualizado": "2026-12-02 06:04",
   "items": [
     {
       "id": "08be74dba74aeb1c",
@@ -1808,6 +1808,31 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-01 18:23"
+    },
+    {
+      "id": "ddd7a2a61c1bdf08",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ffb493b5c47ee8fc640177cd46e5e&url=https%3a%2f%2flarepublica.pe%2fsociedad%2f2026%2f02%2f20%2ftrujillo-detienen-a-presunto-sicario-de-los-pulpos-vinculado-a-cinco-homicidios-1226120&c=15110191892355802195&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ffb493b5c47ee8fc640177cd46e5e&url=https%3A%2F%2Flarepublica.pe%2Fsociedad%2F2026%2F02%2F20%2Ftrujillo-detienen-a-presunto-sicario-de-los-pulpos-vinculado-a-cinco-homicidios-1226120&c=15110191892355802195&mkt=es-us",
+      "titulo": "Trujillo: detienen a presunto sicario de Los Pulpos vinculado a cinco homicidios",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-02-20",
+      "fecha_hecho": null,
+      "snippet": "El jefe de la Región Policial La Libertad, general PNP Franco Moreno Panta, confirmó la captura de quien sería el principal sicario de la organización criminal Los Pulpos. Se trata de Criollo Molina ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Trujillo",
+        "La Libertad"
+      ],
+      "score": 3,
+      "query": "bing:\"Los Pulpos\" Trujillo",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 06:04"
     },
     {
       "id": "c797354d6150c1f1",
@@ -12701,6 +12726,28 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-01 18:23"
+    },
+    {
+      "id": "bea69b20d5470276",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ffb34364f4901aae931012f9c43ba&url=https%3a%2f%2fwww.lanacion.cl%2fen-peru-cayo-venezolano-buscado-por-un-homicidio-cometido-en-quilicura%2f&c=2052008588322152914&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ffb34364f4901aae931012f9c43ba&url=https%3A%2F%2Fwww.lanacion.cl%2Fen-peru-cayo-venezolano-buscado-por-un-homicidio-cometido-en-quilicura%2F&c=2052008588322152914&mkt=es-us",
+      "titulo": "En Perú cayó venezolano buscado por un homicidio cometido en Quilicura",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-02-10",
+      "fecha_hecho": null,
+      "snippet": "La Policía Nacional de Perú logró la detención de un hombre de nacionalidad venezolana, de 31 años, buscado por el delito de Homicidio con arma cortante un ciudadano chileno, de 36 años, en la Región ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:homicidio Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 06:04"
     },
     {
       "id": "513fc4b6a14f12a3",
@@ -28952,5 +28999,5 @@
       "descartar": false
     }
   ],
-  "n": 1219
+  "n": 1221
 }
