@@ -1,6 +1,6 @@
 {
   "mes": "2026-11",
-  "actualizado": "2026-12-02 11:57",
+  "actualizado": "2026-12-02 23:30",
   "items": [
     {
       "id": "e6417e4a95d6e148",
@@ -306,6 +306,30 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-02 08:08"
+    },
+    {
+      "id": "7627ef72d395e504",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f066ec414d1e8a557009a1e5128b&url=https%3a%2f%2frpp.pe%2fperu%2fla-libertad%2ftrujillo-incluyen-en-programa-de-recompensas-a-presunto-lugarteniente-de-los-pulpos-noticia-1720624&c=10665977783878931208&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f066ec414d1e8a557009a1e5128b&url=https%3A%2F%2Frpp.pe%2Fperu%2Fla-libertad%2Ftrujillo-incluyen-en-programa-de-recompensas-a-presunto-lugarteniente-de-los-pulpos-noticia-1720624&c=10665977783878931208&mkt=es-us",
+      "titulo": "Trujillo: Incluyen en Programa de Recompensas a presunto lugarteniente de ‘Los Pulpos’",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-30",
+      "fecha_hecho": null,
+      "snippet": "Cruz Basilio aparece en la plataforma del Ministerio del Interior y es sindicado por el presunto delito de extorsión en la ciudad de Trujillo.",
+      "temas": [
+        "Extorsión"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Trujillo"
+      ],
+      "score": 2,
+      "query": "bing:\"Los Pulpos\" Trujillo",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 23:30"
     },
     {
       "id": "2b3d96f48582d5ca",
@@ -915,6 +939,31 @@
       "agregado": "2026-11-30 21:21"
     },
     {
+      "id": "a9929ddb96b065d5",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS1BPb2NvVFBSUVN3UmE3SGpiYlozLTVUSEt0MWMySjFNaDJuUzNZd193QzhNY0g4WTJqaUM5Sl9yaUx5ODB3TTJYYXNoeUJjdzdLZ3E2Z05ER2Rja0lwaENtU1hqSVJoZk9mSkxkakE5N0VucDhjcXMta0pidDF4NE5fajNPTGJUWnBLa0I4LVAyMk5CRVdRVXp0bFBtTjVaNDlXR1llcl9QaWxYLVFTLUt6ZW8wcHNOT0JramloYVI3ZlltekY0R2VZeEcwd3VoNEtnWlhfVTNIa1BmM0lHUTZR0gHnAUFVX3lxTE8xVDBnMDNMYUhGTndoeHBqRzJxRWNJZy1VaE4tWDVFZHlWMVlzXy1VMjdYX0sxOU5wT1NKSXNqS3RUbjNrYXdTakVwUEZ5NmtrYWY3S201LVgtanVLSGIzR0IxSEEwWGEzUEZ6a3JOYVZrbk91cW1HejR3UUxCd3ppeU9zRkR2a05mTUxDX3A3RTFyaHJoa1FrLXRILXdFNkJKQmJTeHl4QWhvWE5mWjhVX3pzaEV1dnJ5V2FBTUpNQ1hZamJnWVQtQXhJVWd1RjVHVXNVV01yZERkSUFwTk1FczhjOG9tTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS1BPb2NvVFBSUVN3UmE3SGpiYlozLTVUSEt0MWMySjFNaDJuUzNZd193QzhNY0g4WTJqaUM5Sl9yaUx5ODB3TTJYYXNoeUJjdzdLZ3E2Z05ER2Rja0lwaENtU1hqSVJoZk9mSkxkakE5N0VucDhjcXMta0pidDF4NE5fajNPTGJUWnBLa0I4LVAyMk5CRVdRVXp0bFBtTjVaNDlXR1llcl9QaWxYLVFTLUt6ZW8wcHNOT0JramloYVI3ZlltekY0R2VZeEcwd3VoNEtnWlhfVTNIa1BmM0lHUTZR0gHnAUFVX3lxTE8xVDBnMDNMYUhGTndoeHBqRzJxRWNJZy1VaE4tWDVFZHlWMVlzXy1VMjdYX0sxOU5wT1NKSXNqS3RUbjNrYXdTakVwUEZ5NmtrYWY3S201LVgtanVLSGIzR0IxSEEwWGEzUEZ6a3JOYVZrbk91cW1HejR3UUxCd3ppeU9zRkR2a05mTUxDX3A3RTFyaHJoa1FrLXRILXdFNkJKQmJTeHl4QWhvWE5mWjhVX3pzaEV1dnJ5V2FBTUpNQ1hZamJnWVQtQXhJVWd1RjVHVXNVV01yZERkSUFwTk1FczhjOG9tTQ",
+      "titulo": "La Libertad: detienen a policía y dos sujetos más por presunta extorsión a comerciante en Trujillo - La República",
+      "fuente": "La República",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-11-30",
+      "fecha_hecho": null,
+      "snippet": "La Libertad: detienen a policía y dos sujetos más por presunta extorsión a comerciante en Trujillo La República",
+      "temas": [
+        "Extorsión"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Trujillo",
+        "La Libertad"
+      ],
+      "score": 3,
+      "query": "extorsión Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 23:29"
+    },
+    {
       "id": "4bff4b218e2af7f8",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f56ec908746a394aced7b61186309&url=https%3a%2f%2fwww.infobae.com%2fperu%2f2026%2f12%2f01%2fla-libertad-nuevo-cabecilla-de-los-pulpos-es-incluido-en-el-programa-de-recompensas-del-mininter%2f&c=4896873557698192154&mkt=es-us",
       "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f56ec908746a394aced7b61186309&url=https%3A%2F%2Fwww.infobae.com%2Fperu%2F2026%2F12%2F01%2Fla-libertad-nuevo-cabecilla-de-los-pulpos-es-incluido-en-el-programa-de-recompensas-del-mininter%2F&c=4896873557698192154&mkt=es-us",
@@ -985,6 +1034,30 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-02 08:08"
+    },
+    {
+      "id": "2c37a666c579059e",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f066ec414d1e8a557009a1e5128b&url=https%3a%2f%2fwww.infobae.com%2fperu%2f2026%2f12%2f01%2fla-libertad-nuevo-cabecilla-de-los-pulpos-es-incluido-en-el-programa-de-recompensas-del-mininter%2f&c=4896873557698192154&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f066ec414d1e8a557009a1e5128b&url=https%3A%2F%2Fwww.infobae.com%2Fperu%2F2026%2F12%2F01%2Fla-libertad-nuevo-cabecilla-de-los-pulpos-es-incluido-en-el-programa-de-recompensas-del-mininter%2F&c=4896873557698192154&mkt=es-us",
+      "titulo": "La Libertad: Nuevo cabecilla de Los Pulpos es incluido en el programa de recompensas del Mininter",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-30",
+      "fecha_hecho": null,
+      "snippet": "El Ministerio del Interior ofrece S/ 50 mil a cualquier persona que pueda ofrecer información que lleve a la captura de Óscar Cruz Basilio, primo de ‘Jhonsson Pulpo’ y quien sería el nuevo líder de la ...",
+      "temas": [
+        "Asalto a mano armada"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "La Libertad"
+      ],
+      "score": 2,
+      "query": "bing:\"Los Pulpos\" Trujillo",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 23:30"
     },
     {
       "id": "15a83345a3bc29af",
@@ -3216,6 +3289,28 @@
       "agregado": "2026-12-02 08:08"
     },
     {
+      "id": "1680ddbdf819f9a3",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f066ec414d1e8a557009a1e5128b&url=https%3a%2f%2fperu21.pe%2fmundo%2fhorror-en-chile-hallan-tres-cadaveres-y-restos-humanos-en-presunta-casa-de-torturas-de-los-pulpos%2f&c=3813600932031667727&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f066ec414d1e8a557009a1e5128b&url=https%3A%2F%2Fperu21.pe%2Fmundo%2Fhorror-en-chile-hallan-tres-cadaveres-y-restos-humanos-en-presunta-casa-de-torturas-de-los-pulpos%2F&c=3813600932031667727&mkt=es-us",
+      "titulo": "Horror en Chile: hallan tres cadáveres y restos humanos en presunta casa de torturas de Los Pulpos",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-29",
+      "fecha_hecho": null,
+      "snippet": "La organización criminal de origen trujillano habría utilizado una casona en Santiago como centro de secuestro y tortura. La Policía chilena no descarta encontrar más víctimas.",
+      "temas": [
+        "Secuestro"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 2,
+      "query": "bing:\"Los Pulpos\" Trujillo",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 23:30"
+    },
+    {
       "id": "bdf2fc20a30f5176",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e2f373c524dd197438ab88a094f4c&url=https%3a%2f%2fperu21.pe%2fmundo%2fhorror-en-chile-hallan-tres-cadaveres-y-restos-humanos-en-casa-de-torturas-de-los-pulpos%2f&c=1435510653872476688&mkt=es-us",
       "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e2f373c524dd197438ab88a094f4c&url=https%3A%2F%2Fperu21.pe%2Fmundo%2Fhorror-en-chile-hallan-tres-cadaveres-y-restos-humanos-en-casa-de-torturas-de-los-pulpos%2F&c=1435510653872476688&mkt=es-us",
@@ -3724,6 +3819,28 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-02 11:57"
+    },
+    {
+      "id": "856b5d554cf0f29d",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f055489f4c498b29ea94d2314b9e&url=https%3a%2f%2fwww.infobae.com%2fperu%2f2026%2f11%2f30%2festafa-con-ofertas-de-trabajo-en-la-mina-asi-enganaban-a-ingenieros-administradores-contadores-y-otros-profesionales%2f&c=16924775288953800067&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f055489f4c498b29ea94d2314b9e&url=https%3A%2F%2Fwww.infobae.com%2Fperu%2F2026%2F11%2F30%2Festafa-con-ofertas-de-trabajo-en-la-mina-asi-enganaban-a-ingenieros-administradores-contadores-y-otros-profesionales%2F&c=16924775288953800067&mkt=es-us",
+      "titulo": "Estafa con ofertas de trabajo en la mina: así engañaban a ingenieros, administradores, contadores y otros profesionales",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-29",
+      "fecha_hecho": null,
+      "snippet": "Las víctimas relatan cómo supuestas empresas del sector minero simulan procesos de contratación para cobrar matrículas y capacitaciones que nunca conducen a un empleo real ...",
+      "temas": [
+        "Estafa"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:estafa Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 23:30"
     },
     {
       "id": "d06451a34bb278c1",
@@ -8914,6 +9031,28 @@
       "agregado": "2026-12-02 11:57"
     },
     {
+      "id": "15c8b67a7edde16d",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f055489f4c498b29ea94d2314b9e&url=https%3a%2f%2felcomercio.pe%2ftecnologia%2fciberseguridad%2foferta-o-estafa-estos-son-algunos-consejos-para-identificar-los-principales-golpes-de-black-friday-estafa-internet-noticia%2f&c=17661096760608336152&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f055489f4c498b29ea94d2314b9e&url=https%3A%2F%2Felcomercio.pe%2Ftecnologia%2Fciberseguridad%2Foferta-o-estafa-estos-son-algunos-consejos-para-identificar-los-principales-golpes-de-black-friday-estafa-internet-noticia%2F&c=17661096760608336152&mkt=es-us",
+      "titulo": "¿Oferta o estafa? Estos son algunos consejos para identificar los principales golpes en Black Friday",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-26",
+      "fecha_hecho": null,
+      "snippet": "Especialista señala que se debe estar alerta a algunos puntos comunes claves de los engaños. Conoce las principales modalidades de estafas que usan ciberdelincuentes en esta temporada ...",
+      "temas": [
+        "Estafa"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:estafa Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 23:30"
+    },
+    {
       "id": "e2d2c2e7f1b60cde",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWUEzaHZaMFlzM1E4MkpvNGNlNjlvTUJPc0pVdGg5REFoQ3BoZ1VuTlFOTmRIR3ExdTJlOTlKYVJXTFRFNjRDbUd0cXJTMVY5RzNnaVU2ZHVNZi1ETDNTUFZfWmZFMUFXUTZ2RHE2Tkw2cHVSZV84QTBYV0pUZ0t2OFY0aW0wUlNiN0N5Q2VlV3JyeHpsZUVOZEhtTmc4LUk?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWUEzaHZaMFlzM1E4MkpvNGNlNjlvTUJPc0pVdGg5REFoQ3BoZ1VuTlFOTmRIR3ExdTJlOTlKYVJXTFRFNjRDbUd0cXJTMVY5RzNnaVU2ZHVNZi1ETDNTUFZfWmZFMUFXUTZ2RHE2Tkw2cHVSZV84QTBYV0pUZ0t2OFY0aW0wUlNiN0N5Q2VlV3JyeHpsZUVOZEhtTmc4LUk",
@@ -10034,6 +10173,28 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-02 11:57"
+    },
+    {
+      "id": "78603b63a4a005fc",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f0612c0b47d5ba14efdddfe98a38&url=https%3a%2f%2fwww.expreso.com.pe%2factualidad%2fterror-en-costa-verde-delincuentes-abren-fuego-con-armas-de-guerra-y-desatan-panico-en-subida-santa-rosa-callao-pnp-lingotes-de-oro-noticia%2f1335322%2f&c=16733244626387994998&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f0612c0b47d5ba14efdddfe98a38&url=https%3A%2F%2Fwww.expreso.com.pe%2Factualidad%2Fterror-en-costa-verde-delincuentes-abren-fuego-con-armas-de-guerra-y-desatan-panico-en-subida-santa-rosa-callao-pnp-lingotes-de-oro-noticia%2F1335322%2F&c=16733244626387994998&mkt=es-us",
+      "titulo": "Terror en Costa Verde: delincuentes abren fuego con armas de guerra y desatan pánico en subida Santa Rosa.",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-26",
+      "fecha_hecho": null,
+      "snippet": "Un violento asalto a mano armada con ráfaga de disparos alteró el tránsito matutino en la Costa Verde, a la altura del sector Santa Rosa.",
+      "temas": [
+        "Asalto a mano armada"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:\"mano armada\" Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 23:30"
     },
     {
       "id": "019a1e6d69b631cc",
@@ -11933,6 +12094,30 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-02 11:57"
+    },
+    {
+      "id": "2f3d4851a71bf97f",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f066ec414d1e8a557009a1e5128b&url=https%3a%2f%2fdiariocorreo.pe%2fedicion%2fla-libertad%2fmasacre-en-trujillo-tres-muertos-y-dos-heridos-en-ataque-de-sicarios-noticia%2f&c=13600584386353362698&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f066ec414d1e8a557009a1e5128b&url=https%3A%2F%2Fdiariocorreo.pe%2Fedicion%2Fla-libertad%2Fmasacre-en-trujillo-tres-muertos-y-dos-heridos-en-ataque-de-sicarios-noticia%2F&c=13600584386353362698&mkt=es-us",
+      "titulo": "Masacre en Trujillo: Dos muertos y tres heridos en ataque de sicarios",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-26",
+      "fecha_hecho": null,
+      "snippet": "Delincuentes irrumpieron en una vivienda y dispararon 23 balazos contra sus víctimas, que tomaban cerveza. Móvil del crimen sería una venganza entre “La Nueva Jauría” y “Los Pulpos” ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Trujillo"
+      ],
+      "score": 3,
+      "query": "bing:\"Los Pulpos\" Trujillo",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 23:30"
     },
     {
       "id": "f2831635dd8f0a02",
@@ -15707,6 +15892,30 @@
       "agregado": "2026-12-02 11:57"
     },
     {
+      "id": "1b9cda628353bd3b",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f04500c74cd5bebcea5d14d398ea&url=https%3a%2f%2fdiariolalibertad.com%2f2026%2f11%2f25%2ftrabajadoras-sexuales-protestan-en-peru-y-denuncian-que-cierres-de-locales-las-dejan-expuestas-a-extorsiones%2f&c=2668160562749322102&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f04500c74cd5bebcea5d14d398ea&url=https%3A%2F%2Fdiariolalibertad.com%2F2026%2F11%2F25%2Ftrabajadoras-sexuales-protestan-en-peru-y-denuncian-que-cierres-de-locales-las-dejan-expuestas-a-extorsiones%2F&c=2668160562749322102&mkt=es-us",
+      "titulo": "Trabajadoras sexuales protestan en Perú y denuncian que cierres de locales las dejan expuestas a extorsiones",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-25",
+      "fecha_hecho": null,
+      "snippet": "Decenas de trabajadoras sexuales se concentraron este miércoles frente al Congreso de Perú, en Lima, para reclamar garantías para ejercer su actividad y ...",
+      "temas": [
+        "Extorsión"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:extorsión Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 23:30"
+    },
+    {
       "id": "3ce02c7ed10abd6a",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0RyQ1JsSGdzVEZqS0RKTVBDa2dPU0w2V1BuVkw3eXBWa3R3ZTJMS3ZXTTA1b0V2XzNPajNvcFd1VWFmUUpLT2FGUl9WbF9HZHp5dWxlQnE2ZHo0bFh5M1psaHN4NC1BS21BQmE3VEJwTm50Rlpvc2JGejREQzZZU25EazhteFkyZGpqVDRKS1QzTDNld3BKUjJCOC1VTWJWbjI3R2dMZThsYVc1R0M1WmxvbE85Q1lmSlNKR2E3ZWY0bGZhWEE?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0RyQ1JsSGdzVEZqS0RKTVBDa2dPU0w2V1BuVkw3eXBWa3R3ZTJMS3ZXTTA1b0V2XzNPajNvcFd1VWFmUUpLT2FGUl9WbF9HZHp5dWxlQnE2ZHo0bFh5M1psaHN4NC1BS21BQmE3VEJwTm50Rlpvc2JGejREQzZZU25EazhteFkyZGpqVDRKS1QzTDNld3BKUjJCOC1VTWJWbjI3R2dMZThsYVc1R0M1WmxvbE85Q1lmSlNKR2E3ZWY0bGZhWEE",
@@ -17147,6 +17356,30 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-02 11:57"
+    },
+    {
+      "id": "3c10b060da41330c",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f054e1df44649e7fad8a5c2700f1&url=https%3a%2f%2fnoticiassin.com%2fmundo%2f2026%2f11%2f25%2fperu-suma-1-471-feminicidios-en-una-decada-con-lima-a-la-cabeza-2176919%2f&c=1410031009349803512&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f054e1df44649e7fad8a5c2700f1&url=https%3A%2F%2Fnoticiassin.com%2Fmundo%2F2026%2F11%2F25%2Fperu-suma-1-471-feminicidios-en-una-decada-con-lima-a-la-cabeza-2176919%2F&c=1410031009349803512&mkt=es-us",
+      "titulo": "Perú registra 1.471 feminicidios en la última década con una mayor incidencia en Lima",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-25",
+      "fecha_hecho": null,
+      "snippet": "Perú suma 1.471 feminicidios entre 2015 y 2025; Lima concentra 350 casos y en 2025 hubo 126 víctimas, según el INEI.",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:feminicidio Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 23:30"
     },
     {
       "id": "8fbeb1b860f47a7f",
@@ -19537,6 +19770,28 @@
       "agregado": "2026-12-02 11:57"
     },
     {
+      "id": "bb83ad0c2e48627e",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f054e1df44649e7fad8a5c2700f1&url=https%3a%2f%2flarepublica.pe%2fsociedad%2f2026%2f11%2f25%2fdos-de-cada-tres-victimas-de-feminicidio-en-peru-fueron-asesinadas-por-su-pareja-o-expareja-617900&c=398117894773884296&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f054e1df44649e7fad8a5c2700f1&url=https%3A%2F%2Flarepublica.pe%2Fsociedad%2F2026%2F11%2F25%2Fdos-de-cada-tres-victimas-de-feminicidio-en-peru-fueron-asesinadas-por-su-pareja-o-expareja-617900&c=398117894773884296&mkt=es-us",
+      "titulo": "Dos de cada tres víctimas de feminicidio en Perú fueron asesinadas por su pareja o expareja",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-25",
+      "fecha_hecho": null,
+      "snippet": "El INEI reportó 126 feminicidios durante 2025. En 84 casos, el presunto victimario era un hombre que mantenía o había mantenido una relación sentimental con la víctima.",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:feminicidio Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 23:30"
+    },
+    {
       "id": "2271d5b46c565ba7",
       "url": "https://elcomercio.pe/mundo/latinoamerica/toma-de-rehenes-en-exito-de-cartagena-colombia-en-vivo-hombres-armados-retienen-a-clientes-y-trabajadores-de-supermercado-abelardo-de-la-espriella-noticia/",
       "url_canon": "https://elcomercio.pe/mundo/latinoamerica/toma-de-rehenes-en-exito-de-cartagena-colombia-en-vivo-hombres-armados-retienen-a-clientes-y-trabajadores-de-supermercado-abelardo-de-la-espriella-noticia",
@@ -20200,6 +20455,29 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-02 11:57"
+    },
+    {
+      "id": "ad2e812be1e76239",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f055489f4c498b29ea94d2314b9e&url=https%3a%2f%2flarepublica.pe%2fsociedad%2f2026%2f11%2f25%2fde-sjl-a-miami-peruana-es-procesada-por-millonaria-estafa-y-extorsion-a-30000-inmigrantes-en-ee-uu-2353475&c=4368626997250547005&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f055489f4c498b29ea94d2314b9e&url=https%3A%2F%2Flarepublica.pe%2Fsociedad%2F2026%2F11%2F25%2Fde-sjl-a-miami-peruana-es-procesada-por-millonaria-estafa-y-extorsion-a-30000-inmigrantes-en-ee-uu-2353475&c=4368626997250547005&mkt=es-us",
+      "titulo": "De SJL a Miami: peruana es extraditada por millonaria estafa y extorsión a 30.000 inmigrantes en EE. UU.",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-25",
+      "fecha_hecho": null,
+      "snippet": "Karount Jannet Toledo Vázquez es acusada de integrar una red que habría utilizado identidades falsas de funcionarios para exigir pagos a personas de habla hispana en Estados Unidos. El falso call cent ...",
+      "temas": [
+        "Extorsión",
+        "Estafa"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 5,
+      "query": "bing:estafa Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 23:30"
     },
     {
       "id": "b419604a0fbde3b3",
@@ -23276,6 +23554,30 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-02 11:57"
+    },
+    {
+      "id": "cfe40b3805aa3212",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f054e1df44649e7fad8a5c2700f1&url=https%3a%2f%2fdiariocorreo.pe%2fperu%2fperu-registra-53-feminicidios-en-2026-y-otras-107-muertes-de-mujeres-bajo-investigacion-noticia%2f&c=7048904569435249421&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f054e1df44649e7fad8a5c2700f1&url=https%3A%2F%2Fdiariocorreo.pe%2Fperu%2Fperu-registra-53-feminicidios-en-2026-y-otras-107-muertes-de-mujeres-bajo-investigacion-noticia%2F&c=7048904569435249421&mkt=es-us",
+      "titulo": "Perú registra 53 feminicidios en 2026 y otras 107 muertes de mujeres bajo investigación",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-24",
+      "fecha_hecho": null,
+      "snippet": "Entre enero de 2009 y octubre de 2026, el Ministerio Público registró 2 mil 109 víctimas de feminicidio en el país. Arequipa figura entre las seis regiones que concentran el 55 % de los casos registra ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Arequipa"
+      ],
+      "score": 3,
+      "query": "bing:feminicidio Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 23:30"
     },
     {
       "id": "bed0bfd7e31367ee",
@@ -26538,6 +26840,30 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-02 11:57"
+    },
+    {
+      "id": "6d6a4a9749e733ef",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f054e1df44649e7fad8a5c2700f1&url=https%3a%2f%2fwww.infobae.com%2fperu%2f2026%2f11%2f24%2ffeminicidios-en-peru-cerca-de-11-mujeres-fueron-asesinadas-cada-mes-en-2026%2f&c=2976192072281034591&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f054e1df44649e7fad8a5c2700f1&url=https%3A%2F%2Fwww.infobae.com%2Fperu%2F2026%2F11%2F24%2Ffeminicidios-en-peru-cerca-de-11-mujeres-fueron-asesinadas-cada-mes-en-2026%2F&c=2976192072281034591&mkt=es-us",
+      "titulo": "Feminicidios en Perú: cerca de 11 mujeres fueron asesinadas cada mes en 2026",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-24",
+      "fecha_hecho": null,
+      "snippet": "El reporte del Programa Nacional Warmi Ñan registró 117 casos. Lima Metropolitana concentró el mayor número de víctimas ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:feminicidio Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 23:30"
     },
     {
       "id": "a3564bb5c1f0acf5",
@@ -99095,6 +99421,28 @@
       "agregado": "2026-11-22 16:04"
     },
     {
+      "id": "7f20a50a093cddc0",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f054e1df44649e7fad8a5c2700f1&url=https%3a%2f%2fwww.infobae.com%2fperu%2f2026%2f11%2f02%2fpolicia-evito-un-presunto-feminicidio-tras-disparar-contra-el-hombre-que-retenia-a-una-mujer%2f&c=11347462161811284034&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10f054e1df44649e7fad8a5c2700f1&url=https%3A%2F%2Fwww.infobae.com%2Fperu%2F2026%2F11%2F02%2Fpolicia-evito-un-presunto-feminicidio-tras-disparar-contra-el-hombre-que-retenia-a-una-mujer%2F&c=11347462161811284034&mkt=es-us",
+      "titulo": "Policía evitó un presunto feminicidio tras disparar contra el hombre que retenía a una mujer",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-02",
+      "fecha_hecho": null,
+      "snippet": "El agente realizó un tiro selectivo después de que una mujer alertara a un patrullero sobre un ataque dentro de un inmueble ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:feminicidio Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-02 23:30"
+    },
+    {
       "id": "96de1e33451b33e7",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLWJoMHluaktBMDY1VGxGN014cGM0TlZQOU5tdkJDWnhyV2psVE9BTk5FREtMbk1DMU9DZDA1SGhrWmVrOEd2dUcyUFlxa2RuQmVsVXNSdDhwOFUwcHdvOHBZNVRIQ0VsU00xSFdKN0U2dzNKanRkdjhmT3czSTRkTldBaTJ6QXdNRWNRLUhvNzBNNUxRNzBmNTdST2VzVlluWTNnSFVyQ0ZEX285c3ZxWXhRYXQzTFh1Mlg0RVhSRHJZQ2sweV9qa1BoMlI?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLWJoMHluaktBMDY1VGxGN014cGM0TlZQOU5tdkJDWnhyV2psVE9BTk5FREtMbk1DMU9DZDA1SGhrWmVrOEd2dUcyUFlxa2RuQmVsVXNSdDhwOFUwcHdvOHBZNVRIQ0VsU00xSFdKN0U2dzNKanRkdjhmT3czSTRkTldBaTJ6QXdNRWNRLUhvNzBNNUxRNzBmNTdST2VzVlluWTNnSFVyQ0ZEX285c3ZxWXhRYXQzTFh1Mlg0RVhSRHJZQ2sweV9qa1BoMlI",
@@ -102636,5 +102984,5 @@
       "agregado": "2026-11-01 19:54"
     }
   ],
-  "n": 4459
+  "n": 4474
 }
