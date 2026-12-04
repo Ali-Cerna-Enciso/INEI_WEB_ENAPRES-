@@ -1,7 +1,80 @@
 {
   "mes": "2026-12",
-  "actualizado": "2026-12-04 00:50",
+  "actualizado": "2026-12-04 05:52",
   "items": [
+    {
+      "id": "e1f2971f913f6fad",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVFrSjBFZmE0TUhDWkNLQmFTd1pCeUN6SlQ0MlNkOUtIb1JFTHhTR2dURUlmVVU5MXl2QmN0bFNHYnZER2hwVEtfOGFsVG40ZnJtVkxOdW5hbnlzaDhGWlQ2VTZVR28taXhMTzgxYVE3d1VPejRSY2NKWFF5WGJBUkNkX2U0SHQyb2wyd0UtdVJqRWtNWE51alBFQmg5eFFIZVpfSTludlZndjJjbUJZVkd3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVFrSjBFZmE0TUhDWkNLQmFTd1pCeUN6SlQ0MlNkOUtIb1JFTHhTR2dURUlmVVU5MXl2QmN0bFNHYnZER2hwVEtfOGFsVG40ZnJtVkxOdW5hbnlzaDhGWlQ2VTZVR28taXhMTzgxYVE3d1VPejRSY2NKWFF5WGJBUkNkX2U0SHQyb2wyd0UtdVJqRWtNWE51alBFQmg5eFFIZVpfSTludlZndjJjbUJZVkd3",
+      "titulo": "Corte de agua en Lima hoy 04 de diciembre: Distritos y horarios afectados - geniostv.pe",
+      "fuente": "geniostv.pe",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-04",
+      "fecha_hecho": null,
+      "snippet": "Corte de agua en Lima hoy 04 de diciembre: Distritos y horarios afectados geniostv.pe",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "alcantarillado Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:51"
+    },
+    {
+      "id": "a84fd1bc41423c45",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamg4QlhhQlA3SUNLc055Vk1QX3NyRm9YSmxteTZqcEpMV01xZ1d1ZnJ5Vmp4UGlaRWVYTGhGSkZlcjN1QUhYN2tTWUJYaFp5RzRaaGxMajRLVkk3bVBqRXc2VHJmMmF3RFNsNnVXSmZfeUZwWW9ITzhYeEYtZmhLR0FZc1Ezb1Q1RnlLLVhJM21zWjZueUFMaXNocjBJc0pCbDkzSHFTWUxoYXlBTENRalc1U1Y?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamg4QlhhQlA3SUNLc055Vk1QX3NyRm9YSmxteTZqcEpMV01xZ1d1ZnJ5Vmp4UGlaRWVYTGhGSkZlcjN1QUhYN2tTWUJYaFp5RzRaaGxMajRLVkk3bVBqRXc2VHJmMmF3RFNsNnVXSmZfeUZwWW9ITzhYeEYtZmhLR0FZc1Ezb1Q1RnlLLVhJM21zWjZueUFMaXNocjBJc0pCbDkzSHFTWUxoYXlBTENRalc1U1Y",
+      "titulo": "Corte de agua en Lima hoy 04 de diciembre: Distritos y horarios afectados - RPP Noticias",
+      "fuente": "RPP Noticias",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-04",
+      "fecha_hecho": null,
+      "snippet": "Corte de agua en Lima hoy 04 de diciembre: Distritos y horarios afectados RPP Noticias",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "Sedapal",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:51"
+    },
+    {
+      "id": "9a76310f4fda8b8c",
+      "url": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-04-de-diciembre-distritos-y-horarios-afectados-noticia-1721200",
+      "url_canon": "https://rpp.pe/lima/obras/corte-de-agua-en-lima-hoy-04-de-diciembre-distritos-y-horarios-afectados-noticia-1721200",
+      "titulo": "Corte de agua en Lima hoy 04 de diciembre: Distritos y horarios afectados",
+      "fuente": "RPP",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "feeds",
+      "fecha_pub": "2026-12-04",
+      "fecha_hecho": null,
+      "snippet": "EN VIVO Consulta aquí los distritos de Lima y horarios afectados por el corte de agua programado por el Servicio de Agua Potable y Alcantarillado de Lima (Sedapal) para hoy.",
+      "temas": [
+        "Agua por red pública",
+        "Alcantarillado"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 4,
+      "query": "feed:RPP",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:52"
+    },
     {
       "id": "8d21527573c10938",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPM1d1WTNQMHhvVGtleE1yb05DZWJUNGFLcWhjeS1OZHpSYmtRVnJmdU5JWEhhQmdDdnhuSmJxOXZ0bko1WU1hREt4TXFaZGFXaVJRc3RkX2daSGtaRzJpakREX0RJa0psanQ0VlJuTUpPc211MnViSW9ZWWVGZmRTeDhfVnZPLXlyd1lFZENraTYyV2JsLWxEMjZtOEJkODZyNElBTmlteDZXYVdVVzVoY0FnZlVwQlJfYWR1Zm5wUnF2M2FMYzg0QmQ2dWMtbEh6ZzA5OFJoVDMxaHhJS1U0T1l3?oc=5&hl=en-US&gl=US&ceid=US:en",
@@ -113,6 +186,50 @@
       "agregado": "2026-12-03 12:20"
     },
     {
+      "id": "98283ff76b2fc829",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcTRhc0pVZ3ZqZEZIUG9qMXhOUDktdWJQTFl5bHVvWEp6RXI2LWxENi1DZEdEZUlmMFRCdURCZDMwS2laMHdUZFZOWlo0a2w4Vkptc2FHU25raDZNeklQWDEtVmdVUHEtb3F0WGx4VmhsWE5PV1ZIaFRkTXpxcG1kTmNoSXA0ckhWLXhJcEJaWTNxLUR0WGVmNXE5QkJEUmdwLWtuR0VuSkMtUzdPaFpBVDhUNTN6cU9wb2Y3Sy0xenNHRnlHSVM4LXB1S25FZ1o3YUFEOHFzbm5wckpJMFZha0RnRQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcTRhc0pVZ3ZqZEZIUG9qMXhOUDktdWJQTFl5bHVvWEp6RXI2LWxENi1DZEdEZUlmMFRCdURCZDMwS2laMHdUZFZOWlo0a2w4Vkptc2FHU25raDZNeklQWDEtVmdVUHEtb3F0WGx4VmhsWE5PV1ZIaFRkTXpxcG1kTmNoSXA0ckhWLXhJcEJaWTNxLUR0WGVmNXE5QkJEUmdwLWtuR0VuSkMtUzdPaFpBVDhUNTN6cU9wb2Y3Sy0xenNHRnlHSVM4LXB1S25FZ1o3YUFEOHFzbm5wckpJMFZha0RnRQ",
+      "titulo": "💧 ¡MÁS AGUA POTABLE Y MEJOR CALIDAD DE VIDA PARA BAJO MININCO! En Valle del Agua se realizó una reunión informativa sobre el proyecto de mejoramiento y ampliación del Servicio Sanitario Rural Bajo Mininco, que considera una inversión de $ - Facebook",
+      "fuente": "Facebook",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-03",
+      "fecha_hecho": null,
+      "snippet": "💧 ¡MÁS AGUA POTABLE Y MEJOR CALIDAD DE VIDA PARA BAJO MININCO! En Valle del Agua se realizó una reunión informativa sobre el proyecto de mejoramiento y ampliación del Servicio Sanitario Rural Bajo Mininco, que considera ",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "\"acceso al agua\" site:facebook.com",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:51"
+    },
+    {
+      "id": "1eaff30165ca5ce9",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbnV6bl9qWXY1T1pGOHU3UDFIVWdCQVU1NWFQcUVDVThLbGtsWlFIYUw5S3dTR2dva2tHamdnVVdZcXJpR3A3dGpEdkNVMEFhcERnRHRrMkxsM0JkVktqZWlJcHFMWnBBQ2t2WXpva1Byb0lQcVdoLWdsVmNlN2RhdDR0eDQ4Mi05dEM4YTBTVmVfVldBNUdfd1dJbkx6Y3VHb2E5T1h5c0k3Z1IwdXFBcUJuaEhNeWRIeVdma21VdXlwYzBMd0otQUFnTWNUZldKczJjRl9GeGtaS1pCd2ZEa3VpWW1jTTBTbW03TWctTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbnV6bl9qWXY1T1pGOHU3UDFIVWdCQVU1NWFQcUVDVThLbGtsWlFIYUw5S3dTR2dva2tHamdnVVdZcXJpR3A3dGpEdkNVMEFhcERnRHRrMkxsM0JkVktqZWlJcHFMWnBBQ2t2WXpva1Byb0lQcVdoLWdsVmNlN2RhdDR0eDQ4Mi05dEM4YTBTVmVfVldBNUdfd1dJbkx6Y3VHb2E5T1h5c0k3Z1IwdXFBcUJuaEhNeWRIeVdma21VdXlwYzBMd0otQUFnTWNUZldKczJjRl9GeGtaS1pCd2ZEa3VpWW1jTTBTbW03TWctTQ",
+      "titulo": "💧 ¡MÁS AGUA PARA LOS HOGARES DE EL FAISÁN! ✅ Con el propósito de mejorar el acceso al agua, el Gobierno Municipal de Santa María Huatulco, que preside el Ing. Julio Cárdenas, inauguró la rehabilitación del pozo y la construcción de un tanque de - Facebook",
+      "fuente": "Facebook",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-03",
+      "fecha_hecho": null,
+      "snippet": "💧 ¡MÁS AGUA PARA LOS HOGARES DE EL FAISÁN! ✅ Con el propósito de mejorar el acceso al agua, el Gobierno Municipal de Santa María Huatulco, que preside el Ing. Julio Cárdenas, inauguró la rehabilitación del pozo y la cons",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "\"acceso al agua\" site:facebook.com",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:51"
+    },
+    {
       "id": "f3ab53b8262093c7",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOThCWGVqUFN0aXZmcmt0WHY0eTdoZFQ3QURhUy1Za2hQRzZ4cWd0eVR1M2NsREl2UURTcnpwNWdvd1dhcVV3R045Y2JESEQwNzl6VHpjdkVwQmdEVlVfZFE1dFR5MVFYajh6M1duZk1NTXNhTExwS1I1VG03QjA5U1dXdGE2bjFuRVpRZnhsSk53aTdOVzNsbTlPbHNjWWx0bXBsYi1ndTlMNTRPRE8zNGJHeTRFZVBIUEVZMzd4U21ETzF0bnB5NVJYM09zV0Q5OU52TlE4a3FUeGt5cWYybjVR?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOThCWGVqUFN0aXZmcmt0WHY0eTdoZFQ3QURhUy1Za2hQRzZ4cWd0eVR1M2NsREl2UURTcnpwNWdvd1dhcVV3R045Y2JESEQwNzl6VHpjdkVwQmdEVlVfZFE1dFR5MVFYajh6M1duZk1NTXNhTExwS1I1VG03QjA5U1dXdGE2bjFuRVpRZnhsSk53aTdOVzNsbTlPbHNjWWx0bXBsYi1ndTlMNTRPRE8zNGJHeTRFZVBIUEVZMzd4U21ETzF0bnB5NVJYM09zV0Q5OU52TlE4a3FUeGt5cWYybjVR",
@@ -221,6 +338,28 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-04 00:49"
+    },
+    {
+      "id": "ea6e5c9135a2649f",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaUlTVTRjWDhlSFhXTlltQm01bXp4d29IdlFFb1ZSLXU4UGh5aGNISWVZVFVuckdsWVNiNm9ncUZrcXlmekJucHFwWC1lVjRVa2UtanVPLVJIQVhZM3dJWGc5NG5keWhjYjFUdHhhQmE4eDA1VDE5OXA2aG9BZ1VYRWM2TWtKYnhyN0M4UENRSi10Sk80U0RqV3lzeUVKNnV6cFN4dFB5Ml9NLUdHRHVOejRFTWdsd25wZ0ZLQ2xnYUY1Y2ZDczFNTXg1U3dzOVVBMEFoMUQ2M05BdEMwZGFUUnVBcjVLRzlmTXlVbA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNaUlTVTRjWDhlSFhXTlltQm01bXp4d29IdlFFb1ZSLXU4UGh5aGNISWVZVFVuckdsWVNiNm9ncUZrcXlmekJucHFwWC1lVjRVa2UtanVPLVJIQVhZM3dJWGc5NG5keWhjYjFUdHhhQmE4eDA1VDE5OXA2aG9BZ1VYRWM2TWtKYnhyN0M4UENRSi10Sk80U0RqV3lzeUVKNnV6cFN4dFB5Ml9NLUdHRHVOejRFTWdsd25wZ0ZLQ2xnYUY1Y2ZDczFNTXg1U3dzOVVBMEFoMUQ2M05BdEMwZGFUUnVBcjVLRzlmTXlVbA",
+      "titulo": "✅💧 En #Axapusco damos un paso más para fortalecer el acceso al agua. Esta semana, arrancamos la obra de rehabilitación de la red de agua entubada en la localidad de Santa María Actipac, con una inversión de 8.2 millones de pesos en beneficio de mil - Facebook",
+      "fuente": "Facebook",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-03",
+      "fecha_hecho": null,
+      "snippet": "✅💧 En #Axapusco damos un paso más para fortalecer el acceso al agua. Esta semana, arrancamos la obra de rehabilitación de la red de agua entubada en la localidad de Santa María Actipac, con una inversión de 8.2 millones ",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "\"acceso al agua\" site:facebook.com",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:51"
     },
     {
       "id": "d310897431fbc57c",
@@ -1096,6 +1235,28 @@
       "agregado": "2026-12-03 10:15"
     },
     {
+      "id": "7a01964f0f92e062",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY2NEMlc2bVlFYndnRzNweDNwejlpd1dRYkd1T3hyNkFLSGN3N01XNlJPMVZKd2ZqZVc3WVJzXzBFMnZMYXl3eG12aFpwV29fZGJyX01tdWtNdm45a0ZOalE4SHVYNnVnOHdqWFpjQ24tTFZWbVJ0cmd5SnhIaExBWU1oWjVfMXZVSWVoY3hKTkdSdDIzSDROeFBEbHlINlh3dVI4T0JnTXZwWnYzV0pYZnVWVTl2OHZKSndQbkpQS0RYMTdDUktxUGFBTXZzVVZnS0U1ZlVNelk1MFZIblE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOY2NEMlc2bVlFYndnRzNweDNwejlpd1dRYkd1T3hyNkFLSGN3N01XNlJPMVZKd2ZqZVc3WVJzXzBFMnZMYXl3eG12aFpwV29fZGJyX01tdWtNdm45a0ZOalE4SHVYNnVnOHdqWFpjQ24tTFZWbVJ0cmd5SnhIaExBWU1oWjVfMXZVSWVoY3hKTkdSdDIzSDROeFBEbHlINlh3dVI4T0JnTXZwWnYzV0pYZnVWVTl2OHZKSndQbkpQS0RYMTdDUktxUGFBTXZzVVZnS0U1ZlVNelk1MFZIblE",
+      "titulo": "La falta de agua potable sigue siendo una realidad para familias de Guanajuato Capital. En la comunidad de El Fraile, sus habitantes tienen que recurrir al agua del río para realizar actividades básicas como lavar su ropa, sus trastes e incluso bañarse. Es un - Facebook",
+      "fuente": "Facebook",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-03",
+      "fecha_hecho": null,
+      "snippet": "La falta de agua potable sigue siendo una realidad para familias de Guanajuato Capital. En la comunidad de El Fraile, sus habitantes tienen que recurrir al agua del río para realizar actividades básicas como lavar su rop",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "\"acceso al agua\" site:facebook.com",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:51"
+    },
+    {
       "id": "c96ac074162b0023",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOFB5dFdVVG9DRFhfUGxxQlBzWnVMSEtoTzZIVy1ldXhoZFFVOVFIVUVla3VTS1ctcmg3NjduQ29xUGd2ZDkyZ25vOFV2RXUwNXBRREY0MmJFUGR1Z0Q2M3hIbGN4Wm95Wkw3M2NmTnZBZktPc0xUOUFFY1FRd3FPVmtueXZGRHB6VEljRXoxd2RCSm93Nk44UFRyeWNZeERRd3JDSTZyYWwyaUltclozVmt1Qnc0bVdGblAzOXhqSHF6VEM2MVF4MTBIUm50MlYwRks1cndlY0lWRU1pcVBF?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOFB5dFdVVG9DRFhfUGxxQlBzWnVMSEtoTzZIVy1ldXhoZFFVOVFIVUVla3VTS1ctcmg3NjduQ29xUGd2ZDkyZ25vOFV2RXUwNXBRREY0MmJFUGR1Z0Q2M3hIbGN4Wm95Wkw3M2NmTnZBZktPc0xUOUFFY1FRd3FPVmtueXZGRHB6VEljRXoxd2RCSm93Nk44UFRyeWNZeERRd3JDSTZyYWwyaUltclozVmt1Qnc0bVdGblAzOXhqSHF6VEM2MVF4MTBIUm50MlYwRks1cndlY0lWRU1pcVBF",
@@ -1353,6 +1514,28 @@
       "agregado": "2026-12-03 16:11"
     },
     {
+      "id": "030b64552ab78c30",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOG05emtVR0l4UktaLXYzc2tLNFNycmdSYnNWYVVVa2J1UVVlNW1GbEZYckhxalVIcjM3NE93dFJIWmlPQTh1V25RbXh5V3RyU1ZBY3owSkRpRm10TmlRTXRZLXhCZTV6MWZWblNKY3B3MmRnR294ZzU2VXgtSVBRdFNSVl94MGUxV01IMm1IRDRneUQ3b0dycVg2RzE3YjU4S2FzRWdBUF9EWWdpN1UtRXhVUi1lYmlfY2ZhWEN4QTdJV3VGM0VZc2FLOFZPX1hINE0xRDNteDVwcnNDM3hDUjl3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOG05emtVR0l4UktaLXYzc2tLNFNycmdSYnNWYVVVa2J1UVVlNW1GbEZYckhxalVIcjM3NE93dFJIWmlPQTh1V25RbXh5V3RyU1ZBY3owSkRpRm10TmlRTXRZLXhCZTV6MWZWblNKY3B3MmRnR294ZzU2VXgtSVBRdFNSVl94MGUxV01IMm1IRDRneUQ3b0dycVg2RzE3YjU4S2FzRWdBUF9EWWdpN1UtRXhVUi1lYmlfY2ZhWEN4QTdJV3VGM0VZc2FLOFZPX1hINE0xRDNteDVwcnNDM3hDUjl3",
+      "titulo": "En La Guacamaya, una comunidad sin acceso al agua 💧, 𝐑𝐨𝐬𝐚 𝐏𝐞́𝐫𝐞𝐳 emprende asegurando ingresos y aportando en el cuido de la naturaleza, al darle nueva vida a la ropa ✨. Deslizá para conocer su historia ➡️. #EnergizandoElPoderDeLaMujer - Facebook",
+      "fuente": "Facebook",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-03",
+      "fecha_hecho": null,
+      "snippet": "En La Guacamaya, una comunidad sin acceso al agua 💧, 𝐑𝐨𝐬𝐚 𝐏𝐞́𝐫𝐞𝐳 emprende asegurando ingresos y aportando en el cuido de la naturaleza, al darle nueva vida a la ropa ✨. Deslizá para conocer su historia ➡️. #EnergizandoEl",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "\"acceso al agua\" site:facebook.com",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:51"
+    },
+    {
       "id": "ceec80389aa7c668",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPM3paY1JILV9yQUdMbXJ6TWtiM2llMjFEbllzZFNJZFcwc3phUl94b0JMOWJ2M1d3LW02MEh4Q0hMREJRTTRXdnRVYlhZT1NFYTN4QzdmalBSNWxnM3A5SFN5MW1OMURsc0xxVkJzb2xhXy1WaS1jTHlDbXRWbkdQcnRkYTZCaUI5SWJrUmZxOWhLNVZ4Y1NQcHNrMWtHaVJlWlRsaGtvamtGTExsM01nRFE1VE8yS2R2ODgxT3RkN245VWVuTGtKUVFMOWhMa044LVVrN2Y0TUszbXhpdGc0SS1aOHI3Y1ZyekJTVnFGVVM1QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPM3paY1JILV9yQUdMbXJ6TWtiM2llMjFEbllzZFNJZFcwc3phUl94b0JMOWJ2M1d3LW02MEh4Q0hMREJRTTRXdnRVYlhZT1NFYTN4QzdmalBSNWxnM3A5SFN5MW1OMURsc0xxVkJzb2xhXy1WaS1jTHlDbXRWbkdQcnRkYTZCaUI5SWJrUmZxOWhLNVZ4Y1NQcHNrMWtHaVJlWlRsaGtvamtGTExsM01nRFE1VE8yS2R2ODgxT3RkN245VWVuTGtKUVFMOWhMa044LVVrN2Y0TUszbXhpdGc0SS1aOHI3Y1ZyekJTVnFGVVM1QQ",
@@ -1395,6 +1578,50 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-04 00:49"
+    },
+    {
+      "id": "22eaf0228a9168c6",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMXB6a25lYmhQZlhmVmtFa1RMUnRQeC1WM2ZjSDROa0JWM1JHczZodWh1b1Q5QkdST0Fsd2VBTFZTbTRxeWdObmJRNWtlN0RuUXRsNTVndUlhTlVhU1N1d25keWtvYzJPbktXaUk0NTFkaHlUaXpOcEh2OC1FcG5PZVItUkZ2S2c4TlFVdV9waFZqVnhLNkRUMnZRbjJwb2lCRm0ydThqY2dQZnNBVVZDR2tjQXNzTFdKZFBsYmdfel9rakYtcnBycndKUENNRUFmQmczblA3UTQ2RzRB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMXB6a25lYmhQZlhmVmtFa1RMUnRQeC1WM2ZjSDROa0JWM1JHczZodWh1b1Q5QkdST0Fsd2VBTFZTbTRxeWdObmJRNWtlN0RuUXRsNTVndUlhTlVhU1N1d25keWtvYzJPbktXaUk0NTFkaHlUaXpOcEh2OC1FcG5PZVItUkZ2S2c4TlFVdV9waFZqVnhLNkRUMnZRbjJwb2lCRm0ydThqY2dQZnNBVVZDR2tjQXNzTFdKZFBsYmdfel9rakYtcnBycndKUENNRUFmQmczblA3UTQ2RzRB",
+      "titulo": "El acceso al agua y la falta de certeza sobre la tierra dificultan llevar servicios a algunas colonias de La Paz. Desde el Congreso, el Observatorio de Obra Pública busca impulsar proyectos que respondan a las necesidades de cada comunidad. #LaPaz #Agu - Facebook",
+      "fuente": "Facebook",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-03",
+      "fecha_hecho": null,
+      "snippet": "El acceso al agua y la falta de certeza sobre la tierra dificultan llevar servicios a algunas colonias de La Paz. Desde el Congreso, el Observatorio de Obra Pública busca impulsar proyectos que respondan a las necesidade",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "\"acceso al agua\" site:facebook.com",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:51"
+    },
+    {
+      "id": "dd96158f6d127994",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLWpRTWFsV1hyaGZlYlJpWlpzTmFJc0M2Nm1GMW91WWx1aUpXd0pucjNQVTN2dzY5MmhzeVFZZEZPb053eld2T1lBZE9PTWQ5VzdGM2prN0ptdlpHYkQ4MktOaGNLNU1sQndoQnZYT2FyM2hwYnFHX2ZmX3FxaEQ5NXh4RERNWkg3RmxhWmJkRzhSQzN2R0N6LTZyTDlBSE1rZE95YWV6bC1feTFoc1JoRmdYUm5ieUNwQWVjbHdobzZBMmhHbExzSzR3TjhoUVozRjI0Mw?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLWpRTWFsV1hyaGZlYlJpWlpzTmFJc0M2Nm1GMW91WWx1aUpXd0pucjNQVTN2dzY5MmhzeVFZZEZPb053eld2T1lBZE9PTWQ5VzdGM2prN0ptdlpHYkQ4MktOaGNLNU1sQndoQnZYT2FyM2hwYnFHX2ZmX3FxaEQ5NXh4RERNWkg3RmxhWmJkRzhSQzN2R0N6LTZyTDlBSE1rZE95YWV6bC1feTFoc1JoRmdYUm5ieUNwQWVjbHdobzZBMmhHbExzSzR3TjhoUVozRjI0Mw",
+      "titulo": "El acceso al agua contribuye al bienestar y a la tranquilidad de los hogares. 💧 Conoce este beneficio y verifica si cumples con las condiciones para acceder. #MínimoVital #AguasDeManizales - Facebook",
+      "fuente": "Facebook",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-03",
+      "fecha_hecho": null,
+      "snippet": "El acceso al agua contribuye al bienestar y a la tranquilidad de los hogares. 💧 Conoce este beneficio y verifica si cumples con las condiciones para acceder. #MínimoVital #AguasDeManizales Facebook",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "\"acceso al agua\" site:facebook.com",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:51"
     },
     {
       "id": "9c222c685d03624a",
@@ -1851,6 +2078,50 @@
       "agregado": "2026-12-03 12:21"
     },
     {
+      "id": "0c511020417d4520",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPVmZjUFhBMmpyY2xtUDFRTUJxeWp3eWV4ZDNKYkNtZ1F4bGF2dk5lOUNybmdtbmhPdXpiR1ZXdGhYMkxfVkQ5NXV2UlpIeVVUUUJfSzlFcDF5czVuWkpXWEczdmtwVXNra2F6b1lMVDJYUXBEeTc5bVJlYjhnYll6b29FbWxNTEtiVEozTlZSRG80bGQ2SzBtZUxPZ1dYc2E0aHNjZHY5Zng3bzB3eGRtVFBmQm5YdFllMHY2Wm5qbXg4cndfYjhCVTlEdkZ6cjlELUlPTThobTlEMlFtcnhMSWVsNU9xbkZtd2RLME5iSFREeWRCcEdtY2N5RmJEVTE2X1lGYTlyWDFZNmxLZDNr0gGqAkFVX3lxTE9xRTVud1RDRzVBaUp0Xy1qX3lnaHlYUUIyd1k0QllxekVOdWhVLWlIWGt0aFhEUG1hcUQyN1FLRXI2Q2JIbEN0NXZUTVRSZVVrbmpfek82VHZYWWoxbWdsdmt1UXBoZ1RRMlk2SmxyM3FLWms3d0YyRktDQXRxc2dNR2FDSzRPcHJTSDVGaWk1UkpJczFaX1kya0U2RGd4VG1TeGlsdGhNMWVYeWdfMHdRRUh3TXVLcFNVaFZzelNEUU54QllNU2FTa2JGMmhocHl4N0dPVlBDX3NrZC1pS1ljSVdFWHF4WWxZUUdBTXBkWDEza3R0OTMwbHdGNURaOUI5a3B1bG5vZUVZR1BaUXRNQWh1UUlQVEtQSjFxQ3lsR0JMcGN0R0ZsNVE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPVmZjUFhBMmpyY2xtUDFRTUJxeWp3eWV4ZDNKYkNtZ1F4bGF2dk5lOUNybmdtbmhPdXpiR1ZXdGhYMkxfVkQ5NXV2UlpIeVVUUUJfSzlFcDF5czVuWkpXWEczdmtwVXNra2F6b1lMVDJYUXBEeTc5bVJlYjhnYll6b29FbWxNTEtiVEozTlZSRG80bGQ2SzBtZUxPZ1dYc2E0aHNjZHY5Zng3bzB3eGRtVFBmQm5YdFllMHY2Wm5qbXg4cndfYjhCVTlEdkZ6cjlELUlPTThobTlEMlFtcnhMSWVsNU9xbkZtd2RLME5iSFREeWRCcEdtY2N5RmJEVTE2X1lGYTlyWDFZNmxLZDNr0gGqAkFVX3lxTE9xRTVud1RDRzVBaUp0Xy1qX3lnaHlYUUIyd1k0QllxekVOdWhVLWlIWGt0aFhEUG1hcUQyN1FLRXI2Q2JIbEN0NXZUTVRSZVVrbmpfek82VHZYWWoxbWdsdmt1UXBoZ1RRMlk2SmxyM3FLWms3d0YyRktDQXRxc2dNR2FDSzRPcHJTSDVGaWk1UkpJczFaX1kya0U2RGd4VG1TeGlsdGhNMWVYeWdfMHdRRUh3TXVLcFNVaFZzelNEUU54QllNU2FTa2JGMmhocHl4N0dPVlBDX3NrZC1pS1ljSVdFWHF4WWxZUUdBTXBkWDEza3R0OTMwbHdGNURaOUI5a3B1bG5vZUVZR1BaUXRNQWh1UUlQVEtQSjFxQ3lsR0JMcGN0R0ZsNVE",
+      "titulo": "Beatriz Corredor prepara su regreso al Registro de la Propiedad tras casi siete años al frente de Redeia y un mandato marcado por el apagón - Infobae",
+      "fuente": "Infobae",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-03",
+      "fecha_hecho": null,
+      "snippet": "Beatriz Corredor prepara su regreso al Registro de la Propiedad tras casi siete años al frente de Redeia y un mandato marcado por el apagón Infobae",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "apagón Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:51"
+    },
+    {
+      "id": "c0fc1ca56fa40e1b",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZVU5bS1pcnhIYmlYSkNMM2tpbUs5emFJTFIwdENJM0ZXQnNKdmVkUDM5LVdMd01GWmItQ1YweUl5ZXdFME9PU3huX1EwX0Jrb3hBYXp5UXJZZmVJWDVrdUU4MXplQThpOWdBQW4tcWxndjExXzQwWUw3UEtCNTNEU2RaeHFrT1BXYURJSkg3ajE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZVU5bS1pcnhIYmlYSkNMM2tpbUs5emFJTFIwdENJM0ZXQnNKdmVkUDM5LVdMd01GWmItQ1YweUl5ZXdFME9PU3huX1EwX0Jrb3hBYXp5UXJZZmVJWDVrdUU4MXplQThpOWdBQW4tcWxndjExXzQwWUw3UEtCNTNEU2RaeHFrT1BXYURJSkg3ajE",
+      "titulo": "Análisis NBA: apagón general en los Oklahoma City Thunder - voz.us",
+      "fuente": "voz.us",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-03",
+      "fecha_hecho": null,
+      "snippet": "Análisis NBA: apagón general en los Oklahoma City Thunder voz.us",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "apagón Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:51"
+    },
+    {
       "id": "e33cd4608f436919",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR2VsN2lMb3FUS0VmeVlETEtmNUZDdzhTZzFJZDhtb3AzYmpjRmhmNXM1eURmTmNRaVFFNjlrNm45ak9WT29hOThhM01LUzh0eHhBTWJqcUpfdDN4aWVVUjJwU2N4MkFGY3AzQ3VGOGZmY2NsVjhpOXV5NDJqR3JZMWpGSFkzSUFETFBuanJiUVljYjlBNWZ1MHR0R3FTdGJWZ1RxN0VndFVJMU5xLVYzU0d5ZFdnMGJ5X0NKeE1wN21LcnVQVUZ6cnBkUW4tTS10OE1jMno3VGRNOWsxXzd0Nw?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR2VsN2lMb3FUS0VmeVlETEtmNUZDdzhTZzFJZDhtb3AzYmpjRmhmNXM1eURmTmNRaVFFNjlrNm45ak9WT29hOThhM01LUzh0eHhBTWJqcUpfdDN4aWVVUjJwU2N4MkFGY3AzQ3VGOGZmY2NsVjhpOXV5NDJqR3JZMWpGSFkzSUFETFBuanJiUVljYjlBNWZ1MHR0R3FTdGJWZ1RxN0VndFVJMU5xLVYzU0d5ZFdnMGJ5X0NKeE1wN21LcnVQVUZ6cnBkUW4tTS10OE1jMno3VGRNOWsxXzd0Nw",
@@ -2279,6 +2550,28 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-02 23:32"
+    },
+    {
+      "id": "4261fbea0c263e2a",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYjl4NHdSVzlYcjI2aTBVMU84V3F0UXZoUlZBOUQ4SDVTUHI5VDhBcjJ4Yl9BNkM5VWo4UVFwSl9pQUJ5cF9BVnZXUks2azBZN0h0YzYyUlF1TmZ1OTBhV212c0NqU0F3QWhxVmRZUnE5OTVvWncyVk5xNVAyTHJSUkgyX1QySUl4ZWVtcGFPZ0V2YWRHNXdtQWFIZmthdWJaazdLVElsSTdVbVU4emtaODFYblVZaEMzck5RQmQ3TWp0ZUlNS1BKamhxdHdwTWZocWtN?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYjl4NHdSVzlYcjI2aTBVMU84V3F0UXZoUlZBOUQ4SDVTUHI5VDhBcjJ4Yl9BNkM5VWo4UVFwSl9pQUJ5cF9BVnZXUks2azBZN0h0YzYyUlF1TmZ1OTBhV212c0NqU0F3QWhxVmRZUnE5OTVvWncyVk5xNVAyTHJSUkgyX1QySUl4ZWVtcGFPZ0V2YWRHNXdtQWFIZmthdWJaazdLVElsSTdVbVU4emtaODFYblVZaEMzck5RQmQ3TWp0ZUlNS1BKamhxdHdwTWZocWtN",
+      "titulo": "💧 ¡Agua para la aldea Chitaburuy! En la aldea Chitaburuy, Parramos, Chimaltenango, 60 familias ya tienen acceso al agua las 24 horas en sus hogares. Por años, esta aldea tuvo que racionar el agua día con día. Hoy, eso cambió gracias al proyecto “Consoli - Facebook",
+      "fuente": "Facebook",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-02",
+      "fecha_hecho": null,
+      "snippet": "💧 ¡Agua para la aldea Chitaburuy! En la aldea Chitaburuy, Parramos, Chimaltenango, 60 familias ya tienen acceso al agua las 24 horas en sus hogares. Por años, esta aldea tuvo que racionar el agua día con día. Hoy, eso ca",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "\"acceso al agua\" site:facebook.com",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:51"
     },
     {
       "id": "852ccffd38b86b45",
@@ -2756,6 +3049,30 @@
       "agregado": "2026-12-04 00:50"
     },
     {
+      "id": "8b721d46e819221c",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b129b2fb8194797847ee98cdf7fd66c&url=https%3a%2f%2felpopular.pe%2factualidad%2f2026%2f12%2f02%2fa-llenar-los-baldes-sedapal-anuncia-corte-de-agua-de-hasta-12-horas-este-jueves-3-de-diciembre-en-lima-revisa-aqui-las-zonas-y-horarios-24188&c=8742064345712065108&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b129b2fb8194797847ee98cdf7fd66c&url=https%3A%2F%2Felpopular.pe%2Factualidad%2F2026%2F12%2F02%2Fa-llenar-los-baldes-sedapal-anuncia-corte-de-agua-de-hasta-12-horas-este-jueves-3-de-diciembre-en-lima-revisa-aqui-las-zonas-y-horarios-24188&c=8742064345712065108&mkt=es-us",
+      "titulo": "¡A LLENAR LOS BALDES! Sedapal anuncia CORTE DE AGUA de hasta 12 HORAS este jueves 03 de diciembre en Lima: revisa AQUÍ las zonas y horarios",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-02",
+      "fecha_hecho": null,
+      "snippet": "Sedapal suspenderá el suministro de agua potable durante varias horas este jueves 3 de diciembre de 2026. Conoce los distritos afectados y los horarios de reposición del servicio.",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:\"corte de agua\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:52"
+    },
+    {
       "id": "79fc7c880d17f444",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdGk3VmpIR2xPeHpyMllKWTFnbzAzajJRRkZ0UENmSTlpWWsza3U4cXFZS1FibWxKcW1GNWtmZTE4VkRxNnBzdHFKeUhtZ0FTWDRUTVBxdjJaMmpxMUhZSURFZkltVEhXMDRoS2V1YnFVVG1YaDhuTGpzeElNYkMxbUhVa3d3Ul95MHNVMl84Y09Yb3dIMC1HVnJfdzhVZlNrZENPczRjNFRKbDJlaHdVX05MR3B0SXVOQ19YZG5iMzRGSDlhbmZoSlNvYmt4TTBEckxQS2p4X2VHRkxzMlpzMTM0VXp1RnVf?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdGk3VmpIR2xPeHpyMllKWTFnbzAzajJRRkZ0UENmSTlpWWsza3U4cXFZS1FibWxKcW1GNWtmZTE4VkRxNnBzdHFKeUhtZ0FTWDRUTVBxdjJaMmpxMUhZSURFZkltVEhXMDRoS2V1YnFVVG1YaDhuTGpzeElNYkMxbUhVa3d3Ul95MHNVMl84Y09Yb3dIMC1HVnJfdzhVZlNrZENPczRjNFRKbDJlaHdVX05MR3B0SXVOQ19YZG5iMzRGSDlhbmZoSlNvYmt4TTBEckxQS2p4X2VHRkxzMlpzMTM0VXp1RnVf",
@@ -3062,6 +3379,30 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-04 00:50"
+    },
+    {
+      "id": "60191d5f1358ca0b",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b129b314a944b908ba895b7b5180bff&url=https%3a%2f%2flibero.pe%2ftiempoextra%2f2026%2f12%2f02%2fpluz-peru-anuncia-corte-de-luz-jueves-3-de-diciembre-consulta-distritos-de-lima-horarios-94956&c=9744596227059118992&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b129b314a944b908ba895b7b5180bff&url=https%3A%2F%2Flibero.pe%2Ftiempoextra%2F2026%2F12%2F02%2Fpluz-peru-anuncia-corte-de-luz-jueves-3-de-diciembre-consulta-distritos-de-lima-horarios-94956&c=9744596227059118992&mkt=es-us",
+      "titulo": "Pluz Perú anuncia corte de luz para HOY, jueves 3 de diciembre: consulta los distritos de Lima y los horarios",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-02",
+      "fecha_hecho": null,
+      "snippet": "Pluz Perú confirma corte del servicio eléctrico hoy, jueves 3 de diciembre: conoce los horarios y distritos de Lima.",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:\"corte de luz\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:52"
     },
     {
       "id": "cf8e1e525f4b77c5",
@@ -3711,6 +4052,31 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-04 00:50"
+    },
+    {
+      "id": "9bde3032dcaf8fb5",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b129b314a944b908ba895b7b5180bff&url=https%3a%2f%2felcomercio.pe%2frespuestas%2fa-que-hora%2fatencion-programan-cortes-de-luz-en-lima-y-callao-hasta-el-6-de-diciembre-revisa-las-fechas-y-los-horarios-tdpe-noticia%2f&c=13439063050649808670&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b129b314a944b908ba895b7b5180bff&url=https%3A%2F%2Felcomercio.pe%2Frespuestas%2Fa-que-hora%2Fatencion-programan-cortes-de-luz-en-lima-y-callao-hasta-el-6-de-diciembre-revisa-las-fechas-y-los-horarios-tdpe-noticia%2F&c=13439063050649808670&mkt=es-us",
+      "titulo": "Corte de luz hasta el 6 de diciembre: horarios y distritos afectados en Lima",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-02",
+      "fecha_hecho": null,
+      "snippet": "Pluz Energía informó de los próximos cortes programados de luz para Lima y Callao. Conoce si tu hogar se verá afectado por la falta del servicio del 30 de noviembre al 6 de diciembre.",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Callao",
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:\"corte de luz\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:52"
     },
     {
       "id": "f860b7615b13773a",
@@ -5143,6 +5509,28 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-03 10:14"
+    },
+    {
+      "id": "7248a3a38fb82cfa",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWGlkblFJOXVwcmJBY05wNzkyQlhhRTFOUWFKb2ctZWdoUjhuMUlySjJCX3VvMkliLUdKbXlEWk1ZaFYyLWkzN3pHX25MY1VaUDFTSFFXNTRJRkJuZ01zUUpzS0JFZ1hIc3NGeW94bXhKZlNCOFZTc3Q5UXVaYnNFT0ZqQUF6OXpxQ3U5bFgtVVZGWGtHMXBkZlBJRXhLalhTTkRHbkJMMEFEVGw5anFPcjJJazFkblNObmJrd1Z0SHFHRm9COGh6ZnkydmZXU3RfajdaemJBaFVvLUwtdWU4?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWGlkblFJOXVwcmJBY05wNzkyQlhhRTFOUWFKb2ctZWdoUjhuMUlySjJCX3VvMkliLUdKbXlEWk1ZaFYyLWkzN3pHX25MY1VaUDFTSFFXNTRJRkJuZ01zUUpzS0JFZ1hIc3NGeW94bXhKZlNCOFZTc3Q5UXVaYnNFT0ZqQUF6OXpxQ3U5bFgtVVZGWGtHMXBkZlBJRXhLalhTTkRHbkJMMEFEVGw5anFPcjJJazFkblNObmJrd1Z0SHFHRm9COGh6ZnkydmZXU3RfajdaemJBaFVvLUwtdWU4",
+      "titulo": "💧 La UNSE e Ingeniería Sin Fronteras trabajan para mejorar el acceso al agua segura en comunidades rurales de Santiago del Estero. Un equipo interdisciplinario realizó un relevamiento en Herrera, departamento Avellaneda, donde recolectó más de 20 mu - Facebook",
+      "fuente": "Facebook",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-01",
+      "fecha_hecho": null,
+      "snippet": "💧 La UNSE e Ingeniería Sin Fronteras trabajan para mejorar el acceso al agua segura en comunidades rurales de Santiago del Estero. Un equipo interdisciplinario realizó un relevamiento en Herrera, departamento Avellaneda,",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "\"acceso al agua\" site:facebook.com",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:51"
     },
     {
       "id": "b83cf3f59a16116c",
@@ -7364,6 +7752,30 @@
       "agregado": "2026-12-04 00:50"
     },
     {
+      "id": "f4bfc349570658d2",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b129b3eed0e4c8891b2f1df452b64e5&url=https%3a%2f%2flpderecho.pe%2fcondenan-exservidor-hidrandina-apropiarse-17-000-metros-cable-cobre-toneladas-chatarra-aluminio-valorizados-mas-50-000%2f&c=2038741076542673979&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b129b3eed0e4c8891b2f1df452b64e5&url=https%3A%2F%2Flpderecho.pe%2Fcondenan-exservidor-hidrandina-apropiarse-17-000-metros-cable-cobre-toneladas-chatarra-aluminio-valorizados-mas-50-000%2F&c=2038741076542673979&mkt=es-us",
+      "titulo": "Condenan a exservidor de Hidrandina por apropiarse de más de 17 000 metros de cable de cobre y toneladas de chatarra de aluminio, valorizados en más de S/50 000",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-01",
+      "fecha_hecho": null,
+      "snippet": "El Poder Judicial condenó a exasistente de almacén de Hidrandina S. A. por apropiarse de más de 17 000 metros de cable de cobre en Cajamarca.",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Cajamarca"
+      ],
+      "score": 3,
+      "query": "bing:Hidrandina",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-04 05:52"
+    },
+    {
       "id": "a72d0d6aae7a45e0",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb1VpNy1UUmxMbGxhQWR1X1VMRFhjWnF5bXI1MUpFdGVoa19qU0hxVG1VbjVzVnpZT1BnZkZibHpnYW1yLXFnZEdtZjZ5RVlJdHNZdkpmWHhKaWxXV2pBYzhfNml6eFFHal9WbTE2c210dWc4TWNaRWJHZUpuNVNjSkV0bUUyRTJSVUtuQktOOTNRSGh6ZF9zUTIzamM3ZktYX2JrOE4xSEREeE56cU9CZTY1MUFselhuVWk5b3Ruc2FDeEdHZW1WWWg4Z2sxdlBUekt0TmNHWnRoVjg?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb1VpNy1UUmxMbGxhQWR1X1VMRFhjWnF5bXI1MUpFdGVoa19qU0hxVG1VbjVzVnpZT1BnZkZibHpnYW1yLXFnZEdtZjZ5RVlJdHNZdkpmWHhKaWxXV2pBYzhfNml6eFFHal9WbTE2c210dWc4TWNaRWJHZUpuNVNjSkV0bUUyRTJSVUtuQktOOTNRSGh6ZF9zUTIzamM3ZktYX2JrOE4xSEREeE56cU9CZTY1MUFselhuVWk5b3Ruc2FDeEdHZW1WWWg4Z2sxdlBUekt0TmNHWnRoVjg",
@@ -7880,5 +8292,5 @@
       "agregado": "2026-12-02 06:06"
     }
   ],
-  "n": 340
+  "n": 358
 }
