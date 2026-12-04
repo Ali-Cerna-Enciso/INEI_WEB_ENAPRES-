@@ -1,6 +1,6 @@
 {
   "mes": "2026-06",
-  "actualizado": "2026-12-04 05:45",
+  "actualizado": "2026-12-04 16:02",
   "items": [
     {
       "id": "26d94905d70f5f18",
@@ -14526,6 +14526,28 @@
       "agregado": "2026-12-04 00:47"
     },
     {
+      "id": "7e8281bece516f20",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b132a2ca1164bdfb81bfd717699755a&url=https%3a%2f%2fes-us.noticias.yahoo.com%2fextorsi%25C3%25B3n-violencia-expanden-per%25C3%25BA-marcan-192840760.html&c=6549888520824724105&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b132a2ca1164bdfb81bfd717699755a&url=https%3A%2F%2Fes-us.noticias.yahoo.com%2Fextorsi%25C3%25B3n-violencia-expanden-per%25C3%25BA-marcan-192840760.html&c=6549888520824724105&mkt=es-us",
+      "titulo": "La extorsión y la violencia se expanden en Perú y marcan una elección atravesada por el pánico",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-06-06",
+      "fecha_hecho": null,
+      "snippet": "Agrega Yahoo como fuente de noticias preferida para ver más de nuestras historias en Google. Un policía custodia camiones cargados con material electoral en la Oficina Nacional de Procesos Electorales ...",
+      "temas": [
+        "Extorsión"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:extorsión Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-04 16:02"
+    },
+    {
       "id": "402d0dc81025228d",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWFfWFVpT25iMVp3UmNkUEc5YnhFUURjQ0w2ZWZEUWpObTNuLWJxdHdUT0JrcGNlOElmdnc4Nng1bGpMdzBESDRVaEJZRVJoeUNzZGZ0UGZnT2I3d1BuTkxHeFV1bTBQUTZvRmJuWnY3ejd6Vk5Cb19FTE1yekE5MjRkdHllOFVqTTVLVTNQc1dIYmVKWVZOQVhqdGc5bnhINTQ5ZDE2WWJla3VoVmdz?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWFfWFVpT25iMVp3UmNkUEc5YnhFUURjQ0w2ZWZEUWpObTNuLWJxdHdUT0JrcGNlOElmdnc4Nng1bGpMdzBESDRVaEJZRVJoeUNzZGZ0UGZnT2I3d1BuTkxHeFV1bTBQUTZvRmJuWnY3ejd6Vk5Cb19FTE1yekE5MjRkdHllOFVqTTVLVTNQc1dIYmVKWVZOQVhqdGc5bnhINTQ5ZDE2WWJla3VoVmdz",
@@ -17051,6 +17073,31 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-04 00:47"
+    },
+    {
+      "id": "e4937cadc1d16b2c",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b132a2ca1164bdfb81bfd717699755a&url=https%3a%2f%2fwww.elmanana.com%2fnoticias%2finternacional%2fviolencia-en-trujillo-extorsiones-afectan-a-comerciantes%2f6141463&c=10152824414362753544&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b132a2ca1164bdfb81bfd717699755a&url=https%3A%2F%2Fwww.elmanana.com%2Fnoticias%2Finternacional%2Fviolencia-en-trujillo-extorsiones-afectan-a-comerciantes%2F6141463&c=10152824414362753544&mkt=es-us",
+      "titulo": "Extorsiones golpean a comerciantes en Perú",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-06-03",
+      "fecha_hecho": null,
+      "snippet": "Familiares de José Pérez lloran mientras la policía recupera su cuerpo de un barranco donde fue encontrado baleado en Trujillo, Perú.",
+      "temas": [
+        "Extorsión"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Barranco",
+        "Trujillo"
+      ],
+      "score": 3,
+      "query": "bing:extorsión Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-04 16:02"
     },
     {
       "id": "b39b0be0b70db59a",
@@ -22465,5 +22512,5 @@
       "descartar": false
     }
   ],
-  "n": 982
+  "n": 984
 }
