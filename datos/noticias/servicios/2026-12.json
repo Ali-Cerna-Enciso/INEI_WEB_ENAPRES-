@@ -1,6 +1,6 @@
 {
   "mes": "2026-12",
-  "actualizado": "2026-12-05 15:43",
+  "actualizado": "2026-12-05 17:24",
   "items": [
     {
       "id": "8b517fecf5c9a400",
@@ -141,6 +141,30 @@
       "agregado": "2026-12-05 15:43"
     },
     {
+      "id": "109bdaa1567f9618",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee4d65642cb90fe1a0095a788e9&url=https%3a%2f%2felpopular.pe%2factualidad%2f2026%2f12%2f05%2fsedapal-anuncia-nuevo-corte-de-servicio-desde-el-lunes-7-de-diciembre-distritos-sin-agua-hasta-por-10-horas-390625&c=16079861400158164896&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee4d65642cb90fe1a0095a788e9&url=https%3A%2F%2Felpopular.pe%2Factualidad%2F2026%2F12%2F05%2Fsedapal-anuncia-nuevo-corte-de-servicio-desde-el-lunes-7-de-diciembre-distritos-sin-agua-hasta-por-10-horas-390625&c=16079861400158164896&mkt=es-us",
+      "titulo": "Sedapal anuncia NUEVO CORTE de servicio desde el lunes 7 de diciembre: distritos SIN AGUA hasta por 10 horas",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-05",
+      "fecha_hecho": null,
+      "snippet": "Sedapal anuncia corte de agua en Lima el lunes 7 de diciembre, afectando varios distritos. La suspensión del servicio podría durar hasta 10 horas debido a trabajos de mantenimiento.",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:Sedapal",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 17:24"
+    },
+    {
       "id": "b424a5a6e03f85f4",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UaUJOd3BCZ19GSFFyQ2dMV1pHVmhyVWZFTUc2aENsM3JfUzN4ME5MNmk3aTRyakhXMXFBUWtEQ1NkQ0FTZm8tb1ZNNnlHY21tODlacXd4bURISlRvSkJCaXpBenhSMmxQT2tiZk9VY0NXUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMickFVX3lxTE9UaUJOd3BCZ19GSFFyQ2dMV1pHVmhyVWZFTUc2aENsM3JfUzN4ME5MNmk3aTRyakhXMXFBUWtEQ1NkQ0FTZm8tb1ZNNnlHY21tODlacXd4bURISlRvSkJCaXpBenhSMmxQT2tiZk9VY0NXUQ",
@@ -229,6 +253,52 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-05 15:43"
+    },
+    {
+      "id": "150b981a1554eb68",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee148254909999e681829ec8f02&url=https%3a%2f%2flosandes.com.pe%2fpaucarpata-vecinos-llevan-tres-dias-soportando-olores-fetidos-por-colapso-de-desague%2f&c=5584451687134432790&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee148254909999e681829ec8f02&url=https%3A%2F%2Flosandes.com.pe%2Fpaucarpata-vecinos-llevan-tres-dias-soportando-olores-fetidos-por-colapso-de-desague%2F&c=5584451687134432790&mkt=es-us",
+      "titulo": "Paucarpata: vecinos llevan tres días soportando olores fétidos por colapso de desagüe",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-05",
+      "fecha_hecho": null,
+      "snippet": "Los vecinos del asentamiento humano Nuevo Perú, en el distrito de Paucarpata, llevan tres días soportando olores fétidos debido al colapso de un buzón de aguas servidas.",
+      "temas": [
+        "Alcantarillado"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:desagüe Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 17:24"
+    },
+    {
+      "id": "5726901a154e8c62",
+      "url": "https://andina.pe/agencia/noticia-la-libertad-rescatan-a-dos-personas-atrapadas-crecida-rio-chicama-cartavio-1102739.aspx",
+      "url_canon": "https://andina.pe/agencia/noticia-la-libertad-rescatan-a-dos-personas-atrapadas-crecida-rio-chicama-cartavio-1102739.aspx",
+      "titulo": "La Libertad: rescatan a dos personas atrapadas por crecida de río Chicama en Cartavio",
+      "fuente": "Andina",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "feeds",
+      "fecha_pub": "2026-12-05",
+      "fecha_hecho": null,
+      "snippet": "Equipos de respuesta lograron rescatar a dos personas que quedaron atrapadas en la creciente del río Chicama, a la altura del sector Botadero, en el centro poblado Cartavio del distrito de Santiago de Cao, en la provinci",
+      "temas": [
+        "Residuos sólidos"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "La Libertad"
+      ],
+      "score": 2,
+      "query": "feed:Andina",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 17:24"
     },
     {
       "id": "66b351f101dfd558",
@@ -1036,6 +1106,30 @@
       "agregado": "2026-12-05 15:43"
     },
     {
+      "id": "425a8e1e262fc6d6",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee4d65642cb90fe1a0095a788e9&url=https%3a%2f%2felcomercio.pe%2frespuestas%2fa-que-hora%2fsedapal-anuncia-corte-de-agua-en-lima-conoce-los-horarios-y-distritos-afectados-tdpe-noticia%2f&c=2050791435350826169&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee4d65642cb90fe1a0095a788e9&url=https%3A%2F%2Felcomercio.pe%2Frespuestas%2Fa-que-hora%2Fsedapal-anuncia-corte-de-agua-en-lima-conoce-los-horarios-y-distritos-afectados-tdpe-noticia%2F&c=2050791435350826169&mkt=es-us",
+      "titulo": "Sedapal anuncia corte de agua en Lima: conoce los horarios y distritos afectados este 5 de diciembre",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-04",
+      "fecha_hecho": null,
+      "snippet": "Sedapal informó que suspenderá el servicio de agua potable en distintos sectores de Lima los días 1 y 2 de diciembre. Conoce qué distritos y zonas serán afectados, cuánto durará el corte y cuáles son ...",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:Sedapal",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 17:24"
+    },
+    {
       "id": "69ffac950227074e",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTGY2R0daMGxQMlVfNVVEMVEtV05EU0VqRno2aWdMbTRRX0tXbzlzYnQwYU9rNVdvbUZaOEtlaE1FcmRYMGp4WHFEWktINnhYMUE5OG9rY0l3Y0NpcnJhNTFqcVRwRDFoam5uMzI3NDNzTXM4eUo5Vi12dkVtQW03YUVZbHVnR1hXUFM4d1pCc2lrdFdXQzcwaFYzUE1BdGNZQWk4ZFdtaE5sTlNJ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTGY2R0daMGxQMlVfNVVEMVEtV05EU0VqRno2aWdMbTRRX0tXbzlzYnQwYU9rNVdvbUZaOEtlaE1FcmRYMGp4WHFEWktINnhYMUE5OG9rY0l3Y0NpcnJhNTFqcVRwRDFoam5uMzI3NDNzTXM4eUo5Vi12dkVtQW03YUVZbHVnR1hXUFM4d1pCc2lrdFdXQzcwaFYzUE1BdGNZQWk4ZFdtaE5sTlNJ",
@@ -1303,6 +1397,28 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-05 09:04"
+    },
+    {
+      "id": "72ba4e5608343529",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVHg2UWY5YnM5dFdsOF9jYmlTYjM5enFOVks2N2FHelBsYzQtanJxaGEtdnJqekpxWmhrOURFU3dmM3l5UkVFR2NuVUoxZTVlT1pLQm51am81M25zdHE0S0tnUjFoa2RBTmdRSHZzVndkbUdrT1ByRTRURXZDSWVsNUFCTnNpblZGb2k4cXgtaHlqbnpXcy1vYzV3dVkxcEZoa1IyX2dsTXZtcXljN1JQU3ZTRVYyS0tjel9uZmtQNS1ud1RRUmZkaFl1SnBsMjNGYVd6eUZ6dVJCWFJH?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVHg2UWY5YnM5dFdsOF9jYmlTYjM5enFOVks2N2FHelBsYzQtanJxaGEtdnJqekpxWmhrOURFU3dmM3l5UkVFR2NuVUoxZTVlT1pLQm51am81M25zdHE0S0tnUjFoa2RBTmdRSHZzVndkbUdrT1ByRTRURXZDSWVsNUFCTnNpblZGb2k4cXgtaHlqbnpXcy1vYzV3dVkxcEZoa1IyX2dsTXZtcXljN1JQU3ZTRVYyS0tjel9uZmtQNS1ud1RRUmZkaFl1SnBsMjNGYVd6eUZ6dVJCWFJH",
+      "titulo": "La CNMC reduce a 210.000 euros la multa contra Cobra y ACS por colusión en el sector de electrificación ferroviaria - Uruguay Al Día",
+      "fuente": "Uruguay Al Día",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-04",
+      "fecha_hecho": null,
+      "snippet": "La CNMC reduce a 210.000 euros la multa contra Cobra y ACS por colusión en el sector de electrificación ferroviaria Uruguay Al Día",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "electrificación Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 17:23"
     },
     {
       "id": "8b90ae4cb83ced7e",
@@ -1649,6 +1765,30 @@
       "agregado": "2026-12-05 15:43"
     },
     {
+      "id": "04f5a99a72b4e888",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148edd311842d9bc67d223740d8ac8&url=https%3a%2f%2fwww.expreso.com.pe%2factualidad%2fcorte-de-agua-hoy-sabado-5-de-diciembre-en-distritos-de-lima-zonas-y-horarios-segun-reporte-de-sedapal-recibo-medidor-tuberias-servicio-potable-alcantarillado-noticia%2f1337387%2f&c=3095171141470241130&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148edd311842d9bc67d223740d8ac8&url=https%3A%2F%2Fwww.expreso.com.pe%2Factualidad%2Fcorte-de-agua-hoy-sabado-5-de-diciembre-en-distritos-de-lima-zonas-y-horarios-segun-reporte-de-sedapal-recibo-medidor-tuberias-servicio-potable-alcantarillado-noticia%2F1337387%2F&c=3095171141470241130&mkt=es-us",
+      "titulo": "Corte de agua hoy, sábado 5 de diciembre, en distritos de Lima: zonas y horarios, según reporte de Sedapal.",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-04",
+      "fecha_hecho": null,
+      "snippet": "Sedapal comunicó que hoy, 5 de diciembre de 2026, se ejecutará el corte de agua en varios distritos de Lima Metropolitana.",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:\"corte de agua\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 17:24"
+    },
+    {
       "id": "3587898a00b1b0ae",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOVdSSDhxNUEwT3pqWkR5Q0taLXhvd2NDTDhXRHl2TktKQVREbm5UVW16b1V1S0R1WnNTZnhFWURwM0xtbk1uRm5aQ3VSRzZYSmw3VUw3X1FvV3FHQm15eldsTjdVV2FkNTZzclNsdThIVEVpeXNTZEc1amxldW9TRUdCbGtYNDdPdHpPWjgxa1lfZTZFaUxzOWRwbmlyRUtURmpwdGVYWFBNdzZEcTZOenN0dXFwRWdDLVMtRzRITUxQOUxseFdUbjJxRmF1MmdUVlE?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOVdSSDhxNUEwT3pqWkR5Q0taLXhvd2NDTDhXRHl2TktKQVREbm5UVW16b1V1S0R1WnNTZnhFWURwM0xtbk1uRm5aQ3VSRzZYSmw3VUw3X1FvV3FHQm15eldsTjdVV2FkNTZzclNsdThIVEVpeXNTZEc1amxldW9TRUdCbGtYNDdPdHpPWjgxa1lfZTZFaUxzOWRwbmlyRUtURmpwdGVYWFBNdzZEcTZOenN0dXFwRWdDLVMtRzRITUxQOUxseFdUbjJxRmF1MmdUVlE",
@@ -1980,6 +2120,30 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-05 15:43"
+    },
+    {
+      "id": "7405fcc57b0239aa",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee4d65642cb90fe1a0095a788e9&url=https%3a%2f%2fwapa.pe%2focio%2f2026%2f12%2f04%2fcorte-agua-en-lima-sabado-5-diciembre-sedapal-revela-distritos-se-quedaran-sin-servicio-80988&c=17759877160522635047&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee4d65642cb90fe1a0095a788e9&url=https%3A%2F%2Fwapa.pe%2Focio%2F2026%2F12%2F04%2Fcorte-agua-en-lima-sabado-5-diciembre-sedapal-revela-distritos-se-quedaran-sin-servicio-80988&c=17759877160522635047&mkt=es-us",
+      "titulo": "CORTE DE AGUA en Lima este SÁBADO 5 de diciembre: Sedapal revela qué DISTRITOS se quedarán sin servicio hasta por 10 horas",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-04",
+      "fecha_hecho": null,
+      "snippet": "Sedapal ha comunicado un corte temporal del servicio de agua potable en dos distritos de Lima para este sábado 5 de diciembre. Descubre los sectores impactados y los horarios de restablecimiento.",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:Sedapal",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 17:24"
     },
     {
       "id": "b4efbbd8b9476c78",
@@ -2785,6 +2949,28 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-05 15:43"
+    },
+    {
+      "id": "99cf67cbda88a80e",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee4d65642cb90fe1a0095a788e9&url=https%3a%2f%2flarepublica.pe%2fsociedad%2f2026%2f12%2f03%2fsedapal-anuncia-corte-de-agua-total-desde-el-4-de-diciembre-en-lima-lista-de-distritos-incluidos-30678&c=2256661317898276438&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee4d65642cb90fe1a0095a788e9&url=https%3A%2F%2Flarepublica.pe%2Fsociedad%2F2026%2F12%2F03%2Fsedapal-anuncia-corte-de-agua-total-desde-el-4-de-diciembre-en-lima-lista-de-distritos-incluidos-30678&c=2256661317898276438&mkt=es-us",
+      "titulo": "¡Hasta 17 horas sin agua! Sedapal confirma corte del servicio desde este 4 de diciembre: revisa los distritos afectados",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-03",
+      "fecha_hecho": null,
+      "snippet": "¡Alerta! El 4 de diciembre de 2026, se cortará el suministro de agua en varios distritos. La interrupción del servicio podría durar hasta 17 horas.",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:Sedapal",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 17:24"
     },
     {
       "id": "e683a1c18244c226",
@@ -4110,6 +4296,28 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-05 15:43"
+    },
+    {
+      "id": "1e42ae105f8ff89b",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148eebfe674408ab2a6f32ed7a843a&url=https%3a%2f%2fwww.iagua.es%2fnoticias%2faecid%2fde-la-calle-al-hogar-el-reto-de-la-conectividad-al-alcantarillado-en-america-latina-y-el-caribe&c=6456287842371820629&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148eebfe674408ab2a6f32ed7a843a&url=https%3A%2F%2Fwww.iagua.es%2Fnoticias%2Faecid%2Fde-la-calle-al-hogar-el-reto-de-la-conectividad-al-alcantarillado-en-america-latina-y-el-caribe&c=6456287842371820629&mkt=es-us",
+      "titulo": "De la calle al hogar: el reto de la conectividad al alcantarillado en América Latina y el Caribe",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-03",
+      "fecha_hecho": null,
+      "snippet": "América Latina y el Caribe se enfrentan a una realidad crítica: solo el 49 % de la población cuenta con servicios de saneamiento gestionados de manera segura. L ...",
+      "temas": [
+        "Alcantarillado"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:alcantarillado Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 17:24"
     },
     {
       "id": "aca4b750ec375be1",
@@ -5817,6 +6025,30 @@
       "agregado": "2026-12-05 15:43"
     },
     {
+      "id": "76bea230573deb82",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148edd311842d9bc67d223740d8ac8&url=https%3a%2f%2felpopular.pe%2factualidad%2f2026%2f12%2f02%2fa-llenar-los-baldes-sedapal-anuncia-corte-de-agua-de-hasta-12-horas-este-jueves-3-de-diciembre-en-lima-revisa-aqui-las-zonas-y-horarios-24188&c=8742064345712065108&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148edd311842d9bc67d223740d8ac8&url=https%3A%2F%2Felpopular.pe%2Factualidad%2F2026%2F12%2F02%2Fa-llenar-los-baldes-sedapal-anuncia-corte-de-agua-de-hasta-12-horas-este-jueves-3-de-diciembre-en-lima-revisa-aqui-las-zonas-y-horarios-24188&c=8742064345712065108&mkt=es-us",
+      "titulo": "¡A LLENAR LOS BALDES! Sedapal anuncia CORTE DE AGUA de hasta 12 HORAS este jueves 03 de diciembre en Lima: revisa AQUÍ las zonas y horarios",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-02",
+      "fecha_hecho": null,
+      "snippet": "Sedapal suspenderá el suministro de agua potable durante varias horas este jueves 3 de diciembre de 2026. Conoce los distritos afectados y los horarios de reposición del servicio.",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:\"corte de agua\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 17:24"
+    },
+    {
       "id": "79fc7c880d17f444",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdGk3VmpIR2xPeHpyMllKWTFnbzAzajJRRkZ0UENmSTlpWWsza3U4cXFZS1FibWxKcW1GNWtmZTE4VkRxNnBzdHFKeUhtZ0FTWDRUTVBxdjJaMmpxMUhZSURFZkltVEhXMDRoS2V1YnFVVG1YaDhuTGpzeElNYkMxbUhVa3d3Ul95MHNVMl84Y09Yb3dIMC1HVnJfdzhVZlNrZENPczRjNFRKbDJlaHdVX05MR3B0SXVOQ19YZG5iMzRGSDlhbmZoSlNvYmt4TTBEckxQS2p4X2VHRkxzMlpzMTM0VXp1RnVf?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdGk3VmpIR2xPeHpyMllKWTFnbzAzajJRRkZ0UENmSTlpWWsza3U4cXFZS1FibWxKcW1GNWtmZTE4VkRxNnBzdHFKeUhtZ0FTWDRUTVBxdjJaMmpxMUhZSURFZkltVEhXMDRoS2V1YnFVVG1YaDhuTGpzeElNYkMxbUhVa3d3Ul95MHNVMl84Y09Yb3dIMC1HVnJfdzhVZlNrZENPczRjNFRKbDJlaHdVX05MR3B0SXVOQ19YZG5iMzRGSDlhbmZoSlNvYmt4TTBEckxQS2p4X2VHRkxzMlpzMTM0VXp1RnVf",
@@ -6149,6 +6381,30 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-05 15:43"
+    },
+    {
+      "id": "af55774536620f2d",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee4d65642cb90fe1a0095a788e9&url=https%3a%2f%2flibero.pe%2ftiempoextra%2f2026%2f12%2f01%2fsedapal-confirma-corte-de-agua-miercoles-2-de-diciembre-revisa-distritos-horarios-18700&c=10672337271544049629&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee4d65642cb90fe1a0095a788e9&url=https%3A%2F%2Flibero.pe%2Ftiempoextra%2F2026%2F12%2F01%2Fsedapal-confirma-corte-de-agua-miercoles-2-de-diciembre-revisa-distritos-horarios-18700&c=10672337271544049629&mkt=es-us",
+      "titulo": "Sedapal confirmó corte de agua del miércoles 2 de diciembre: revisa los distritos y horarios",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-02",
+      "fecha_hecho": null,
+      "snippet": "Sedapal programó la suspensión del servicio de agua potable para este miércoles 2 de diciembre. Conoce qué distritos de Lima serán afectados y los horarios.",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:Sedapal",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 17:24"
     },
     {
       "id": "b826578bbc7cc1be",
@@ -7826,6 +8082,30 @@
       "agregado": "2026-12-05 15:43"
     },
     {
+      "id": "5c62ac331cf2e8f0",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee4d65642cb90fe1a0095a788e9&url=https%3a%2f%2flarepublica.pe%2fsociedad%2f2026%2f12%2f02%2fcorte-de-agua-en-lima-este-3-de-diciembre-sedapal-suspendera-el-servicio-hasta-por-12-horas-en-5-distritos-27314&c=7825049166643738686&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee4d65642cb90fe1a0095a788e9&url=https%3A%2F%2Flarepublica.pe%2Fsociedad%2F2026%2F12%2F02%2Fcorte-de-agua-en-lima-este-3-de-diciembre-sedapal-suspendera-el-servicio-hasta-por-12-horas-en-5-distritos-27314&c=7825049166643738686&mkt=es-us",
+      "titulo": "Corte de agua en Lima este 3 de diciembre: Sedapal suspenderá el servicio hasta por 12 horas en 5 distritos",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-02",
+      "fecha_hecho": null,
+      "snippet": "Sedapal programó cortes de agua para este jueves 3 de diciembre en cinco distritos de Lima. Conoce las urbanizaciones afectadas y los horarios de suspensión.",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:Sedapal",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 17:24"
+    },
+    {
       "id": "b37b8f05a1029c12",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNanRxb0JFZm1JVjJ6c3N3ZmhIUHBST1N1V3IzOUE3ZU8zaFhBOWUyNW9iV080SU1xUXkwMHRBUW5kNVJpWGR4eW8yc1F1aW9XcnFfQ3hBTDExNk9uWXp6NncwdnpObmo2SGlBZHRjU3EteFc0Q0kwVEFYbmdwMnFoLVVPcmRvRUdBTDVONWg3Yms1LVd2Ml82SkF2YlQ5N2xObkE?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNanRxb0JFZm1JVjJ6c3N3ZmhIUHBST1N1V3IzOUE3ZU8zaFhBOWUyNW9iV080SU1xUXkwMHRBUW5kNVJpWGR4eW8yc1F1aW9XcnFfQ3hBTDExNk9uWXp6NncwdnpObmo2SGlBZHRjU3EteFc0Q0kwVEFYbmdwMnFoLVVPcmRvRUdBTDVONWg3Yms1LVd2Ml82SkF2YlQ5N2xObkE",
@@ -7968,6 +8248,30 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-05 15:43"
+    },
+    {
+      "id": "bee7b79aa54455b4",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148edd311842d9bc67d223740d8ac8&url=https%3a%2f%2felcomercio.pe%2frespuestas%2fa-que-hora%2fcorte-de-agua-hoy-en-lima-horarios-zonas-afectadas-y-cuando-volvera-el-servicio-segun-sedapal-tdpe-noticia%2f&c=11927661266670987018&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148edd311842d9bc67d223740d8ac8&url=https%3A%2F%2Felcomercio.pe%2Frespuestas%2Fa-que-hora%2Fcorte-de-agua-hoy-en-lima-horarios-zonas-afectadas-y-cuando-volvera-el-servicio-segun-sedapal-tdpe-noticia%2F&c=11927661266670987018&mkt=es-us",
+      "titulo": "Corte de agua HOY, jueves 3 de diciembre: horarios y zonas afectadas en Lima",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-02",
+      "fecha_hecho": null,
+      "snippet": "Sedapal informó que suspenderá el servicio de agua potable en distintos sectores de Lima los días 1 y 2 de diciembre. Conoce qué distritos y zonas serán afectados, cuánto durará el corte y cuáles son ...",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:\"corte de agua\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 17:24"
     },
     {
       "id": "1672544f9971586b",
@@ -9626,6 +9930,30 @@
       "agregado": "2026-12-05 09:04"
     },
     {
+      "id": "145fd23358bf2af8",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee4d65642cb90fe1a0095a788e9&url=https%3a%2f%2felpopular.pe%2factualidad%2f2026%2f12%2f01%2fhasta-12-horas-sin-servicio-sedapal-confirma-corte-de-agua-este-miercoles-02-de-diciembre-en-6-distritos-de-lima-revisa-aqui-las-zonas-afectadas-34362&c=8589772371174076656&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee4d65642cb90fe1a0095a788e9&url=https%3A%2F%2Felpopular.pe%2Factualidad%2F2026%2F12%2F01%2Fhasta-12-horas-sin-servicio-sedapal-confirma-corte-de-agua-este-miercoles-02-de-diciembre-en-6-distritos-de-lima-revisa-aqui-las-zonas-afectadas-34362&c=8589772371174076656&mkt=es-us",
+      "titulo": "¡HASTA 12 HORAS SIN SERVICIO! Sedapal confirma CORTE DE AGUA este miércoles 02 de diciembre en 6 distritos de Lima: revisa AQUÍ las zonas afectadas",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-01",
+      "fecha_hecho": null,
+      "snippet": "Sedapal suspenderá temporalmente el suministro de agua potable en seis distritos de Lima este miércoles 2 de diciembre. En algunas zonas, el servicio retornará durante la madrugada del jueves 3.",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:Sedapal",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 17:24"
+    },
+    {
       "id": "190cd117fc88ddeb",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOVN2blBDVm40VlJzcWhBOXI0OXMwUTQ2T2thUUNWa2hNd1pWaU9rcGY4SWJITno1aGZvWkhEbmlUZlVoT3NqSzhETE9KUEF1RS1URjkwN0t4RE01OFF5empjV0QxbmtJNUlHR3BtLVZRSTF2T191YWtOX0VheWZhejFycUg0MDZLeTRIYjBlTnM2YXdFYkhuai1qMlZOeW1WQU83RU5GbjVBem9ST2NqRzg0TUR6N1VkbldUczFfNjVTT3lKV1RzLXZEVVRLSjc4VlB3RHBZNG1Ddw?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOVN2blBDVm40VlJzcWhBOXI0OXMwUTQ2T2thUUNWa2hNd1pWaU9rcGY4SWJITno1aGZvWkhEbmlUZlVoT3NqSzhETE9KUEF1RS1URjkwN0t4RE01OFF5empjV0QxbmtJNUlHR3BtLVZRSTF2T191YWtOX0VheWZhejFycUg0MDZLeTRIYjBlTnM2YXdFYkhuai1qMlZOeW1WQU83RU5GbjVBem9ST2NqRzg0TUR6N1VkbldUczFfNjVTT3lKV1RzLXZEVVRLSjc4VlB3RHBZNG1Ddw",
@@ -10320,6 +10648,31 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-02 06:06"
+    },
+    {
+      "id": "32beb5fe9c32e784",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORzVXcXJ6dlN1dmVwME04Um51OXc4WVJXWXk1S2gyeGpGOFp1N1ZadlNTOHJ0cllyT1BidlhBRmp2WlgxX1hQMm5jUEtuUzFRQ05TN0phWE9iZUFLaU9xV012NWsxQ2Nrby1DTkdPV2NPTzNVT0JzTjdCVk5OWjNlM2QzVXRuT0NTZVR4cWhiNEdMTXpnRUZVcjVkc2FQdw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMingFBVV95cUxORzVXcXJ6dlN1dmVwME04Um51OXc4WVJXWXk1S2gyeGpGOFp1N1ZadlNTOHJ0cllyT1BidlhBRmp2WlgxX1hQMm5jUEtuUzFRQ05TN0phWE9iZUFLaU9xV012NWsxQ2Nrby1DTkdPV2NPTzNVT0JzTjdCVk5OWjNlM2QzVXRuT0NTZVR4cWhiNEdMTXpnRUZVcjVkc2FQdw",
+      "titulo": "Lima y Callao tendrán cortes de luz de HASTA 10 HORAS este 1 y 2 de diciembre: Revisa los distritos, horarios - Perú 21",
+      "fuente": "Perú 21",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-01",
+      "fecha_hecho": null,
+      "snippet": "Lima y Callao tendrán cortes de luz de HASTA 10 HORAS este 1 y 2 de diciembre: Revisa los distritos, horarios Perú 21",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Callao",
+        "Lima"
+      ],
+      "score": 3,
+      "query": "\"corte de luz\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 17:23"
     },
     {
       "id": "5baaa019d9f2b81b",
@@ -11030,6 +11383,28 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-05 09:04"
+    },
+    {
+      "id": "6f0ed34c9393652b",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee148254909999e681829ec8f02&url=https%3a%2f%2fpachamamaradio.org%2fdesague-colapsado-expone-a-trabajadores-y-ciudadanos-a-olores-nauseabundos-en-la-municipalidad-de-san-roman%2f&c=6551413087514649461&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b148ee148254909999e681829ec8f02&url=https%3A%2F%2Fpachamamaradio.org%2Fdesague-colapsado-expone-a-trabajadores-y-ciudadanos-a-olores-nauseabundos-en-la-municipalidad-de-san-roman%2F&c=6551413087514649461&mkt=es-us",
+      "titulo": "Desagüe colapsado expone a trabajadores y ciudadanos a olores nauseabundos en la Municipalidad de San Román",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-01",
+      "fecha_hecho": null,
+      "snippet": "Karina Pinto advirtió que la reparación requeriría romper parte de la infraestructura municipal, mientras continúan las atenciones en Registro Civil ...",
+      "temas": [
+        "Alcantarillado"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:desagüe Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 17:24"
     },
     {
       "id": "87ab3f5d2a2d00ae",
@@ -12242,5 +12617,5 @@
       "agregado": "2026-12-02 06:06"
     }
   ],
-  "n": 529
+  "n": 545
 }
