@@ -1,6 +1,6 @@
 {
   "mes": "2026-01",
-  "actualizado": "2026-12-04 22:08",
+  "actualizado": "2026-12-05 09:04",
   "items": [
     {
       "id": "92ea08055726643a",
@@ -4502,6 +4502,28 @@
       "agregado": "2026-12-04 22:08"
     },
     {
+      "id": "efaf263b32a3ba12",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1419f78e314c57bac8ce9994ddcec4&url=https%3a%2f%2fgestion.pe%2feconomia%2felectrificacion-no-cierra-su-brecha-ni-en-peru-urbano-ni-rural-como-varia-su-presupuesto-noticia%2f&c=6468468999455001533&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1419f78e314c57bac8ce9994ddcec4&url=https%3A%2F%2Fgestion.pe%2Feconomia%2Felectrificacion-no-cierra-su-brecha-ni-en-peru-urbano-ni-rural-como-varia-su-presupuesto-noticia%2F&c=6468468999455001533&mkt=es-us",
+      "titulo": "Electrificación no cierra su brecha en Perú: ni en urbano ni rural, ¿cómo varía su presupuesto?",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-01-28",
+      "fecha_hecho": null,
+      "snippet": "En Gestión, valoramos profundamente la labor periodística que realizamos para mantenerlos informados.Por ello, les recordamos que no está permitido, reproducir, comercializar, distribuir, copiar total ...",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:electrificación Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-05 09:04"
+    },
+    {
       "id": "1e80a8d4aa6e791d",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPeHlnY09HZnctRWcxNThiWmhmUHMxcTVnQWRHWGN2Y1AyRWVxajAtV3hKTHdaNUZTMndBdEhRYUhySHdSM29EUkZnbXBaQ2RXZ3RjcEpnazVUTk84SDNxV2xZVldSaU0zMHNrSXh1ZXU1Q3RwNmZQeVdnTE9GdkRqV1ZwVzBiY3I0YlNQYXhNNmRjUWhld0tlTHZ3RU5xRzBja0xQVUdzbXF0T0hRZVAtWDBJNC1vZFBMOGV4QlZqYjRUcjM2NXRSb1JvbVgtYk1nLTNkYW9peTZLSnpCWnM3VGtTcGY3bFhBTi0xV3JFeTFvS2d0X1Jrd1F1X1pCVVXSAYQCQVVfeXFMTldEZHRrYkZCN1F1TzBQSG5DcTFrZjNoV2s1MlZEeGs3TkJtbjN5Ml96NkFkTVlaVTNXVDM1R1JQMHEwS1d0U0dnUXR5Yks0Q2pKQmtWUmxfRTFMT0FtZWFUWmJ3U182M3hSVE1RV2NhUkp1Sm9lcW9kVXE1LWtiTVdtN1JHVURWMTJfUlpPU2Z5WVpmRjVObXROeTVtZE5Wd3N2Nmttd3NuR0wwTlltXzc1OWQxdkNuVmYzNDRaZlh3b3dBakFXRXJmR1Zsbjl6aUVVdzg5UDh5VEpLYW9wcXJGRE9tdzFiQWVVZGF1cHJRTno4cUFWN0VuVG5reTYwY09ZTmk?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPeHlnY09HZnctRWcxNThiWmhmUHMxcTVnQWRHWGN2Y1AyRWVxajAtV3hKTHdaNUZTMndBdEhRYUhySHdSM29EUkZnbXBaQ2RXZ3RjcEpnazVUTk84SDNxV2xZVldSaU0zMHNrSXh1ZXU1Q3RwNmZQeVdnTE9GdkRqV1ZwVzBiY3I0YlNQYXhNNmRjUWhld0tlTHZ3RU5xRzBja0xQVUdzbXF0T0hRZVAtWDBJNC1vZFBMOGV4QlZqYjRUcjM2NXRSb1JvbVgtYk1nLTNkYW9peTZLSnpCWnM3VGtTcGY3bFhBTi0xV3JFeTFvS2d0X1Jrd1F1X1pCVVXSAYQCQVVfeXFMTldEZHRrYkZCN1F1TzBQSG5DcTFrZjNoV2s1MlZEeGs3TkJtbjN5Ml96NkFkTVlaVTNXVDM1R1JQMHEwS1d0U0dnUXR5Yks0Q2pKQmtWUmxfRTFMT0FtZWFUWmJ3U182M3hSVE1RV2NhUkp1Sm9lcW9kVXE1LWtiTVdtN1JHVURWMTJfUlpPU2Z5WVpmRjVObXROeTVtZE5Wd3N2Nmttd3NuR0wwTlltXzc1OWQxdkNuVmYzNDRaZlh3b3dBakFXRXJmR1Zsbjl6aUVVdzg5UDh5VEpLYW9wcXJGRE9tdzFiQWVVZGF1cHJRTno4cUFWN0VuVG5reTYwY09ZTmk",
@@ -8001,5 +8023,5 @@
       "descartar": false
     }
   ],
-  "n": 339
+  "n": 340
 }
