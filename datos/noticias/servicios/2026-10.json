@@ -1,6 +1,6 @@
 {
   "mes": "2026-10",
-  "actualizado": "2026-12-06 09:10",
+  "actualizado": "2026-12-06 15:46",
   "items": [
     {
       "id": "dd548597ed8b8bea",
@@ -31141,6 +31141,31 @@
       "agregado": "2026-12-06 09:10"
     },
     {
+      "id": "308472b4505b62e3",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15c99181b943668ab583467e34bd4a&url=https%3a%2f%2fwww.exitosanoticias.pe%2factualidad%2fcorte-luz-lima-callao-26-27-octubre-distritos-zonas-afectadas-horarios-n186859&c=6346470611668953215&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15c99181b943668ab583467e34bd4a&url=https%3A%2F%2Fwww.exitosanoticias.pe%2Factualidad%2Fcorte-luz-lima-callao-26-27-octubre-distritos-zonas-afectadas-horarios-n186859&c=6346470611668953215&mkt=es-us",
+      "titulo": "Corte de LUZ en Lima y Callao el 26 y 27 de octubre: distritos, zonas afectadas y horarios",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-10-26",
+      "fecha_hecho": null,
+      "snippet": "Pluz Perú anuncia que habrá un nuevo corte de luz programado para el 26 y 27 de octubre en distritos de Lima y el Callao. Conoce cuáles serán las zonas afectadas y los horarios.",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Callao",
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:\"corte de luz\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-06 15:46"
+    },
+    {
       "id": "4681e56c2de10a9f",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQY241S0Y4U0pWN1dMVkdpd0pCS3JjZldGbjJyM1ZFdWhTeXJvckFkN2xleEtfTzljV3l2WUI5MWtWRW1xekJzbFlGNlhXM1B1RUVnT1NMYmxpOVJWWlNzVHFfLVk1bFBLRmZxQjJIRnF1LUJxNjgtTzU0a1ZNMnBON1ZraUhCU09wUThrclh4Y3NoM3dhbWVmNlNnX3RWY0RfbkVsSEdFdDJfVFdIdGtyY0ktZUQwTUl6SnpMS050Y0trdHB6Y0Q3ajNkaTNfdFdra2JhV0ljWE1QZFVZTUtILW84SQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQY241S0Y4U0pWN1dMVkdpd0pCS3JjZldGbjJyM1ZFdWhTeXJvckFkN2xleEtfTzljV3l2WUI5MWtWRW1xekJzbFlGNlhXM1B1RUVnT1NMYmxpOVJWWlNzVHFfLVk1bFBLRmZxQjJIRnF1LUJxNjgtTzU0a1ZNMnBON1ZraUhCU09wUThrclh4Y3NoM3dhbWVmNlNnX3RWY0RfbkVsSEdFdDJfVFdIdGtyY0ktZUQwTUl6SnpMS050Y0trdHB6Y0Q3ajNkaTNfdFdra2JhV0ljWE1QZFVZTUtILW84SQ",
@@ -36384,6 +36409,31 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-11-02 08:04"
+    },
+    {
+      "id": "70dc57dad7e099c5",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15c99181b943668ab583467e34bd4a&url=https%3a%2f%2fwapa.pe%2focio%2f2026%2f10%2f25%2fcorte-luz-domingo-25-octubre-anuncian-interrupcion-servicio-10-horas-776600&c=3386920016961505965&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15c99181b943668ab583467e34bd4a&url=https%3A%2F%2Fwapa.pe%2Focio%2F2026%2F10%2F25%2Fcorte-luz-domingo-25-octubre-anuncian-interrupcion-servicio-10-horas-776600&c=3386920016961505965&mkt=es-us",
+      "titulo": "¿Corte de LUZ este DOMINGO 25 de OCTUBRE? Anuncian INTERRUPCIÓN del servicio de hasta 10 HORAS",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-10-24",
+      "fecha_hecho": null,
+      "snippet": "Chicama / Ascope: Sausal, Salinar, Quemazón, Pampa de Jaguey y La Botella 8:00 a.m. – 5:00 p.m. Trujillo: urb. San Miguel, Girasoles de San Isidro y Alto Mochica 8 ...",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "San Miguel",
+        "Trujillo"
+      ],
+      "score": 3,
+      "query": "bing:\"corte de luz\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-06 15:46"
     },
     {
       "id": "9ed5f9bb884d5abe",
@@ -94568,6 +94618,28 @@
       "agregado": "2026-12-06 09:10"
     },
     {
+      "id": "25fd2eec7f278b38",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15c99181b943668ab583467e34bd4a&url=https%3a%2f%2fwww.infobae.com%2fperu%2f2026%2f10%2f13%2fcomo-saber-si-hay-corte-de-luz-programado-en-mi-zona-guia-de-consulta-por-dni%2f&c=7424986121320480410&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15c99181b943668ab583467e34bd4a&url=https%3A%2F%2Fwww.infobae.com%2Fperu%2F2026%2F10%2F13%2Fcomo-saber-si-hay-corte-de-luz-programado-en-mi-zona-guia-de-consulta-por-dni%2F&c=7424986121320480410&mkt=es-us",
+      "titulo": "¿Cómo saber si hay corte de luz programado en mi zona?: Guía de consulta por DNI",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-10-13",
+      "fecha_hecho": null,
+      "snippet": "El número de suministro o de cliente, disponible en el recibo de electricidad, permite identificar el servicio y realizar consultas en los portales oficiales de las compañías Por Alejandro Aguilar Los ...",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:\"corte de luz\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-06 15:46"
+    },
+    {
       "id": "6cdda54be8a0991b",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQazhCQ0NpTWFkZ1FuUVdwVmtmcVZSLU1QT01ZSVdYZUc2WElyZDczMGRESVphUXlrUTh2NFpXRjBocXlaVTFxM3h3SDlZRXlXN1hPRk93UlY5M3k2cGYxSmVVSEFfeVBNamlKRzNqZTVmNTNvNHlwcXlCMkRIcjNfQzFJSlJSVW5aMlhJR3BlRGlpYm1OT3NPUTdabUZkd05LLXEzbW44VEs3cWlGdjVyVHlNeHpiQVJ3cl84Z3hqaVF3VVlVS0R4ajZ4Z000RzVwMWg5OVlQcUdmRXZ5X3BvZS0wZm5sdFEz?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQazhCQ0NpTWFkZ1FuUVdwVmtmcVZSLU1QT01ZSVdYZUc2WElyZDczMGRESVphUXlrUTh2NFpXRjBocXlaVTFxM3h3SDlZRXlXN1hPRk93UlY5M3k2cGYxSmVVSEFfeVBNamlKRzNqZTVmNTNvNHlwcXlCMkRIcjNfQzFJSlJSVW5aMlhJR3BlRGlpYm1OT3NPUTdabUZkd05LLXEzbW44VEs3cWlGdjVyVHlNeHpiQVJ3cl84Z3hqaVF3VVlVS0R4ajZ4Z000RzVwMWg5OVlQcUdmRXZ5X3BvZS0wZm5sdFEz",
@@ -135084,5 +135156,5 @@
       "agregado": "2026-10-02 13:04"
     }
   ],
-  "n": 5774
+  "n": 5777
 }
