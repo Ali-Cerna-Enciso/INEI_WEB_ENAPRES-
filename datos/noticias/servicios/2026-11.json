@@ -1,6 +1,6 @@
 {
   "mes": "2026-11",
-  "actualizado": "2026-12-08 11:11",
+  "actualizado": "2026-12-08 18:47",
   "items": [
     {
       "id": "e1f3d2ce12308988",
@@ -1587,6 +1587,30 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-08 11:11"
+    },
+    {
+      "id": "bcd08de3ccb104ae",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b189711587e48cc90382caf23c60590&url=https%3a%2f%2fwww.infobae.com%2fperu%2f2026%2f11%2f30%2fsedapal-corte-de-agua-afectara-varias-zonas-de-siete-distritos-de-lima-este-1-y-2-de-diciembre%2f&c=17519398946808419513&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b189711587e48cc90382caf23c60590&url=https%3A%2F%2Fwww.infobae.com%2Fperu%2F2026%2F11%2F30%2Fsedapal-corte-de-agua-afectara-varias-zonas-de-siete-distritos-de-lima-este-1-y-2-de-diciembre%2F&c=17519398946808419513&mkt=es-us",
+      "titulo": "Sedapal: corte de agua afectará este 2 de diciembre varias zonas de estos distritos de Lima",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-30",
+      "fecha_hecho": null,
+      "snippet": "La empresa estatal ejecutará labores técnicas de mantenimiento durante las dos primeras jornadas de diciembre, por lo cual varias familias de la capital deberán almacenar el recurso básico para evitar ...",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:Sedapal",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
     },
     {
       "id": "5b86a75b84cbe85b",
@@ -5017,6 +5041,28 @@
       "agregado": "2026-12-08 11:11"
     },
     {
+      "id": "460763eaa21c4907",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18971b808a4b6989f40da175d49333&url=https%3a%2f%2fwww.infobae.com%2fperu%2f2026%2f11%2f29%2flicitaciones-con-el-sello-de-ecopetrol-bajo-lupa-piden-revisar-certificaciones-en-procesos-de-seal-e-hidrandina%2f&c=11529264200546331157&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18971b808a4b6989f40da175d49333&url=https%3A%2F%2Fwww.infobae.com%2Fperu%2F2026%2F11%2F29%2Flicitaciones-con-el-sello-de-ecopetrol-bajo-lupa-piden-revisar-certificaciones-en-procesos-de-seal-e-hidrandina%2F&c=11529264200546331157&mkt=es-us",
+      "titulo": "Licitaciones con el sello de Ecopetrol bajo lupa: piden revisar certificaciones en procesos de SEAL e Hidrandina",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-29",
+      "fecha_hecho": null,
+      "snippet": "El pedido de revisión también alcanza al Ministerio de Energía y Minas, por un certificado usado en el proyecto de electrificación rural de Alto Nanay ...",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:Hidrandina",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
+    },
+    {
       "id": "04794d117af55c95",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTl9kTFY0WG84NXAxLVlUdUdEQ19mZ3J3QW5PTTIyNFpMeDF2TmtHQTJzRWx4TkoxTFN2cnExQ3ltNHdSYTBsT2VnYmI3N21kdUNobmVET2NvcGgxa1NETWlocF9Ma29ZbkZKSy02VHliU0dtNDhEYzNlM1ZDZC1RNEZQNUxzWHhaRUNjUEZ2UFFvUlIwal9FemtlNnJ3OVN6aGdtUVc3c19rNnl4U0Z2YVF1blhqWWpqWWZ2UlNaRFZsQTRTdG1nY25UdVRlWmNZX1FhOVo4aFpBSmVlNnJ3UHY2c2Z2YjRPWkV1ZA?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTl9kTFY0WG84NXAxLVlUdUdEQ19mZ3J3QW5PTTIyNFpMeDF2TmtHQTJzRWx4TkoxTFN2cnExQ3ltNHdSYTBsT2VnYmI3N21kdUNobmVET2NvcGgxa1NETWlocF9Ma29ZbkZKSy02VHliU0dtNDhEYzNlM1ZDZC1RNEZQNUxzWHhaRUNjUEZ2UFFvUlIwal9FemtlNnJ3OVN6aGdtUVc3c19rNnl4U0Z2YVF1blhqWWpqWWZ2UlNaRFZsQTRTdG1nY25UdVRlWmNZX1FhOVo4aFpBSmVlNnJ3UHY2c2Z2YjRPWkV1ZA",
@@ -5763,6 +5809,28 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-08 11:11"
+    },
+    {
+      "id": "bafabf074cc1d9ee",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b189723708a4bf2926eed57341cc048&url=https%3a%2f%2fwww.iagua.es%2fnoticias%2fredaccion%2fel-grupo-bid-destina-800-millones-de-dolares-a-agua-y-saneamiento-en-peru&c=8570699722324615488&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b189723708a4bf2926eed57341cc048&url=https%3A%2F%2Fwww.iagua.es%2Fnoticias%2Fredaccion%2Fel-grupo-bid-destina-800-millones-de-dolares-a-agua-y-saneamiento-en-peru&c=8570699722324615488&mkt=es-us",
+      "titulo": "El Grupo BID destina 800 millones de dólares a agua y saneamiento en Perú",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-29",
+      "fecha_hecho": null,
+      "snippet": "El BID ofrece a Perú hasta 10.000 M$ para 2027-2030, con 1.200 M$ frente a El Niño, de los que 800 M$ serán para agua, saneamiento y drenaje.",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:\"agua y saneamiento\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
     },
     {
       "id": "aaab815ee544137f",
@@ -11625,6 +11693,28 @@
       "agregado": "2026-12-08 11:11"
     },
     {
+      "id": "9ecaf4f3ff4171bb",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18971b808a4b6989f40da175d49333&url=https%3a%2f%2fwapa.pe%2focio%2f2026%2f11%2f28%2fhidrandina-confirma-corte-electricidad-sabado-28-noviembre-revisa-tu-zona-sera-afectada-1282652&c=1919164339766605952&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18971b808a4b6989f40da175d49333&url=https%3A%2F%2Fwapa.pe%2Focio%2F2026%2F11%2F28%2Fhidrandina-confirma-corte-electricidad-sabado-28-noviembre-revisa-tu-zona-sera-afectada-1282652&c=1919164339766605952&mkt=es-us",
+      "titulo": "¡ALERTA! Hidrandina anuncia CORTE DE LUZ de hasta 12 HORAS este sábado 28 de noviembre: consulta las zonas afectadas",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-27",
+      "fecha_hecho": null,
+      "snippet": "Este sábado 28 de noviembre varias áreas experimentarán un corte de electricidad. Los residentes deben prepararse para la suspensión del servicio.",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:Hidrandina",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
+    },
+    {
       "id": "ed2411cf60e0f8fd",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS3Q5dWpMT1Y1V3ZGYXZCdXZlSmRUQmpINXc5NGQweUlUQlJqakZnTnBaWE9FRS1Bc1hYdGVSLVAxNUJ5RDgxa1hCV2RORG92MnNsaHkwdGgyZHl4V1lfajhlYWY0ZDZUWFBockVYNGRYcmU5dXlycGlBSXZaM081czVqUV9DM0UzcjBxSDFNODZkcjAxMUp0VWtYYlgzempaZ0dHbTc2SzZtMWdvS0VoWmk0S0JCUGVDbnkzLUpzN1lDcFJMT3RXWG9kODQ5XzBRY21TRnRkWQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS3Q5dWpMT1Y1V3ZGYXZCdXZlSmRUQmpINXc5NGQweUlUQlJqakZnTnBaWE9FRS1Bc1hYdGVSLVAxNUJ5RDgxa1hCV2RORG92MnNsaHkwdGgyZHl4V1lfajhlYWY0ZDZUWFBockVYNGRYcmU5dXlycGlBSXZaM081czVqUV9DM0UzcjBxSDFNODZkcjAxMUp0VWtYYlgzempaZ0dHbTc2SzZtMWdvS0VoWmk0S0JCUGVDbnkzLUpzN1lDcFJMT3RXWG9kODQ5XzBRY21TRnRkWQ",
@@ -13174,6 +13264,28 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-08 11:11"
+    },
+    {
+      "id": "bbbb04b25d572d1e",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18971b808a4b6989f40da175d49333&url=https%3a%2f%2fwww.exitosanoticias.pe%2factualidad%2fcronograma-corte-luz-28-noviembre-conoce-distritos-veran-afectados-sabado-n189139&c=14759370944936640648&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18971b808a4b6989f40da175d49333&url=https%3A%2F%2Fwww.exitosanoticias.pe%2Factualidad%2Fcronograma-corte-luz-28-noviembre-conoce-distritos-veran-afectados-sabado-n189139&c=14759370944936640648&mkt=es-us",
+      "titulo": "Cronograma de corte de luz el 28 de noviembre: conoce qué distritos se verán afectados este sábado",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-27",
+      "fecha_hecho": null,
+      "snippet": "¿Tu hogar no tendrá electricidad? Revisa qué distritos se verán afectados por el corte de luz programado para este sábado 28 de noviembre, según Hidrandina. ¿Tu zona está en la lista?",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:Hidrandina",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
     },
     {
       "id": "0202996738b8ac5d",
@@ -15618,6 +15730,28 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-08 11:11"
+    },
+    {
+      "id": "e79013dcd87be918",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18970c5a124c4cb431ef6775e82ef2&url=https%3a%2f%2fwww.exitosanoticias.pe%2factualidad%2fhasta-8-horas-electricidad-anuncian-corte-luz-27-noviembre-distritos-zonas-afectadas-n189049&c=13205047577156925093&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18970c5a124c4cb431ef6775e82ef2&url=https%3A%2F%2Fwww.exitosanoticias.pe%2Factualidad%2Fhasta-8-horas-electricidad-anuncian-corte-luz-27-noviembre-distritos-zonas-afectadas-n189049&c=13205047577156925093&mkt=es-us",
+      "titulo": "¿Hasta 8 horas sin electricidad? Anuncian corte de LUZ el 27 de noviembre: distritos y zonas afectadas",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-26",
+      "fecha_hecho": null,
+      "snippet": "Revisa el cronograma de corte de luz programado para este viernes 27 de noviembre, donde se precisan los distritos y zonas afectadas, según el último reporte de Hidrandina.",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:\"corte de luz\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
     },
     {
       "id": "3efc125d4ff9a5b0",
@@ -21334,6 +21468,32 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-08 11:11"
+    },
+    {
+      "id": "3e982b307a1446dd",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18971b808a4b6989f40da175d49333&url=https%3a%2f%2felpopular.pe%2factualidad%2f2026%2f11%2f26%2f8-horas-sin-luz-hidrandina-anuncia-corte-de-electricidad-hoy-jueves-26-de-noviembre-revisa-aqui-las-zonas-y-horarios-afectados-2548962&c=10836682930857876528&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18971b808a4b6989f40da175d49333&url=https%3A%2F%2Felpopular.pe%2Factualidad%2F2026%2F11%2F26%2F8-horas-sin-luz-hidrandina-anuncia-corte-de-electricidad-hoy-jueves-26-de-noviembre-revisa-aqui-las-zonas-y-horarios-afectados-2548962&c=10836682930857876528&mkt=es-us",
+      "titulo": "¡8 HORAS SIN LUZ! Hidrandina anuncia CORTE de electricidad HOY, jueves 26 de noviembre: revisa AQUÍ las zonas y horarios afectados",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-25",
+      "fecha_hecho": null,
+      "snippet": "Hidrandina anunció la suspensión temporal del servicio eléctrico en sectores de La Libertad y Áncash. Algunas viviendas permanecerán hasta ocho horas sin electricidad.",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Áncash",
+        "Ancash",
+        "La Libertad"
+      ],
+      "score": 3,
+      "query": "bing:Hidrandina",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
     },
     {
       "id": "91456a3143ba7334",
@@ -28663,6 +28823,31 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-08 11:11"
+    },
+    {
+      "id": "162d55238b8f3e7a",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1897133b864d2c9448cb72a058c6f2&url=https%3a%2f%2fandina.pe%2fagencia%2fnoticia-chavimochic-suspende-entrega-agua-potable-a-sedalib-inusual-coloracion-rio-santa-1101350.aspx&c=17474550094857500881&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1897133b864d2c9448cb72a058c6f2&url=https%3A%2F%2Fandina.pe%2Fagencia%2Fnoticia-chavimochic-suspende-entrega-agua-potable-a-sedalib-inusual-coloracion-rio-santa-1101350.aspx&c=17474550094857500881&mkt=es-us",
+      "titulo": "Chavimochic suspende entrega de agua potable a Sedalib por inusual coloración de río Santa",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-24",
+      "fecha_hecho": null,
+      "snippet": "Ante el cambio de coloración del río Santa, en la región Áncash, el Proyecto Especial Chavimochic (Pech) suspendió desde este miércoles 25 de noviembre la entrega de agua potable a la empresa Sedalib ...",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Áncash",
+        "Ancash"
+      ],
+      "score": 3,
+      "query": "bing:Sedalib",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
     },
     {
       "id": "9f8b933658f455c9",
@@ -36235,6 +36420,30 @@
       "agregado": "2026-12-08 11:11"
     },
     {
+      "id": "08fe9a4b9c8a3ce5",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18970c5a124c4cb431ef6775e82ef2&url=https%3a%2f%2flibero.pe%2ftiempoextra%2f2026%2f11%2f20%2fcorte-de-luz-sabado-21-domingo-22-de-noviembre-distritos-de-lima-tendran-servicio-horarios-confirmados-pluz-peru-1829160&c=3469666910397726177&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18970c5a124c4cb431ef6775e82ef2&url=https%3A%2F%2Flibero.pe%2Ftiempoextra%2F2026%2F11%2F20%2Fcorte-de-luz-sabado-21-domingo-22-de-noviembre-distritos-de-lima-tendran-servicio-horarios-confirmados-pluz-peru-1829160&c=3469666910397726177&mkt=es-us",
+      "titulo": "Corte de luz HOY, domingo 22 de noviembre: qué distritos de Lima no tendrán servicio y horarios",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-22",
+      "fecha_hecho": null,
+      "snippet": "Pluz Perú anunció cortes programados de energía eléctrica para este sábado 21 y domingo 22 de noviembre en distintos distritos de Lima.",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:\"corte de luz\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
+    },
+    {
       "id": "822ffee7ea2fc4ee",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b045db100c447fb87515bfea8ebafb3&url=https%3a%2f%2fwww.expreso.com.pe%2factualidad%2fcorte-de-agua-hoy-lunes-23-de-noviembre-en-distritos-de-lima-zonas-y-horarios-segun-reporte-de-sedapal-recibo-medidor-tuberias-servicio-potable-alcantarillado-noticia%2f1334253%2f&c=14547380344043050475&mkt=es-us",
       "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b045db100c447fb87515bfea8ebafb3&url=https%3A%2F%2Fwww.expreso.com.pe%2Factualidad%2Fcorte-de-agua-hoy-lunes-23-de-noviembre-en-distritos-de-lima-zonas-y-horarios-segun-reporte-de-sedapal-recibo-medidor-tuberias-servicio-potable-alcantarillado-noticia%2F1334253%2F&c=14547380344043050475&mkt=es-us",
@@ -39216,6 +39425,31 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-02 23:33"
+    },
+    {
+      "id": "18c2bab83459e9b1",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18970c5a124c4cb431ef6775e82ef2&url=https%3a%2f%2felcomercio.pe%2fnoticias%2fcorte-de-luz%2f&c=8799504699618381161&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18970c5a124c4cb431ef6775e82ef2&url=https%3A%2F%2Felcomercio.pe%2Fnoticias%2Fcorte-de-luz%2F&c=8799504699618381161&mkt=es-us",
+      "titulo": "Corte de luz",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-21",
+      "fecha_hecho": null,
+      "snippet": "Pluz Energía dio a conocer el nuevo corte programado que afectará a algunos distritos de Lima y Callao. Conoce aquí si tu hogar se verá afectado ... Este fin de semana algunos distritos no contarán ...",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Callao",
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:\"corte de luz\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
     },
     {
       "id": "5897b7e98c32372a",
@@ -57453,6 +57687,30 @@
       "agregado": "2026-12-08 11:11"
     },
     {
+      "id": "daca3b23c986a6d1",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18970e3ec34bb89537ea45ef99d05b&url=https%3a%2f%2flarepublica.pe%2fverificador%2f2026%2f11%2f19%2fagua-y-desague-en-lambayeque-aciertan-los-planes-de-gobierno-de-fuerza-popular-y-somos-peru-en-los-problemas-hidricos-573876&c=4128648779788695154&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18970e3ec34bb89537ea45ef99d05b&url=https%3A%2F%2Flarepublica.pe%2Fverificador%2F2026%2F11%2F19%2Fagua-y-desague-en-lambayeque-aciertan-los-planes-de-gobierno-de-fuerza-popular-y-somos-peru-en-los-problemas-hidricos-573876&c=4128648779788695154&mkt=es-us",
+      "titulo": "Agua y desagüe en Lambayeque: ¿aciertan los planes de gobierno de Fuerza Popular y Somos Perú en los problemas hídricos?",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-18",
+      "fecha_hecho": null,
+      "snippet": "Lambayeque es una de las regiones en las que se realizará una segunda vuelta electoral para elegir al próximo gobernador regional, luego de que ningún candidato obtuviera más del 30% en los comicios ...",
+      "temas": [
+        "Alcantarillado"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lambayeque"
+      ],
+      "score": 3,
+      "query": "bing:desagüe Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
+    },
+    {
       "id": "8e950a066f672451",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORTBEcEYzMlhWb19ZTFU4TDhsYmE3WjhtQkZsbEdMMmtIZFlQbFJpWHpkVVlaYnZ2RjBlVjVFLVJrNWxTeUktci13QkRiQXZEYlJZVUgwMmc2VlBRbFNJZVpPcTVUay1IcnNaXzJsMjRyTEk4ME0zNEZGS2VGN0RJd1VKTnc5SDR0emNMOFBid0RmNVVTa241WkU1VGR5WTBwX3VpZGpDTUp0c2Y5VlJSODlVTi1JNEViazdzNVlWUkU0YjJrVHFobGFUeGFzR2tFdE5hYy1QQ0NJdw?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORTBEcEYzMlhWb19ZTFU4TDhsYmE3WjhtQkZsbEdMMmtIZFlQbFJpWHpkVVlaYnZ2RjBlVjVFLVJrNWxTeUktci13QkRiQXZEYlJZVUgwMmc2VlBRbFNJZVpPcTVUay1IcnNaXzJsMjRyTEk4ME0zNEZGS2VGN0RJd1VKTnc5SDR0emNMOFBid0RmNVVTa241WkU1VGR5WTBwX3VpZGpDTUp0c2Y5VlJSODlVTi1JNEViazdzNVlWUkU0YjJrVHFobGFUeGFzR2tFdE5hYy1QQ0NJdw",
@@ -59345,6 +59603,28 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-08 11:11"
+    },
+    {
+      "id": "2a6516b891a2798e",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b189715bb1d4283bc04055702e5f046&url=https%3a%2f%2flibero.pe%2ftiempoextra%2f2026%2f11%2f16%2fperu-tendra-luz-internet-bancos-martes-17-de-noviembre-revisa-todo-rumor-del-apagon-mundial-1376384&c=13246228872040575277&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b189715bb1d4283bc04055702e5f046&url=https%3A%2F%2Flibero.pe%2Ftiempoextra%2F2026%2F11%2F16%2Fperu-tendra-luz-internet-bancos-martes-17-de-noviembre-revisa-todo-rumor-del-apagon-mundial-1376384&c=13246228872040575277&mkt=es-us",
+      "titulo": "¿Perú NO tendrá LUZ, internet y bancos este martes 17 de noviembre? Revisa todo sobre el rumor del APAGÓN MUNDIAL",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-17",
+      "fecha_hecho": null,
+      "snippet": "En las redes sociales, se han difundido alertas sobre un presunto apagón global que duraría 72 horas. Aquí todo lo que se sabe.",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:apagón Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
     },
     {
       "id": "93794b561252a4e1",
@@ -71013,6 +71293,28 @@
       "agregado": "2026-12-08 11:11"
     },
     {
+      "id": "530ac4300da2cfc1",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b189715bb1d4283bc04055702e5f046&url=https%3a%2f%2felpopular.pe%2factualidad%2f2026%2f11%2f15%2falerta-por-apagon-mundial-peru-se-quedara-sin-luz-internet-y-bancos-este-17-de-noviembre-esto-se-sabe-del-rumor-de-72-horas-1333305&c=4445815435245921004&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b189715bb1d4283bc04055702e5f046&url=https%3A%2F%2Felpopular.pe%2Factualidad%2F2026%2F11%2F15%2Falerta-por-apagon-mundial-peru-se-quedara-sin-luz-internet-y-bancos-este-17-de-noviembre-esto-se-sabe-del-rumor-de-72-horas-1333305&c=4445815435245921004&mkt=es-us",
+      "titulo": "¡ALERTA POR APAGÓN MUNDIAL! ¿Perú se quedará SIN LUZ, internet y bancos MAÑANA 17 de noviembre? Esto se sabe del rumor de 72 HORAS",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-15",
+      "fecha_hecho": null,
+      "snippet": "¿Habrá apagón mundial este 17 de noviembre? Conoce si Perú será afectado por el supuesto corte de luz, internet y servicios bancarios durante 72 horas.",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 2,
+      "query": "bing:apagón Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
+    },
+    {
       "id": "089e4eb4fe198810",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYnBua0c1QjN6Q2JxNUtqNWlmNERHUlp3eGJuRF9FTHg5eEFOOHJ0bnlwTjhmYW1wZllkMERRR05jZzMxYWgySngyVnBmRldVWm80V3pXYmNNdUxoXzlNek9tNHlQQlg2V0kzVkl3TFRHSFYyWldpamxTaUV0SDRHTXBYM3FqakdIblc2MFZvODg4RnBZYXJMdUVQbkxaSXRPdnJhMlp6U1VoU1NxZEdGZ2FlWWxYU1A4WkFyRjFsQi1SVjdxS0ZKOXE5STVocFFmMm9fbndlbk9VdjZpSi1HTGFxQXpHZw?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYnBua0c1QjN6Q2JxNUtqNWlmNERHUlp3eGJuRF9FTHg5eEFOOHJ0bnlwTjhmYW1wZllkMERRR05jZzMxYWgySngyVnBmRldVWm80V3pXYmNNdUxoXzlNek9tNHlQQlg2V0kzVkl3TFRHSFYyWldpamxTaUV0SDRHTXBYM3FqakdIblc2MFZvODg4RnBZYXJMdUVQbkxaSXRPdnJhMlp6U1VoU1NxZEdGZ2FlWWxYU1A4WkFyRjFsQi1SVjdxS0ZKOXE5STVocFFmMm9fbndlbk9VdjZpSi1HTGFxQXpHZw",
@@ -72301,6 +72603,31 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-08 11:11"
+    },
+    {
+      "id": "d42f540f54154f16",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18970b346e432a8cc3267018a2c991&url=https%3a%2f%2felcomercio.pe%2frespuestas%2fa-que-hora%2fcorte-de-agua-en-lima-del-15-al-17-de-noviembre-horarios-y-distritos-afectados-sedapal-tdpe-noticia%2f&c=1344417557716716564&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18970b346e432a8cc3267018a2c991&url=https%3A%2F%2Felcomercio.pe%2Frespuestas%2Fa-que-hora%2Fcorte-de-agua-en-lima-del-15-al-17-de-noviembre-horarios-y-distritos-afectados-sedapal-tdpe-noticia%2F&c=1344417557716716564&mkt=es-us",
+      "titulo": "Corte de agua en Lima del 15 al 17 de noviembre: horarios y distritos afectados",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-15",
+      "fecha_hecho": null,
+      "snippet": "El Servicio de Agua Potable y Alcantarillado de Lima (Sedapal) anunció un nuevo corte de agua programado en Lima. La entidad responsable del suministro de agua dio a conocer que el servicio será inter ...",
+      "temas": [
+        "Agua por red pública",
+        "Alcantarillado"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 5,
+      "query": "bing:\"corte de agua\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
     },
     {
       "id": "30026fd8bca6029e",
@@ -75070,6 +75397,28 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-08 11:11"
+    },
+    {
+      "id": "751c4725cb9d3b1f",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18970c5a124c4cb431ef6775e82ef2&url=https%3a%2f%2fwapa.pe%2ftag%2fcorte-de-luz&c=4036435554351941828&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18970c5a124c4cb431ef6775e82ef2&url=https%3A%2F%2Fwapa.pe%2Ftag%2Fcorte-de-luz&c=4036435554351941828&mkt=es-us",
+      "titulo": "Noticias de corte de luz",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-14",
+      "fecha_hecho": null,
+      "snippet": "¿Buscas noticias sobre corte de luz? Lee las últimas noticias de corte de luz hoy en vivo consulta todas las historias, fotos y videos en Wapa.",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:\"corte de luz\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
     },
     {
       "id": "141bd3f1aaddf64c",
@@ -85424,6 +85773,30 @@
       "area": "servicios",
       "cluster_id": null,
       "agregado": "2026-12-08 11:11"
+    },
+    {
+      "id": "97f7036711e206ba",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18970c5a124c4cb431ef6775e82ef2&url=https%3a%2f%2frpp.pe%2frotafono%2fservicios-publicos%2fsan-juan-de-lurigancho-reportan-corte-de-luz-en-1ra-etapa-de-el-valle-en-campoy-desde-hace-cinco-dias-electricidad-pluz-peru-noticia-1717430&c=10935137169174450693&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18970c5a124c4cb431ef6775e82ef2&url=https%3A%2F%2Frpp.pe%2Frotafono%2Fservicios-publicos%2Fsan-juan-de-lurigancho-reportan-corte-de-luz-en-1ra-etapa-de-el-valle-en-campoy-desde-hace-cinco-dias-electricidad-pluz-peru-noticia-1717430&c=10935137169174450693&mkt=es-us",
+      "titulo": "San Juan de Lurigancho: reportan corte de luz en 1ra etapa de El Valle en Campoy desde hace cinco días",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-12",
+      "fecha_hecho": null,
+      "snippet": "Rotafono de RPP | Unas 10 familias de esta zona de San Juan de Lurigancho se han visto afectadas con este corte de electricidad desde este último lunes y exigen una solución a Pluz Perú.",
+      "temas": [
+        "Energía eléctrica"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "San Juan de Lurigancho"
+      ],
+      "score": 3,
+      "query": "bing:\"corte de luz\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
     },
     {
       "id": "bb7e70cc241f9377",
@@ -124619,6 +124992,30 @@
       "agregado": "2026-12-08 11:11"
     },
     {
+      "id": "dcf2d84c60625aec",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b189711587e48cc90382caf23c60590&url=https%3a%2f%2fperu21.pe%2flima%2fsedapal-revisa-que-distritos-no-tendran-agua-este-3-de-noviembre-video%2f&c=15003423568754761433&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b189711587e48cc90382caf23c60590&url=https%3A%2F%2Fperu21.pe%2Flima%2Fsedapal-revisa-que-distritos-no-tendran-agua-este-3-de-noviembre-video%2F&c=15003423568754761433&mkt=es-us",
+      "titulo": "Sedapal programa cortes de agua de hasta 15 HORAS en Lima: consulta la LISTA DE DISTRITOS Y HORARIOS",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-03",
+      "fecha_hecho": null,
+      "snippet": "Sedapal suspenderá el servicio en cinco distritos de Lima debido a labores de mantenimiento. Revisa las zonas afectadas y los horarios de reposición del agua.",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:Sedapal",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
+    },
+    {
       "id": "728a4ea4359c9c12",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aea4bf832514fdbb3cbc84d6a428ace&url=https%3a%2f%2fahora.com.pe%2fnacional%2fcorte-agua-lima-4-noviembre-sedapal-distritos-horarios&c=3498185352905816205&mkt=es-us",
       "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6aea4bf832514fdbb3cbc84d6a428ace&url=https%3A%2F%2Fahora.com.pe%2Fnacional%2Fcorte-agua-lima-4-noviembre-sedapal-distritos-horarios&c=3498185352905816205&mkt=es-us",
@@ -131772,6 +132169,30 @@
       "agregado": "2026-12-08 11:11"
     },
     {
+      "id": "f240895778d499a1",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b189711587e48cc90382caf23c60590&url=https%3a%2f%2fwww.infobae.com%2fperu%2f2026%2f11%2f03%2flima-se-quedara-sin-agua-potable-por-el-fenomeno-el-nino-la-respuesta-y-acciones-de-sedapal%2f&c=3753568177305949797&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b189711587e48cc90382caf23c60590&url=https%3A%2F%2Fwww.infobae.com%2Fperu%2F2026%2F11%2F03%2Flima-se-quedara-sin-agua-potable-por-el-fenomeno-el-nino-la-respuesta-y-acciones-de-sedapal%2F&c=3753568177305949797&mkt=es-us",
+      "titulo": "¿Lima se quedará sin agua potable por el fenómeno El Niño? La respuesta y acciones de Sedapal",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-02",
+      "fecha_hecho": null,
+      "snippet": "Las lluvias intensas y el arrastre de lodo pueden complicar la captación y el tratamiento del agua en Lima. Sedapal asegura que cuenta con filtros y protocolos de contingencia, aunque la continuidad d ...",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:Sedapal",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-08 18:47"
+    },
+    {
       "id": "6e66169e02f8dc0c",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVFI2VG9Md0ZTSEhmTHdFMkFOUEpUdGM0RjlsbGhOLTNhQXl6T3B6ZWFnUnVGcmdEN1dyNXBlZVlqMDJyZk4yeDlzVU5hS2JhVzkyeEZON2NDY2JaazljWGN3VlF2RFBtclNRZ2pEcjQzV3pMZFl3SnFCNi1ocnZkYm1SUlY1VlVGaExpclJYX3hrMWZ1ZkpRcGd2Zm5FTHhYb0Nyck5zWmRkMzNuQ2RBOFV3OWNXWmlXWkttZzhSYkF3QU1xUl94UTJWMVVUWVZDU21GSmpWd3BWTnFiV3ltY0JsOTYxcUNNZnNfRnliTGdiMVktRzRvekIwdlo?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVFI2VG9Md0ZTSEhmTHdFMkFOUEpUdGM0RjlsbGhOLTNhQXl6T3B6ZWFnUnVGcmdEN1dyNXBlZVlqMDJyZk4yeDlzVU5hS2JhVzkyeEZON2NDY2JaazljWGN3VlF2RFBtclNRZ2pEcjQzV3pMZFl3SnFCNi1ocnZkYm1SUlY1VlVGaExpclJYX3hrMWZ1ZkpRcGd2Zm5FTHhYb0Nyck5zWmRkMzNuQ2RBOFV3OWNXWmlXWkttZzhSYkF3QU1xUl94UTJWMVVUWVZDU21GSmpWd3BWTnFiV3ltY0JsOTYxcUNNZnNfRnliTGdiMVktRzRvekIwdlo",
@@ -136679,5 +137100,5 @@
       "agregado": "2026-11-04 14:57"
     }
   ],
-  "n": 5852
+  "n": 5870
 }
