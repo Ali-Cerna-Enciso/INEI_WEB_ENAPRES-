@@ -1,6 +1,6 @@
 {
   "mes": "2026-12",
-  "actualizado": "2026-12-08 20:21",
+  "actualizado": "2026-12-09 00:59",
   "items": [
     {
       "id": "c71faa840df4d146",
@@ -23,6 +23,28 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-08 11:08"
+    },
+    {
+      "id": "0dc58dfe000eac90",
+      "url": "https://elcomercio.pe/respuestas/tramites/te-robaron-el-auto-en-un-estacionamiento-indecopi-aclara-quien-debe-responder-y-que-hacer-en-las-primeras-tres-horas-tdpe-noticia/",
+      "url_canon": "https://elcomercio.pe/respuestas/tramites/te-robaron-el-auto-en-un-estacionamiento-indecopi-aclara-quien-debe-responder-y-que-hacer-en-las-primeras-tres-horas-tdpe-noticia",
+      "titulo": "¿Te robaron el auto en un estacionamiento? Indecopi aclara quién debe responder y qué hacer en las primeras tres horas",
+      "fuente": "ElComercio",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "feeds",
+      "fecha_pub": "2026-12-08",
+      "fecha_hecho": null,
+      "snippet": "Centros comerciales, supermercados y playas de estacionamiento deben garantizar vigilancia y seguridad, incluso si el servicio es gratuito. El afectado debe avisar de inmediato al establecimiento y presentar la denuncia ",
+      "temas": [
+        "Robo de vehículo"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "feed:ElComercio",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:59"
     },
     {
       "id": "516baa608e8bfd8a",
@@ -237,6 +259,31 @@
       "agregado": "2026-12-08 18:44"
     },
     {
+      "id": "a8fb63c7b75749cc",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUXZnejladUpjdmlic3hyUVVVMkdXMTZLeEt5eWpOYUY2Zzh2emEwakp4NHljcnROVXg0OGVwYzFReklkSEktcnV3YVVpMUpNSHozOUVFWlpDQzd3NEx4eVdtQUtvZ1A0SWpiLXBSXzVLRmIxR3dvXy1Banpqa0dyLVlaNVlvRllGWUlsV2VTaGRXYUFSN1ZFWUlXMkJVTVF2cGtFWmczUXRCbkVzaGRuNVlya3BoMkVUOVd6QUZYWFE4QdIB1gFBVV95cUxOMTBPWFNjcGF4UXdydzBjcHNJQmlUYzhvbmFRUFM5enBBS1o0R3BYRFFWOE96Y1FKRnFlYk5ZUmNvV0hEQ1lFa2VMTFNrZENVUi1hbGZHVW92eHo2Rk5pRlQwUEJqM3pXRkw1dlRBOEpoWHpqc2hJRU14b1YzSDZHZnUzQkdfRlF5Rko0Z3BaSTl0OHd5UjVOajFCYW5BaThXbGhjbXNJcldndGNXVlJiN0NRZENEcFNEZEdRTzZ2UUIzamt5dklMQ2p0SFRuWE03WFkweHFn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUXZnejladUpjdmlic3hyUVVVMkdXMTZLeEt5eWpOYUY2Zzh2emEwakp4NHljcnROVXg0OGVwYzFReklkSEktcnV3YVVpMUpNSHozOUVFWlpDQzd3NEx4eVdtQUtvZ1A0SWpiLXBSXzVLRmIxR3dvXy1Banpqa0dyLVlaNVlvRllGWUlsV2VTaGRXYUFSN1ZFWUlXMkJVTVF2cGtFWmczUXRCbkVzaGRuNVlya3BoMkVUOVd6QUZYWFE4QdIB1gFBVV95cUxOMTBPWFNjcGF4UXdydzBjcHNJQmlUYzhvbmFRUFM5enBBS1o0R3BYRFFWOE96Y1FKRnFlYk5ZUmNvV0hEQ1lFa2VMTFNrZENVUi1hbGZHVW92eHo2Rk5pRlQwUEJqM3pXRkw1dlRBOEpoWHpqc2hJRU14b1YzSDZHZnUzQkdfRlF5Rko0Z3BaSTl0OHd5UjVOajFCYW5BaThXbGhjbXNJcldndGNXVlJiN0NRZENEcFNEZEdRTzZ2UUIzamt5dklMQ2p0SFRuWE03WFkweHFn",
+      "titulo": "Rimac: sicarios persiguen y asesinan a balazos a extranjero de 24 años - El Comercio Perú",
+      "fuente": "El Comercio Perú",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-08",
+      "fecha_hecho": null,
+      "snippet": "Rimac: sicarios persiguen y asesinan a balazos a extranjero de 24 años El Comercio Perú",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Rímac",
+        "Rimac"
+      ],
+      "score": 3,
+      "query": "asesinato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
+    },
+    {
       "id": "1c5dd9ae72f31982",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT2RLNHlJNWF1UHdscHBqME5qZWdYSDBEcHlpTzBKeG42TGhETmR5VWRBNUpyMnhiemN5bUcxNndCcnl5NFZnbHp4Wnp4UUNFbzd1bTlmQVpoUXJ5WFVjdl8zcFY0ak95LWdjN21qRkpLNnRfNnhFVzZjMnJsMk5ZR0wtaGZXM3B2NXlIXzdsalFVWkp0c09oeHktN1ZQdkNIVzJfQmQtbmlxbC1UenV5UA?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT2RLNHlJNWF1UHdscHBqME5qZWdYSDBEcHlpTzBKeG42TGhETmR5VWRBNUpyMnhiemN5bUcxNndCcnl5NFZnbHp4Wnp4UUNFbzd1bTlmQVpoUXJ5WFVjdl8zcFY0ak95LWdjN21qRkpLNnRfNnhFVzZjMnJsMk5ZR0wtaGZXM3B2NXlIXzdsalFVWkp0c09oeHktN1ZQdkNIVzJfQmQtbmlxbC1UenV5UA",
@@ -391,6 +438,28 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-08 20:21"
+    },
+    {
+      "id": "615029f238c4e1f1",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee07608346568c79824f2c908b95&url=https%3a%2f%2flarepublica.pe%2fsociedad%2f2026%2f12%2f08%2foxapampa-detienen-preliminarmente-a-hombre-investigado-por-encargar-asesinato-de-administrador-de-agencia-turistica-349504&c=16386841988932054870&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee07608346568c79824f2c908b95&url=https%3A%2F%2Flarepublica.pe%2Fsociedad%2F2026%2F12%2F08%2Foxapampa-detienen-preliminarmente-a-hombre-investigado-por-encargar-asesinato-de-administrador-de-agencia-turistica-349504&c=16386841988932054870&mkt=es-us",
+      "titulo": "Oxapampa: detienen preliminarmente a hombre investigado por encargar asesinato de administrador de agencia turística",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-08",
+      "fecha_hecho": null,
+      "snippet": "El Juzgado de Investigación Preparatoria de Oxapampa aprobó la detención a solicitud de la Primera Fiscalía Provincial Penal, resaltando la complejidad del caso y el peligro procesal.",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:asesinato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
     },
     {
       "id": "4e5d91d5909ed180",
@@ -593,6 +662,28 @@
       "agregado": "2026-12-08 11:09"
     },
     {
+      "id": "1c999032770f9173",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSGl5SGZlV2JnejI3RkE0VXEzRDZLS0FuWkdGSE9ILVZldHVEV0VjNHVHN1JoV1B0M2xLcjFEMG9McU94SFA3SENJdDJ6QzVNMER6ZGNYZXNaaG5ZN2NDcGlmR2pIN2NWMmNIclJ2NkhhWjRNaW5qd3ZyOXpQNUJWZU1TMDBoWjkwc210SmVoaUlNSFNzQllRb3BNYkxfZTdjYnAwZlNtVWM1WkQ1amc5Tw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSGl5SGZlV2JnejI3RkE0VXEzRDZLS0FuWkdGSE9ILVZldHVEV0VjNHVHN1JoV1B0M2xLcjFEMG9McU94SFA3SENJdDJ6QzVNMER6ZGNYZXNaaG5ZN2NDcGlmR2pIN2NWMmNIclJ2NkhhWjRNaW5qd3ZyOXpQNUJWZU1TMDBoWjkwc210SmVoaUlNSFNzQllRb3BNYkxfZTdjYnAwZlNtVWM1WkQ1amc5Tw",
+      "titulo": "Localizan Muerta a la Atleta Firehiwot Gesese e Indagan Presunto Feminicidio - N+",
+      "fuente": "N+",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-08",
+      "fecha_hecho": null,
+      "snippet": "Localizan Muerta a la Atleta Firehiwot Gesese e Indagan Presunto Feminicidio N+",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "feminicidio Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
+    },
+    {
       "id": "6c6f41f2a81c60de",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMEdEcEJ3d3NYclcyUHRNd3p1VTRpRmd4VU41aHRWS1VVV29PcjQyVFRYQ0ZJZzdlRjhlWktZQ0ZQUlhvUjFEVG9EVEk4amJkRngzSUV1WGdVMWNEMGZEYUpNcjFxRkRrQTREUjBGaHdIc2R0V0R1UlF6QnBpMWJ6WWpoX2FCN2xobjhSc2JrTkd6eFQ0TWN1Vi0zNGtOSkdTZG04LVNua0JiOEdPTFBFemM3cnB0endHYVVYdHZ3NzkzRmJWUnU1c1RncHZYTWpJT0E?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMEdEcEJ3d3NYclcyUHRNd3p1VTRpRmd4VU41aHRWS1VVV29PcjQyVFRYQ0ZJZzdlRjhlWktZQ0ZQUlhvUjFEVG9EVEk4amJkRngzSUV1WGdVMWNEMGZEYUpNcjFxRkRrQTREUjBGaHdIc2R0V0R1UlF6QnBpMWJ6WWpoX2FCN2xobjhSc2JrTkd6eFQ0TWN1Vi0zNGtOSkdTZG04LVNua0JiOEdPTFBFemM3cnB0endHYVVYdHZ3NzkzRmJWUnU1c1RncHZYTWpJT0E",
@@ -613,6 +704,28 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-08 18:44"
+    },
+    {
+      "id": "ea72e6d924471ff9",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc2t2S0t1T3VxMkNvWXdEUUdCTTdjWV9OTUlqa21Ja09pLXN4akpRSHhUT0c1MUlTMmFibGkzd3IxdG8ydngzTENBck1LNzRjMmVESElfMVdDUUNzMHVkTVBfRzRZVG54WHRtX2FLSVdsYl9FdVcyRVNoTUtjUTVuczJmUGZibE1ldHV1UGdfTG5PTkIzMGl6aEtrbGV1MWtyQ25Lc3FjbUx3bGU0dzdPU2RCOEhUaEdlak5mUl9TSFhWNnBUU3lLMnJzMV9vN3oyLUc5WmlKSkpSZUnSAfYBQVVfeXFMTnJ3UFR0czdiOTI5QjF0bFVDckd5c2Q5TU5HSHlvQ09PUXFlYWRMWUN4X1M4bUZRLXVqbkF2YWFuYnBVN0otTlJkV1BlckVGYW0tSTVvd0FfUVBGRUZZVkFLVjlrQWxsZWhmM0NpWUllanNncTd6b0NBZEJ6eEpPdDNjRHlEWlVsWExkRGk1TjBqMVB1ZTJrUTNGWDlEeFY0bk10MjFRRnVBYzVFUjFHNmREQ0V3T0UzUGZDd2Q3RXl3Mkw2NUU5clQ0U2dkcjBkWWFBdkg4YzY1NFdwY0pTY0tneW45cERTNE5lcVpuZTJ6eW4zVFRn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc2t2S0t1T3VxMkNvWXdEUUdCTTdjWV9OTUlqa21Ja09pLXN4akpRSHhUT0c1MUlTMmFibGkzd3IxdG8ydngzTENBck1LNzRjMmVESElfMVdDUUNzMHVkTVBfRzRZVG54WHRtX2FLSVdsYl9FdVcyRVNoTUtjUTVuczJmUGZibE1ldHV1UGdfTG5PTkIzMGl6aEtrbGV1MWtyQ25Lc3FjbUx3bGU0dzdPU2RCOEhUaEdlak5mUl9TSFhWNnBUU3lLMnJzMV9vN3oyLUc5WmlKSkpSZUnSAfYBQVVfeXFMTnJ3UFR0czdiOTI5QjF0bFVDckd5c2Q5TU5HSHlvQ09PUXFlYWRMWUN4X1M4bUZRLXVqbkF2YWFuYnBVN0otTlJkV1BlckVGYW0tSTVvd0FfUVBGRUZZVkFLVjlrQWxsZWhmM0NpWUllanNncTd6b0NBZEJ6eEpPdDNjRHlEWlVsWExkRGk1TjBqMVB1ZTJrUTNGWDlEeFY0bk10MjFRRnVBYzVFUjFHNmREQ0V3T0UzUGZDd2Q3RXl3Mkw2NUU5clQ0U2dkcjBkWWFBdkg4YzY1NFdwY0pTY0tneW45cERTNE5lcVpuZTJ6eW4zVFRn",
+      "titulo": "Jefe de estadísticas de Perú cesado denuncia injerencia y presiones por tasa de homicidios - Infobae",
+      "fuente": "Infobae",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-08",
+      "fecha_hecho": null,
+      "snippet": "Jefe de estadísticas de Perú cesado denuncia injerencia y presiones por tasa de homicidios Infobae",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "homicidio Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
     },
     {
       "id": "cc17b8847c50c10d",
@@ -826,6 +939,28 @@
       "agregado": "2026-12-08 18:44"
     },
     {
+      "id": "bdae878670d435fa",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObTViNkhtQ1ZySV8xRGJudnBrMFNNcFhxU2tRTmtfVFM5UkFtQkp0dDZuOGhUamNIWVN3YWtTS3lzRjU5aVRlam9EeG5BeWdNaFN0NEJaSVZOdnBIb01keUFsV25IRmJ4SlJjcjFmRVhOUUZZUkNMcERyM0xhZnBjeXVJUC05ZkpaVXhQYkt4cHFVT0ZMU1pnaDN6bXlfcWRJU1JsdmtLWENPYlFLQ2Utb2cxZ01sRnItd2tIbWRQV0ZzNTF5QmVZWklLaVpGaWpqV1ZKOHAyZDJoaVVLRm9ybFh2alJENXNlQ3V1aFJR0gHzAUFVX3lxTE5NSUVrc3ZWXzJyY3l3bGpQcEctU0d0dGwtSkdxY3FUYkVYenE0SUtPcGY0ODROOE9tTDYzTUhSczdwZXRvalEtX2VqZFR2cmhxRGpNVWlBT2czM1FfSG40OERmbVR1VjdGbm53U1J4R2JDZTRHSTh2TWk4OEttbWpySmw0TVZITDhOQlVkOFphX2F2a3E3YzRCcjFYS0gwVzM4bDh1c192WGlVa1VKVm5vRU9QQzdra3V0LUlUd2pmNW5FSVBEdkxNRkFXaks1UUFPTHFKQUdWLVd1Unl5by1wMFVZTEM0enJabTIxUnlFcXY1SQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObTViNkhtQ1ZySV8xRGJudnBrMFNNcFhxU2tRTmtfVFM5UkFtQkp0dDZuOGhUamNIWVN3YWtTS3lzRjU5aVRlam9EeG5BeWdNaFN0NEJaSVZOdnBIb01keUFsV25IRmJ4SlJjcjFmRVhOUUZZUkNMcERyM0xhZnBjeXVJUC05ZkpaVXhQYkt4cHFVT0ZMU1pnaDN6bXlfcWRJU1JsdmtLWENPYlFLQ2Utb2cxZ01sRnItd2tIbWRQV0ZzNTF5QmVZWklLaVpGaWpqV1ZKOHAyZDJoaVVLRm9ybFh2alJENXNlQ3V1aFJR0gHzAUFVX3lxTE5NSUVrc3ZWXzJyY3l3bGpQcEctU0d0dGwtSkdxY3FUYkVYenE0SUtPcGY0ODROOE9tTDYzTUhSczdwZXRvalEtX2VqZFR2cmhxRGpNVWlBT2czM1FfSG40OERmbVR1VjdGbm53U1J4R2JDZTRHSTh2TWk4OEttbWpySmw0TVZITDhOQlVkOFphX2F2a3E3YzRCcjFYS0gwVzM4bDh1c192WGlVa1VKVm5vRU9QQzdra3V0LUlUd2pmNW5FSVBEdkxNRkFXaks1UUFPTHFKQUdWLVd1Unl5by1wMFVZTEM0enJabTIxUnlFcXY1SQ",
+      "titulo": "Gaspar Morán tras ser removido del INEI: “La PNP no quiere reconocer una tasa de 10,7 homicidios diarios” - La República",
+      "fuente": "La República",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-08",
+      "fecha_hecho": null,
+      "snippet": "Gaspar Morán tras ser removido del INEI: “La PNP no quiere reconocer una tasa de 10,7 homicidios diarios” La República",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "homicidio Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
+    },
+    {
       "id": "15b7734dbc14777a",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUFJfY09ZVXAxMkV5aVJ0aDNqVWNhMXotOEJLQUFnZFUtS0xCNGFGN0lndE1LTFBYSlBwWnFpd0Q1Y0JieHJ1VEtIYlY5QldzZ2NlZHNzb0t4RzVTU2poQWx3TU1nSV9UZHVWYVdnVEZuVnQ0c0ttb1Z1a0U0TWdRQ2d2NkdnUllIV3FVRl85RFRaUlg2eEI3QmJJWm5xNDNxVERPUHVMWTJrVXBaWXFPelcxS29QM1dMdkJMTkFPdlQ3NjlPcV9xSzFIREhvZWxpVGJkQ2RKQlVyQ0ZUSEg4M1N5UjNBVUdDdHBtNEFCaHE1WTdHZGpWblVvSk1CT3pTLWc?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUFJfY09ZVXAxMkV5aVJ0aDNqVWNhMXotOEJLQUFnZFUtS0xCNGFGN0lndE1LTFBYSlBwWnFpd0Q1Y0JieHJ1VEtIYlY5QldzZ2NlZHNzb0t4RzVTU2poQWx3TU1nSV9UZHVWYVdnVEZuVnQ0c0ttb1Z1a0U0TWdRQ2d2NkdnUllIV3FVRl85RFRaUlg2eEI3QmJJWm5xNDNxVERPUHVMWTJrVXBaWXFPelcxS29QM1dMdkJMTkFPdlQ3NjlPcV9xSzFIREhvZWxpVGJkQ2RKQlVyQ0ZUSEg4M1N5UjNBVUdDdHBtNEFCaHE1WTdHZGpWblVvSk1CT3pTLWc",
@@ -982,6 +1117,30 @@
       "agregado": "2026-12-08 11:09"
     },
     {
+      "id": "6e06656163551d9a",
+      "url": "https://andina.pe/agencia/noticia-distrito-fiscal-lima-sur-recibe-equipos-para-impulsar-carpeta-fiscal-electronica-1103111.aspx",
+      "url_canon": "https://andina.pe/agencia/noticia-distrito-fiscal-lima-sur-recibe-equipos-para-impulsar-carpeta-fiscal-electronica-1103111.aspx",
+      "titulo": "Distrito Fiscal de Lima Sur recibe equipos para impulsar carpeta fiscal electrónica",
+      "fuente": "Andina",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "feeds",
+      "fecha_pub": "2026-12-08",
+      "fecha_hecho": null,
+      "snippet": "Como parte del proceso de modernización y fortalecimiento tecnológico del Ministerio Público, este 7 de diciembre de 2026, el Distrito Fiscal de Lima Sur recibió nuevos equipos informáticos destinados a contribuir con la",
+      "temas": [
+        "Maltrato físico y/o psicológico"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 2,
+      "query": "feed:Andina",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:59"
+    },
+    {
       "id": "57bf26e107564607",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLWdoejl5RHdEdENlM3hlQ2hlYzI3VGowdnlkYXhCVnpkbmtTS1A1Rjhmd0hpX09NeUFOZlcxT3M3emRHMUZiZW15RFdfRlZMaGdNWDdKalFqQk1RdE0yeEV5TGdYMDk0aUhZNjJtdnB1UFhpd2ZqUDRVYmxDRzlQQVRGc3drbXZyUkh4RWJOeFpud3hzMTJUWE14V3UtY3FXeGVXWkRKN09WRjI5SndxbVg2OA?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLWdoejl5RHdEdENlM3hlQ2hlYzI3VGowdnlkYXhCVnpkbmtTS1A1Rjhmd0hpX09NeUFOZlcxT3M3emRHMUZiZW15RFdfRlZMaGdNWDdKalFqQk1RdE0yeEV5TGdYMDk0aUhZNjJtdnB1UFhpd2ZqUDRVYmxDRzlQQVRGc3drbXZyUkh4RWJOeFpud3hzMTJUWE14V3UtY3FXeGVXWkRKN09WRjI5SndxbVg2OA",
@@ -1024,6 +1183,54 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-08 18:44"
+    },
+    {
+      "id": "cff3210aebe43291",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa0dtanB6MFNnajBpYlozb0REU0VEeWNpRjVZVU5FVVg2MUJOTzlmc1E3Q2RSWGZlaTFCc1dKeTNYN3BTRXh5Ym1VaTctbkk5T0ZpSmZBaU9KcGdVRTJ3V3Brem4zbUllWUp0RklvNGhzenpTbTFJM1FTVEh6alhZaUtYSlduby1FM3Vrb3RrUm1nZUZWTXBaQUFzdlY5SXJhMzdLcDN3SFBCQXEyVzljOTZROHB1Wk1pdWFIb0MtSWJveHoxQW9jbFE3dl9xZVXSAeMBQVVfeXFMTVpUUmx3QnpFN3U4Q1ZrRV9vbDkxbWNTRm56ZWp3akNwUUFjS3lBRm5rOHFxTS1wRkRQekJVNWhVQzc2dk1IVFN6bUczdGpOWnVpSGI2NG1WWGd0Tm5rX2VSbG0zTXBMbkE2T216MF9WSEg5UEJTVTREa0V1VzAtRXJzeUFnMElvUF9YM2E1Z2F6bXR0QUEyc0lZNXUyQWF2TEtCY0dreWJJWDRwZGtFWVhNZ3BINzg5dFpqTEl3UkdnNmhlalJvTDd3WnpYVnMtdDJFRXB1WW4yUk5DT3EtalU0T3M?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa0dtanB6MFNnajBpYlozb0REU0VEeWNpRjVZVU5FVVg2MUJOTzlmc1E3Q2RSWGZlaTFCc1dKeTNYN3BTRXh5Ym1VaTctbkk5T0ZpSmZBaU9KcGdVRTJ3V3Brem4zbUllWUp0RklvNGhzenpTbTFJM1FTVEh6alhZaUtYSlduby1FM3Vrb3RrUm1nZUZWTXBaQUFzdlY5SXJhMzdLcDN3SFBCQXEyVzljOTZROHB1Wk1pdWFIb0MtSWJveHoxQW9jbFE3dl9xZVXSAeMBQVVfeXFMTVpUUmx3QnpFN3U4Q1ZrRV9vbDkxbWNTRm56ZWp3akNwUUFjS3lBRm5rOHFxTS1wRkRQekJVNWhVQzc2dk1IVFN6bUczdGpOWnVpSGI2NG1WWGd0Tm5rX2VSbG0zTXBMbkE2T216MF9WSEg5UEJTVTREa0V1VzAtRXJzeUFnMElvUF9YM2E1Z2F6bXR0QUEyc0lZNXUyQWF2TEtCY0dreWJJWDRwZGtFWVhNZ3BINzg5dFpqTEl3UkdnNmhlalJvTDd3WnpYVnMtdDJFRXB1WW4yUk5DT3EtalU0T3M",
+      "titulo": "Chiclayo: capturan a tres presuntos extorsionadores que exigían S/20.000 a agricultor - Diario Correo",
+      "fuente": "Diario Correo",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-08",
+      "fecha_hecho": null,
+      "snippet": "Chiclayo: capturan a tres presuntos extorsionadores que exigían S/20.000 a agricultor Diario Correo",
+      "temas": [
+        "Extorsión"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Chiclayo"
+      ],
+      "score": 3,
+      "query": "extorsión Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
+    },
+    {
+      "id": "aa44690b3828d539",
+      "url": "https://diariocorreo.pe/edicion/lambayeque/chiclayo-capturan-a-tres-presuntos-extorsionadores-que-exigian-s20000-a-agricultor-noticia/",
+      "url_canon": "https://diariocorreo.pe/edicion/lambayeque/chiclayo-capturan-a-tres-presuntos-extorsionadores-que-exigian-s20000-a-agricultor-noticia",
+      "titulo": "Chiclayo: capturan a tres presuntos extorsionadores que exigían S/20.000 a agricultor",
+      "fuente": "DiarioCorreo",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "feeds",
+      "fecha_pub": "2026-12-08",
+      "fecha_hecho": null,
+      "snippet": "",
+      "temas": [
+        "Extorsión"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Chiclayo"
+      ],
+      "score": 3,
+      "query": "feed:DiarioCorreo",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:59"
     },
     {
       "id": "442f962310c13760",
@@ -1183,6 +1390,28 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-08 11:08"
+    },
+    {
+      "id": "03d5514334525676",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee07608346568c79824f2c908b95&url=https%3a%2f%2fabcnoticias.mx%2fglobal%2f2026%2f12%2f8%2fmexico-encabeza-lista-de-periodistas-asesinados-en-el-mundo-en-2026-297982.html&c=6059443844165720302&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee07608346568c79824f2c908b95&url=https%3A%2F%2Fabcnoticias.mx%2Fglobal%2F2026%2F12%2F8%2Fmexico-encabeza-lista-de-periodistas-asesinados-en-el-mundo-en-2026-297982.html&c=6059443844165720302&mkt=es-us",
+      "titulo": "América Latina concentra la mitad de los asesinatos de periodistas en el mundo este año",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-08",
+      "fecha_hecho": null,
+      "snippet": "México fue el país más peligroso para la prensa en 2026 con nueve periodistas asesinados, según el informe anual de Reporteros sin Fronteras (RSF) ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:asesinato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
     },
     {
       "id": "011fdc0f74cb00b1",
@@ -1640,6 +1869,31 @@
       "agregado": "2026-12-07 11:33"
     },
     {
+      "id": "67ef2af154ce46a9",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMlV3REdzQXN0NkVkS2ZEWXhGVmJtS2N4dWhaSWZpb05rM3BQQnBPMUduVkJ4TkVPYU1LNDFxeUNkWFFUMnFDR3NQa2NndGl6dnpHZm5JekhIZGlKU1JWZm1zU0daYnVVbkNxTWx0VTRhZkVPa25ObklReVVYVWFmbDFSRnBiNEFxSU9WSlN6cWJvWmNCSmNBLTJpRkxvbzJqLVhKN2dpU2FNQ0hWcXlVaTRVRFVxdnA5RjlZOTBTdWpSUVZ2d2V2ZHZSNDZyM0pXbWRpWURPajlmR2oyVmhRbWlR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMlV3REdzQXN0NkVkS2ZEWXhGVmJtS2N4dWhaSWZpb05rM3BQQnBPMUduVkJ4TkVPYU1LNDFxeUNkWFFUMnFDR3NQa2NndGl6dnpHZm5JekhIZGlKU1JWZm1zU0daYnVVbkNxTWx0VTRhZkVPa25ObklReVVYVWFmbDFSRnBiNEFxSU9WSlN6cWJvWmNCSmNBLTJpRkxvbzJqLVhKN2dpU2FNQ0hWcXlVaTRVRFVxdnA5RjlZOTBTdWpSUVZ2d2V2ZHZSNDZyM0pXbWRpWURPajlmR2oyVmhRbWlR",
+      "titulo": "MAFIAS AMENAZAN AL CALLAO: SECRETARIO DE CONSTRUCCIÓN CIVIL DENUNCIA AVANCE DE EXTORSIONES TRAS ASESINATOS DE DOS DIRIGENTES - RCR Peru",
+      "fuente": "RCR Peru",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-07",
+      "fecha_hecho": null,
+      "snippet": "MAFIAS AMENAZAN AL CALLAO: SECRETARIO DE CONSTRUCCIÓN CIVIL DENUNCIA AVANCE DE EXTORSIONES TRAS ASESINATOS DE DOS DIRIGENTES RCR Peru",
+      "temas": [
+        "Extorsión",
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Callao"
+      ],
+      "score": 5,
+      "query": "extorsión Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
+    },
+    {
       "id": "29316c9cdf9a6fcc",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWE1kZzZ3d0xwNldqN0I2bzh5TnVPMmhkNWI0MW45cjZtWHU3QnNoZ0hJQ1RrblVxd0M0R1BETUMtMjV0aVpEcVNldXdodnhxT21xV3dqZXVXZ3pmc0dHdFdYZzlySndFNDBOSWpfZWJscjBFblh6UGVjWVB1VlVObnNRbmtSdms2VU1LOUV0TQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWE1kZzZ3d0xwNldqN0I2bzh5TnVPMmhkNWI0MW45cjZtWHU3QnNoZ0hJQ1RrblVxd0M0R1BETUMtMjV0aVpEcVNldXdodnhxT21xV3dqZXVXZ3pmc0dHdFdYZzlySndFNDBOSWpfZWJscjBFblh6UGVjWVB1VlVObnNRbmtSdms2VU1LOUV0TQ",
@@ -1921,6 +2175,28 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-08 02:15"
+    },
+    {
+      "id": "11ecd1b34c00b3d5",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTGdyb3NmbFpyOEFYTV9KdjJKekFFVXpiWU50ekhsYm43UGowMDVqNU42VmEteW1wZWRRelRSRXZVdXYyU1NZdHBzYnotVlllUm0tRGtOT2NDSG5mbzl0Nlh1VGZqVVBCbjJJaXFmcW5FVHlCbzJTcm1HdHVyZ0tKOHdNS09fU1NMc29vWmxSVENBbDZMc0tvUGtTSXp3ajFEM20yVjRkR0xEYS05ZmFFRHlHMk82Q2o5ekRhZGVfMVY0NmUwdFpzR2VSdmp5MURmX1hJSQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTGdyb3NmbFpyOEFYTV9KdjJKekFFVXpiWU50ekhsYm43UGowMDVqNU42VmEteW1wZWRRelRSRXZVdXYyU1NZdHBzYnotVlllUm0tRGtOT2NDSG5mbzl0Nlh1VGZqVVBCbjJJaXFmcW5FVHlCbzJTcm1HdHVyZ0tKOHdNS09fU1NMc29vWmxSVENBbDZMc0tvUGtTSXp3ajFEM20yVjRkR0xEYS05ZmFFRHlHMk82Q2o5ekRhZGVfMVY0NmUwdFpzR2VSdmp5MURmX1hJSQ",
+      "titulo": "El delantero del Real Madrid, objetivo de un supuesto secuestro - Flashscore.pe",
+      "fuente": "Flashscore.pe",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-07",
+      "fecha_hecho": null,
+      "snippet": "El delantero del Real Madrid, objetivo de un supuesto secuestro Flashscore.pe",
+      "temas": [
+        "Secuestro"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "secuestro Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
     },
     {
       "id": "b362ed8af885bb3f",
@@ -2610,6 +2886,28 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-06 15:43"
+    },
+    {
+      "id": "d121d8e85bd945de",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0R014RWJKNE9JbzRqelVoclptZEhuVjdUYnRfb25UU1hncmJRYXk1WDVlZVEzdVZ4TVY3Qld0eWg2M2l5SERGRFROOS1DQzQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0R014RWJKNE9JbzRqelVoclptZEhuVjdUYnRfb25UU1hncmJRYXk1WDVlZVEzdVZ4TVY3Qld0eWg2M2l5SERGRFROOS1DQzQ",
+      "titulo": "Mbappé era objetivo de una banda: seis detenidos por planear su secuestro - 懂球帝",
+      "fuente": "懂球帝",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-06",
+      "fecha_hecho": null,
+      "snippet": "Mbappé era objetivo de una banda: seis detenidos por planear su secuestro 懂球帝",
+      "temas": [
+        "Secuestro"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "secuestro Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
     },
     {
       "id": "6ce1d77ad70e9b7a",
@@ -3515,6 +3813,30 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-08 20:21"
+    },
+    {
+      "id": "b969b38714427392",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee05a08b473bb1f74c7ec4632352&url=https%3a%2f%2fwww.prensa-latina.cu%2f2026%2f12%2f06%2fun-muerto-heridos-y-detenidos-tras-disturbios-en-ciudad-de-peru%2f&c=13570072226215376169&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee05a08b473bb1f74c7ec4632352&url=https%3A%2F%2Fwww.prensa-latina.cu%2F2026%2F12%2F06%2Fun-muerto-heridos-y-detenidos-tras-disturbios-en-ciudad-de-peru%2F&c=13570072226215376169&mkt=es-us",
+      "titulo": "Un muerto, heridos y detenidos tras disturbios en ciudad de Perú",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-05",
+      "fecha_hecho": null,
+      "snippet": "Lima, 6 dic (Prensa Latina) Un tenso amanecer vivió hoy la ciudad peruana de Oxapoampa, tras el intento de lugareños de tomar la comisaría a fin de linchar a los autores del asesinato por sicariato de ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 2,
+      "query": "bing:sicariato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
     },
     {
       "id": "2f4e15a887a3b730",
@@ -4649,6 +4971,28 @@
       "agregado": "2026-12-08 20:21"
     },
     {
+      "id": "ce216d548a568f92",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee07608346568c79824f2c908b95&url=https%3a%2f%2fwww.infobae.com%2fperu%2f2026%2f12%2f06%2fciudadanos-intentaron-tomar-la-comisaria-de-oxapampa-tras-el-asesinato-de-un-joven-empresario%2f&c=5324288734894806951&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee07608346568c79824f2c908b95&url=https%3A%2F%2Fwww.infobae.com%2Fperu%2F2026%2F12%2F06%2Fciudadanos-intentaron-tomar-la-comisaria-de-oxapampa-tras-el-asesinato-de-un-joven-empresario%2F&c=5324288734894806951&mkt=es-us",
+      "titulo": "Ciudadanos intentaron tomar la comisaría de Oxapampa tras el asesinato de un joven empresario",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-05",
+      "fecha_hecho": null,
+      "snippet": "La Policía informó la detención de tres presuntos implicados, entre ellos dos adolescentes, mientras vecinos exigieron justicia y mayor protección ante la inseguridad ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:asesinato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
+    },
+    {
       "id": "82fc578fafae964f",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVHdsUkxUZlM3cUxhWXBtMEhUSm9kNWRFSEhrYWVWaW1MeDZoSWVnQ2ZINWt4elJoZlM3c3FVMFF2bmh4cS1Wa2lINXkwRjVXZTlISl9qVDZpQUdVN1NNMFJtOGNCbUNxcm9zNzFEeWpoR0NEV1Mwd1otZGJwdHk0Znowc2JFcmIxc0o4dXJCZEtUWHlVVC1JWHowV1BWVEVudkctRjg1NnJkME1QUGZOdlZiLVdvMU54cDlZUDNPUTdRNHA5S1hfVkVsRjJxTzNoTnplb0NHM2swLTV5RXc?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVHdsUkxUZlM3cUxhWXBtMEhUSm9kNWRFSEhrYWVWaW1MeDZoSWVnQ2ZINWt4elJoZlM3c3FVMFF2bmh4cS1Wa2lINXkwRjVXZTlISl9qVDZpQUdVN1NNMFJtOGNCbUNxcm9zNzFEeWpoR0NEV1Mwd1otZGJwdHk0Znowc2JFcmIxc0o4dXJCZEtUWHlVVC1JWHowV1BWVEVudkctRjg1NnJkME1QUGZOdlZiLVdvMU54cDlZUDNPUTdRNHA5S1hfVkVsRjJxTzNoTnplb0NHM2swLTV5RXc",
@@ -5574,6 +5918,29 @@
       "agregado": "2026-12-08 20:21"
     },
     {
+      "id": "ddce0af31e5df4da",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18edfad05e45e38156681f07a55bf8&url=https%3a%2f%2fwww.msn.com%2fes-cl%2fnoticias%2fother%2fest%25C3%25A1-en-chile-%25C3%25B3scar-pulpo-el-hombre-que-la-polic%25C3%25ADa-peruana-se%25C3%25B1ala-como-sucesor-de-jhonsson-pulpo%2far-AA2iULlT&c=528194685650422174&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18edfad05e45e38156681f07a55bf8&url=https%3A%2F%2Fwww.msn.com%2Fes-cl%2Fnoticias%2Fother%2Fest%25C3%25A1-en-chile-%25C3%25B3scar-pulpo-el-hombre-que-la-polic%25C3%25ADa-peruana-se%25C3%25B1ala-como-sucesor-de-jhonsson-pulpo%2Far-AA2iULlT&c=528194685650422174&mkt=es-us",
+      "titulo": "¿Está en Chile? Óscar Pulpo, el hombre que la Policía peruana señala como sucesor de Jhonsson Pulpo",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-04",
+      "fecha_hecho": null,
+      "snippet": "Las autoridades de Perú y Chile siguen la pista de Cruz Basilio, prófugo con una recompensa de S/50.000, mientras avanzan investigaciones por extorsiones, secuestros, atentados y el hallazgo de restos ...",
+      "temas": [
+        "Extorsión",
+        "Secuestro"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:extorsión Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
+    },
+    {
       "id": "f0f39df5fa5071b8",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUDlWZDh6T0VCYVdwakE1VEJyMHBsalp4a0NhdFg5TUQwQVJEYXlaYUlvaGVmc3N2b0ZQclp4WklBaVd6RjlYZlV6WFl0YklSY1JQaS10bmpxZy1zbjUtZVFxeVktdG9QUTl0TWRTcHRSSkV3dXIySDc0NEhSbTBXamI4bHFITGd1X3hCRnduQXJKZHVuOWhhdk50bUZHSENtalF2ejlVT19TbDRsRk11YkcyTWJWMVR0WldGYWE0Um53LWhUc0JOck9lQkFTTmRMS3ZieDRnUDlMeERTSVRlRGRqdWtuQmZT0gH8AUFVX3lxTFBXVDJpNnB5blZ3T1dSeTBsMFo4NndDdmVvZHFtaXlma1d0emxFSDk0WTJRSU5hcFI1X1IzNGxPakpGb0dkUDRFaTI2NjdyelRSbElVaFppVEROSlVBQi1OWnFIMFM0dFgtQmNoTjllVnhGb1A2ZGxHbjVGZWNpZHNKVGNNejQwZ0VacEtvRl9GM2ZjVHh2YzFEcklOc24zajVPdU1vWTFxSm93aEVyVVl4R0poQ3BHbFp5dGJsdUdKNDRpbnZtMGpZRXFiWGZQNU5oZVdkZ3gzR3pXNGkwS1RtN0hEV0M3azBZWVF1M0NUVlRIRXc4SXFvWVR6Vw?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUDlWZDh6T0VCYVdwakE1VEJyMHBsalp4a0NhdFg5TUQwQVJEYXlaYUlvaGVmc3N2b0ZQclp4WklBaVd6RjlYZlV6WFl0YklSY1JQaS10bmpxZy1zbjUtZVFxeVktdG9QUTl0TWRTcHRSSkV3dXIySDc0NEhSbTBXamI4bHFITGd1X3hCRnduQXJKZHVuOWhhdk50bUZHSENtalF2ejlVT19TbDRsRk11YkcyTWJWMVR0WldGYWE0Um53LWhUc0JOck9lQkFTTmRMS3ZieDRnUDlMeERTSVRlRGRqdWtuQmZT0gH8AUFVX3lxTFBXVDJpNnB5blZ3T1dSeTBsMFo4NndDdmVvZHFtaXlma1d0emxFSDk0WTJRSU5hcFI1X1IzNGxPakpGb0dkUDRFaTI2NjdyelRSbElVaFppVEROSlVBQi1OWnFIMFM0dFgtQmNoTjllVnhGb1A2ZGxHbjVGZWNpZHNKVGNNejQwZ0VacEtvRl9GM2ZjVHh2YzFEcklOc24zajVPdU1vWTFxSm93aEVyVVl4R0poQ3BHbFp5dGJsdUdKNDRpbnZtMGpZRXFiWGZQNU5oZVdkZ3gzR3pXNGkwS1RtN0hEV0M3azBZWVF1M0NUVlRIRXc4SXFvWVR6Vw",
@@ -6013,6 +6380,28 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-04 16:01"
+    },
+    {
+      "id": "bba22139c829c89b",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRThSbVg1OC11TVJfNGhscE43Zk5sdGkzdUhzZ2I2U1JNS1ZmaDlZU1E3M3BnU1lpVFRLXy1aSU10Z1JvT2xRQVE2NjUweVUzblM4enM0QW45MVJUWTVKWms5M0VBQUpKSTBpX0toNW9Ya0J3aHlLbHVwVDl1UXFvbkZlZTZOLUltbkpmZ0tOcGRWanlsT2lGYldzd2wyaDJDWmc5R0hLblg1TkRDVU10MzdwOXlpbmJrWDRUTDBTdFlxVVBhdHJ0eXhPRi1pMWVpQlhuVFQ1NXV0VFd5RWRRU19SVUpQbk5IT1E?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRThSbVg1OC11TVJfNGhscE43Zk5sdGkzdUhzZ2I2U1JNS1ZmaDlZU1E3M3BnU1lpVFRLXy1aSU10Z1JvT2xRQVE2NjUweVUzblM4enM0QW45MVJUWTVKWms5M0VBQUpKSTBpX0toNW9Ya0J3aHlLbHVwVDl1UXFvbkZlZTZOLUltbkpmZ0tOcGRWanlsT2lGYldzd2wyaDJDWmc5R0hLblg1TkRDVU10MzdwOXlpbmJrWDRUTDBTdFlxVVBhdHJ0eXhPRi1pMWVpQlhuVFQ1NXV0VFd5RWRRU19SVUpQbk5IT1E",
+      "titulo": "Trabajador del transporte cumple prisión preventiva por extorsión: familia asegura que no hay pruebas en su contra - Latina Noticias",
+      "fuente": "Latina Noticias",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-04",
+      "fecha_hecho": null,
+      "snippet": "Trabajador del transporte cumple prisión preventiva por extorsión: familia asegura que no hay pruebas en su contra Latina Noticias",
+      "temas": [
+        "Extorsión"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "extorsión Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
     },
     {
       "id": "2fc630e2997e7837",
@@ -6647,6 +7036,32 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-08 20:21"
+    },
+    {
+      "id": "b0a4ead609be9e0f",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee07608346568c79824f2c908b95&url=https%3a%2f%2fcaretas.pe%2fsociedad%2fsmp-asesinan-a-suboficial-de-la-pnp-mientras-brindaba-resguardo-a-empresa-el-rapido%2f&c=4290961611567960296&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee07608346568c79824f2c908b95&url=https%3A%2F%2Fcaretas.pe%2Fsociedad%2Fsmp-asesinan-a-suboficial-de-la-pnp-mientras-brindaba-resguardo-a-empresa-el-rapido%2F&c=4290961611567960296&mkt=es-us",
+      "titulo": "SMP: asesinan a suboficial de la PNP mientras brindaba resguardo a empresa El Rápido",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-04",
+      "fecha_hecho": null,
+      "snippet": "Un suboficial fue asesinado a balazos en San Martín de Porres (SMP) mientras vigilaba el terminal de transportes El Rápido en su vehículo ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "San Martín de Porres",
+        "San Martín",
+        "San Martin"
+      ],
+      "score": 3,
+      "query": "bing:asesinato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
     },
     {
       "id": "fc186de04b6cc47a",
@@ -7702,6 +8117,29 @@
       "agregado": "2026-12-04 16:02"
     },
     {
+      "id": "34f54f0da303c428",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVXJHckVyeUpGWjB5TFZHRVNNU3ZmSkxCSnF6ZmNiZGdKd1BkVl9nTUhWbEF1NmR4QmlQSWRVZS0zZXlOY2ltVVUtczh5Z01NTG9KaVEyZ252dWxXaGEyYUQxRV9rNG01ZFA4VkRIcGw0cTRaSlJXa1RkLWQ3clpvLU14TzRpVklWOTFqVV9LNEdwRkY5WTZqdElqTGZ1bHFEcGFHaDBrY0Uwc0xhUlZ4UlhJNjVvRGN6RGZtb0NwS3dRSjNLdVVGMEtR0gHPAUFVX3lxTE91aEZ4dW9jZi1kTDItdkJqRmtfVmxOdXRxdFZBMDdTZzdIYVZRZW51V1lybDRPSHpUdlZEcGY3b2NKYTc3b3liT1R0blB5MlFtT0VsNGxZSkR6M0lyQnFMeGhjZTdFZUNCRWdtLXZsZkVDbmlpWHBYeXhzdktxaDBuYWdNZGFpVTF4SExhSGpycEc3UTE4QVVYbThXTm5XYkhQNjB2YkJmR3dsRzlybUlyc1dBWkRxMjFraDkwYjBmYk5uU2NZMFd2cTVBWU15UQ?oc=5",
+      "url_canon": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVXJHckVyeUpGWjB5TFZHRVNNU3ZmSkxCSnF6ZmNiZGdKd1BkVl9nTUhWbEF1NmR4QmlQSWRVZS0zZXlOY2ltVVUtczh5Z01NTG9KaVEyZ252dWxXaGEyYUQxRV9rNG01ZFA4VkRIcGw0cTRaSlJXa1RkLWQ3clpvLU14TzRpVklWOTFqVV9LNEdwRkY5WTZqdElqTGZ1bHFEcGFHaDBrY0Uwc0xhUlZ4UlhJNjVvRGN6RGZtb0NwS3dRSjNLdVVGMEtR0gHPAUFVX3lxTE91aEZ4dW9jZi1kTDItdkJqRmtfVmxOdXRxdFZBMDdTZzdIYVZRZW51V1lybDRPSHpUdlZEcGY3b2NKYTc3b3liT1R0blB5MlFtT0VsNGxZSkR6M0lyQnFMeGhjZTdFZUNCRWdtLXZsZkVDbmlpWHBYeXhzdktxaDBuYWdNZGFpVTF4SExhSGpycEc3UTE4QVVYbThXTm5XYkhQNjB2YkJmR3dsRzlybUlyc1dBWkRxMjFraDkwYjBmYk5uU2NZMFd2cTVBWU15UQ",
+      "titulo": "Gobierno concreta vuelo de expulsión con 40 extranjeros: Entre los delitos figuran abuso sexual, extorsión y tráfico de migrantes - Meganoticias",
+      "fuente": "Meganoticias",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-04",
+      "fecha_hecho": null,
+      "snippet": "Gobierno concreta vuelo de expulsión con 40 extranjeros: Entre los delitos figuran abuso sexual, extorsión y tráfico de migrantes Meganoticias",
+      "temas": [
+        "Extorsión",
+        "Ofensas sexuales"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 5,
+      "query": "extorsión Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
+    },
+    {
       "id": "564950c102606446",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHBvWjEtRlhvRVNFaWhqMkJFaEUtNmdIamNoRUEyU1dFdVRqekVSTmp6RlRJa2pqN3ljbTNwTncteHhoVjRPeEFXbXVudHlqWGtlZndPdWx1dk1kTXZDZHAxajVKWTJrak9GcnZUMFRSRDExY0ctQ1BCaVJaM2w4U3UwTVRrRldrY25scF9jUnpYSDE2Vm5BUzkweG02REJiLXJ1M3M4UEROQ0NZS0pia1BKQVA?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHBvWjEtRlhvRVNFaWhqMkJFaEUtNmdIamNoRUEyU1dFdVRqekVSTmp6RlRJa2pqN3ljbTNwTncteHhoVjRPeEFXbXVudHlqWGtlZndPdWx1dk1kTXZDZHAxajVKWTJrak9GcnZUMFRSRDExY0ctQ1BCaVJaM2w4U3UwTVRrRldrY25scF9jUnpYSDE2Vm5BUzkweG02REJiLXJ1M3M4UEROQ0NZS0pia1BKQVA",
@@ -8124,6 +8562,32 @@
       "agregado": "2026-12-08 20:21"
     },
     {
+      "id": "993f296365065df1",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee05a08b473bb1f74c7ec4632352&url=https%3a%2f%2fwww.infobae.com%2fperu%2f2026%2f12%2f04%2fextraditan-desde-chile-a-presunto-implicado-en-el-asesinato-del-periodista-gaston-medina-lo-vinculan-con-el-tren-de-aragua%2f&c=8954354393254073030&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee05a08b473bb1f74c7ec4632352&url=https%3A%2F%2Fwww.infobae.com%2Fperu%2F2026%2F12%2F04%2Fextraditan-desde-chile-a-presunto-implicado-en-el-asesinato-del-periodista-gaston-medina-lo-vinculan-con-el-tren-de-aragua%2F&c=8954354393254073030&mkt=es-us",
+      "titulo": "Extraditan desde Chile a presunto implicado en el asesinato del periodista Gastón Medina: lo vinculan con el Tren de Aragua",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-04",
+      "fecha_hecho": null,
+      "snippet": "Freddy Jeycol Pérez Jiménez fue capturado tras una alerta roja de Interpol. Entre los procesos que afronta en Perú figura una investigación por un crimen por encargo ocurrido en San Martín de Porres e ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "San Martín de Porres",
+        "San Martín",
+        "San Martin"
+      ],
+      "score": 3,
+      "query": "bing:sicariato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
+    },
+    {
       "id": "886f21910914a943",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b137f45ba6e479e9943cfcf7832887c&url=https%3a%2f%2fwww.infobae.com%2fvideo%2factualidad%2fextraditan-desde-chile-a-freddy-jeycol-perez-implicado-en-el-asesinato-del-periodista-gaston-medina%2faTGPeFFo%2f&c=15075366093172829164&mkt=es-us",
       "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b137f45ba6e479e9943cfcf7832887c&url=https%3A%2F%2Fwww.infobae.com%2Fvideo%2Factualidad%2Fextraditan-desde-chile-a-freddy-jeycol-perez-implicado-en-el-asesinato-del-periodista-gaston-medina%2FaTGPeFFo%2F&c=15075366093172829164&mkt=es-us",
@@ -8278,6 +8742,32 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-08 20:21"
+    },
+    {
+      "id": "a58a09b2e4412276",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee05a08b473bb1f74c7ec4632352&url=https%3a%2f%2fwww.infobae.com%2fvideo%2factualidad%2fextraditan-desde-chile-a-freddy-jeycol-perez-implicado-en-el-asesinato-del-periodista-gaston-medina%2faTGPeFFo%2f&c=15075366093172829164&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee05a08b473bb1f74c7ec4632352&url=https%3A%2F%2Fwww.infobae.com%2Fvideo%2Factualidad%2Fextraditan-desde-chile-a-freddy-jeycol-perez-implicado-en-el-asesinato-del-periodista-gaston-medina%2FaTGPeFFo%2F&c=15075366093172829164&mkt=es-us",
+      "titulo": "Extraditan desde Chile a Freddy Jeycol Pérez, implicado en el asesinato del periodista Gastón Medina",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-04",
+      "fecha_hecho": null,
+      "snippet": "Freddy Jeycol Pérez Jiménez llegó al Perú extraditado desde Chile y bajo custodia policial. El investigado es requerido por un caso de sicariato en San Martín de Porres y figura entre los presuntos in ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "San Martín de Porres",
+        "San Martín",
+        "San Martin"
+      ],
+      "score": 2,
+      "query": "bing:sicariato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
     },
     {
       "id": "70de383c20a7c0fd",
@@ -8803,6 +9293,30 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-08 20:21"
+    },
+    {
+      "id": "70aac7866762b065",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee07608346568c79824f2c908b95&url=https%3a%2f%2fwww.pulzo.com%2fmundo%2fasesinato-de-gaston-medina-en-ica-violencia-y-corrupcion-sacuden-el-periodismo-en-peru-PP5372525A&c=15427903524989533142&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee07608346568c79824f2c908b95&url=https%3A%2F%2Fwww.pulzo.com%2Fmundo%2Fasesinato-de-gaston-medina-en-ica-violencia-y-corrupcion-sacuden-el-periodismo-en-peru-PP5372525A&c=15427903524989533142&mkt=es-us",
+      "titulo": "El asesinato de Gastón Medina en Ica revela la violencia y los riesgos para el periodismo de investigación en Perú",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-04",
+      "fecha_hecho": null,
+      "snippet": "El asesinato de Gastón Medina en Ica revela el riesgo de denunciar corrupción y crimen organizado en el periodismo peruano en 2025.",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Ica"
+      ],
+      "score": 3,
+      "query": "bing:asesinato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
     },
     {
       "id": "c8965902b178a293",
@@ -10304,6 +10818,32 @@
       "agregado": "2026-12-07 23:23"
     },
     {
+      "id": "d0f0bc1a01ebaca9",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee05a08b473bb1f74c7ec4632352&url=https%3a%2f%2frpp.pe%2fperu%2ftacna%2fextraditan-desde-chile-a-presunto-miembro-del-tren-de-aragua-noticia-1721193&c=14579247551520500595&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee05a08b473bb1f74c7ec4632352&url=https%3A%2F%2Frpp.pe%2Fperu%2Ftacna%2Fextraditan-desde-chile-a-presunto-miembro-del-tren-de-aragua-noticia-1721193&c=14579247551520500595&mkt=es-us",
+      "titulo": "Tacna: extraditan desde Chile a ciudadano venezolano requerido por presunto sicariato y vínculos con el tren de Aragua",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-03",
+      "fecha_hecho": null,
+      "snippet": "Freddy Yeikol Pérez Jiménez, alias 'Yeikol', ingresó por Tacna bajo resguardo policial. Es investigado por un crimen ocurrido en San Martín de Porres en septiembre de 2024.",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "San Martín de Porres",
+        "Tacna",
+        "San Martín"
+      ],
+      "score": 3,
+      "query": "bing:sicariato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
+    },
+    {
       "id": "cc050e97488ff42e",
       "url": "https://www.youtube.com/shorts/48_gaDIk73s",
       "url_canon": "https://www.youtube.com/shorts/48_gaDIk73s",
@@ -11445,6 +11985,28 @@
       "agregado": "2026-12-08 20:21"
     },
     {
+      "id": "8c8f32c4a28d03fb",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee0c5d454f6080a6aa7170b85dd1&url=https%3a%2f%2fwww.infobae.com%2fperu%2f2026%2f12%2f03%2fla-falsa-oferta-que-termino-en-estafa-adulto-mayor-perdio-s44000-por-una-toyota-hilux-anunciada-en-facebook-marketplace%2f&c=16811685663038052940&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee0c5d454f6080a6aa7170b85dd1&url=https%3A%2F%2Fwww.infobae.com%2Fperu%2F2026%2F12%2F03%2Fla-falsa-oferta-que-termino-en-estafa-adulto-mayor-perdio-s44000-por-una-toyota-hilux-anunciada-en-facebook-marketplace%2F&c=16811685663038052940&mkt=es-us",
+      "titulo": "La falsa oferta que terminó en estafa: adulto mayor perdió S/44.000 por una Toyota Hilux anunciada en Facebook Marketplace",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-03",
+      "fecha_hecho": null,
+      "snippet": "La División de Investigación de Estafas identificó a tres sospechosos que habrían recibido y transferido el dinero depositado por la víctima. Durante el operativo, los agentes incautaron celulares y t ...",
+      "temas": [
+        "Estafa"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:estafa Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
+    },
+    {
       "id": "26d4b9eae9f59b16",
       "url": "https://rpp.pe/peru/la-libertad/la-libertad-delincuentes-asesinan-de-varios-disparos-a-chofer-de-transporte-interprovincial-en-viru-noticia-1721179",
       "url_canon": "https://rpp.pe/peru/la-libertad/la-libertad-delincuentes-asesinan-de-varios-disparos-a-chofer-de-transporte-interprovincial-en-viru-noticia-1721179",
@@ -12180,6 +12742,28 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-08 20:21"
+    },
+    {
+      "id": "d30b867079162571",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee05a08b473bb1f74c7ec4632352&url=https%3a%2f%2fwww.msn.com%2fes-cl%2fnoticias%2fother%2fextraditan-desde-chile-a-sicario-venezolano-requerido-por-la-justicia-peruana-afirmaba-ser-parte-del-tren-de-aragua%2far-AA2iOSMq&c=3362203789520424694&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee05a08b473bb1f74c7ec4632352&url=https%3A%2F%2Fwww.msn.com%2Fes-cl%2Fnoticias%2Fother%2Fextraditan-desde-chile-a-sicario-venezolano-requerido-por-la-justicia-peruana-afirmaba-ser-parte-del-tren-de-aragua%2Far-AA2iOSMq&c=3362203789520424694&mkt=es-us",
+      "titulo": "Extraditan desde Chile a sicario venezolano requerido por la justicia peruana: afirmaba ser parte del Tren de Aragua",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-03",
+      "fecha_hecho": null,
+      "snippet": "El sujeto fue trasladado de Santiago a Arica por funcionarios de la PDI, para concretar luego su entrega a policías peruanos.",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:sicariato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
     },
     {
       "id": "87ae48cbac08a839",
@@ -14046,6 +14630,30 @@
       "agregado": "2026-12-02 06:04"
     },
     {
+      "id": "252c0749f9bc99dd",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQbUNYRDVReDZzOUh2T2FqakFhNmJ1eE5rVTZnd3dUdmV6NjZ5ZFNFSDJjV0syUUJlV0ozTVFXUUk1RG9VS3dKVmRvemdhZkM2Yy1Kdk1xaklaOVlFQ1dWaG03UW5oUU1BZ0J2Y2k5ckNITWo0b3kyVTVLV21Uazk4SFpoNXdoTzVqMkhZUE1qV2ZhbFhWd0ZBZWhyZmxnQTd3OW1KR3ZIZjl1U3NSWVpURkw2U0txTmhDMU0yQ3RndTMwZnZRLS1oZUJmOThtRTluakotekVWQmpQRFZENzBUc1BjNVBIOXVfLXp1REJhQVJpMHI3aHhfeWlxejgwWjJTQVpFV0lIWUJkbTFUTERzSzBNeklYaWhicEl4QnJiUVduRkRNSS1XT0laVkQtSzdGdUdjUkxVdTlJWUQyRHNlbTk0RWhIRW9nRmtn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQbUNYRDVReDZzOUh2T2FqakFhNmJ1eE5rVTZnd3dUdmV6NjZ5ZFNFSDJjV0syUUJlV0ozTVFXUUk1RG9VS3dKVmRvemdhZkM2Yy1Kdk1xaklaOVlFQ1dWaG03UW5oUU1BZ0J2Y2k5ckNITWo0b3kyVTVLV21Uazk4SFpoNXdoTzVqMkhZUE1qV2ZhbFhWd0ZBZWhyZmxnQTd3OW1KR3ZIZjl1U3NSWVpURkw2U0txTmhDMU0yQ3RndTMwZnZRLS1oZUJmOThtRTluakotekVWQmpQRFZENzBUc1BjNVBIOXVfLXp1REJhQVJpMHI3aHhfeWlxejgwWjJTQVpFV0lIWUJkbTFUTERzSzBNeklYaWhicEl4QnJiUVduRkRNSS1XT0laVkQtSzdGdUdjUkxVdTlJWUQyRHNlbTk0RWhIRW9nRmtn",
+      "titulo": "¡Ofensiva policial en Lima! Capturan a 77 extorsionadores de transportistas y detienen a 812 delincuentes en solo cinco días - Expreso",
+      "fuente": "Expreso",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-02",
+      "fecha_hecho": null,
+      "snippet": "¡Ofensiva policial en Lima! Capturan a 77 extorsionadores de transportistas y detienen a 812 delincuentes en solo cinco días Expreso",
+      "temas": [
+        "Extorsión"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "extorsión Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
+    },
+    {
       "id": "7bcb0a283bd46a6e",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b104dd91cc74f57a6a1386cab5fdbe5&url=https%3a%2f%2fwww.expreso.com.pe%2factualidad%2fofensiva-policial-en-lima-capturan-a-77-extorsionadores-de-transportistas-y-detienen-a-812-delincuentes-en-solo-cinco-dias-pnp-captura-77-extorsionadores-transporte-publico-noticia%2f1336624%2f&c=12950617117576340403&mkt=es-us",
       "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b104dd91cc74f57a6a1386cab5fdbe5&url=https%3A%2F%2Fwww.expreso.com.pe%2Factualidad%2Fofensiva-policial-en-lima-capturan-a-77-extorsionadores-de-transportistas-y-detienen-a-812-delincuentes-en-solo-cinco-dias-pnp-captura-77-extorsionadores-transporte-publico-noticia%2F1336624%2F&c=12950617117576340403&mkt=es-us",
@@ -15358,6 +15966,29 @@
       "agregado": "2026-12-08 20:21"
     },
     {
+      "id": "e0571f869a1d2939",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee05a08b473bb1f74c7ec4632352&url=https%3a%2f%2fdiariocorreo.pe%2fpolitica%2fguillermo-shinno-ministro-de-energia-y-minas-un-ano-mas-de-reinfo-implica-un-ano-mas-de-sicariato-y-de-extorsion-noticia%2f&c=8512296167049762546&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee05a08b473bb1f74c7ec4632352&url=https%3A%2F%2Fdiariocorreo.pe%2Fpolitica%2Fguillermo-shinno-ministro-de-energia-y-minas-un-ano-mas-de-reinfo-implica-un-ano-mas-de-sicariato-y-de-extorsion-noticia%2F&c=8512296167049762546&mkt=es-us",
+      "titulo": "Ministro de Energía y Minas: “Un año más de Reinfo implica un año más de sicariato y de extorsión”",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-02",
+      "fecha_hecho": null,
+      "snippet": "“No solamente se extrae mineral sino que la minería ilegal está detrás del sicariato, entonces es un año más para que siga la prostitución, el trabajo infantil, el trabajo forzoso, eso tenemos que cor ...",
+      "temas": [
+        "Extorsión",
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 5,
+      "query": "bing:sicariato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
+    },
+    {
       "id": "c064f33ab96b1183",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcTJaaE5vU1VvbFNtcmVUUVphdVFQd1pqbk9PNHR3cFRCQnlkRXc2WnhfenktUFo5RUNSWUZ1c2JLeFlsdVFOWnhRRS1hbkE2aVlwQnkxNHFLZWUtUTBEZUowTDBZN2FLZFRTa1o5LWJDT2hvS2ktNkkyVlpfaG5ONGhkLTZNM2NQNVk5SnUxbVo1MnowemQ1dTdqM3lnV0FfZ0Z1NWx3eFVNbzVnRlozM1IxeTJmbElTM0Z3TmlXRExSNVk?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcTJaaE5vU1VvbFNtcmVUUVphdVFQd1pqbk9PNHR3cFRCQnlkRXc2WnhfenktUFo5RUNSWUZ1c2JLeFlsdVFOWnhRRS1hbkE2aVlwQnkxNHFLZWUtUTBEZUowTDBZN2FLZFRTa1o5LWJDT2hvS2ktNkkyVlpfaG5ONGhkLTZNM2NQNVk5SnUxbVo1MnowemQ1dTdqM3lnV0FfZ0Z1NWx3eFVNbzVnRlozM1IxeTJmbElTM0Z3TmlXRExSNVk",
@@ -16317,6 +16948,30 @@
       "agregado": "2026-12-08 20:21"
     },
     {
+      "id": "dfcd5dacbedf0a07",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee1f0ef74079b63e8c9ddc42802c&url=https%3a%2f%2felpopular.pe%2fespectaculos%2f2026%2f12%2f02%2fexponen-peligrosos-vinculos-de-christian-cueva-con-los-pulpos-y-otros-delincuentes-en-trujillo-los-casos-que-remecen-todo-27366&c=18106522294218633858&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee1f0ef74079b63e8c9ddc42802c&url=https%3A%2F%2Felpopular.pe%2Fespectaculos%2F2026%2F12%2F02%2Fexponen-peligrosos-vinculos-de-christian-cueva-con-los-pulpos-y-otros-delincuentes-en-trujillo-los-casos-que-remecen-todo-27366&c=18106522294218633858&mkt=es-us",
+      "titulo": "Exponen peligrosos 'VÍNCULOS' de Christian Cueva con 'Los Pulpos' y otros delincuentes en Trujillo: los casos que remecen todo",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-02",
+      "fecha_hecho": null,
+      "snippet": "Magaly Medina puso en evidencia las veces que Christian Cueva se habría visto vinculado con delincuentes e incluso miembros de la organización 'Los Pulpos'. ¿Qué 'pruebas' mostró?",
+      "temas": [
+        "Asalto a mano armada"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Trujillo"
+      ],
+      "score": 2,
+      "query": "bing:\"Los Pulpos\" Trujillo",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
+    },
+    {
       "id": "07c49e21b4c0c512",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaUJnSGVHb0g4SDhTRE9QUXh1NHRqZV83S05GOS1ydFd5Zkt3WmJyNy11Zzdmd2YxWVoyc2MtcjA1aUZIc05iQXAxVGRzbUNibHoxYTFXdmpacHF6VGxCNW9SYlg2YzIzOEk3RktOZFNsZV9WZklrbjdJSGdkMTRMcUZXSWpQeTRUUW5RRGlLLWhGRDRNTEZJdzktWGhHQTJ3OGY4M3l5UE9Pb1d2RUxwUXFOcnhXNzUx?oc=5&hl=en-US&gl=US&ceid=US:en",
       "url_canon": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaUJnSGVHb0g4SDhTRE9QUXh1NHRqZV83S05GOS1ydFd5Zkt3WmJyNy11Zzdmd2YxWVoyc2MtcjA1aUZIc05iQXAxVGRzbUNibHoxYTFXdmpacHF6VGxCNW9SYlg2YzIzOEk3RktOZFNsZV9WZklrbjdJSGdkMTRMcUZXSWpQeTRUUW5RRGlLLWhGRDRNTEZJdzktWGhHQTJ3OGY4M3l5UE9Pb1d2RUxwUXFOcnhXNzUx",
@@ -16717,6 +17372,28 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-02 11:56"
+    },
+    {
+      "id": "0fba37bc0d0e6224",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPclBsSXNXS1Roc204aVBrSFNqOTVhaWJ5T1JETHBCMXpqeGRfWm1YV3VnbGxHWTNTMnNWYTF2SDBFTDNHLXlOZV83WmRvcFFlaDViOVRCdnQwWmpwOEhFdFp0eHdITVdRcmhCVnE5QzFmN2hNdHo2XzVqUGZkZjd6WFZQSGFRWjBDSk9maWU4NjdqTGhKNWk2NnJnMTZNLWxvWjFXSFYwWGJJWUUwemxhamROdGZJektpaGxIZ3ZVcThRSEkxcjRZWE51bEVmQjNZQ01FZzdtay1ESUtXc2JpRFp5c245Q1hhNll5RHpJT1pQMzZP?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url_canon": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPclBsSXNXS1Roc204aVBrSFNqOTVhaWJ5T1JETHBCMXpqeGRfWm1YV3VnbGxHWTNTMnNWYTF2SDBFTDNHLXlOZV83WmRvcFFlaDViOVRCdnQwWmpwOEhFdFp0eHdITVdRcmhCVnE5QzFmN2hNdHo2XzVqUGZkZjd6WFZQSGFRWjBDSk9maWU4NjdqTGhKNWk2NnJnMTZNLWxvWjFXSFYwWGJJWUUwemxhamROdGZJektpaGxIZ3ZVcThRSEkxcjRZWE51bEVmQjNZQ01FZzdtay1ESUtXc2JpRFp5c245Q1hhNll5RHpJT1pQMzZP",
+      "titulo": "Detienen a policía por presunta extorsión en Barranca: habría exigido S/100.000 para no proceder con falsa denuncia - La República",
+      "fuente": "La República",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "gnews",
+      "fecha_pub": "2026-12-02",
+      "fecha_hecho": null,
+      "snippet": "Detienen a policía por presunta extorsión en Barranca: habría exigido S/100.000 para no proceder con falsa denuncia La República",
+      "temas": [
+        "Extorsión"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "extorsión Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
     },
     {
       "id": "362f023fb54ee0e6",
@@ -19625,6 +20302,28 @@
       "agregado": "2026-12-08 20:21"
     },
     {
+      "id": "c596053f6599a580",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee09612d4a24a4834b4eda0d3ad8&url=https%3a%2f%2fwww.emol.com%2fnoticias%2fNacional%2f2026%2f12%2f02%2f1218803%2fcarlitos-nike-tren-de-aragua.html&c=2755023960392614126&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ee09612d4a24a4834b4eda0d3ad8&url=https%3A%2F%2Fwww.emol.com%2Fnoticias%2FNacional%2F2026%2F12%2F02%2F1218803%2Fcarlitos-nike-tren-de-aragua.html&c=2755023960392614126&mkt=es-us",
+      "titulo": "Inician proceso de extradición desde Perú de “Carlitos Nike”, vinculado al homicidio del suboficial Palma",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-12-01",
+      "fecha_hecho": null,
+      "snippet": "La Fiscalía Local de Concepción inició el proceso para extraditar desde Perú a Carlos Cortez Flores, ciudadano venezolano conocido como “Carlos Nike”, imputado por los delitos de trata de personas y ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:homicidio Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-09 00:58"
+    },
+    {
       "id": "b30a59b1e2a5fe89",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b104de57ecd4541be379e000ffd00bb&url=https%3a%2f%2fwww.adnradio.cl%2f2026%2f12%2f02%2finicia-proceso-de-extradicion-de-carlos-nike-desde-peru-esta-vinculado-al-asesinato-del-cabo-palma%2f&c=18359724926783918049&mkt=es-us",
       "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b104de57ecd4541be379e000ffd00bb&url=https%3A%2F%2Fwww.adnradio.cl%2F2026%2F12%2F02%2Finicia-proceso-de-extradicion-de-carlos-nike-desde-peru-esta-vinculado-al-asesinato-del-cabo-palma%2F&c=18359724926783918049&mkt=es-us",
@@ -20544,5 +21243,5 @@
       "agregado": "2026-12-07 11:33"
     }
   ],
-  "n": 887
+  "n": 917
 }
