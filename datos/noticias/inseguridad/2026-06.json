@@ -1,6 +1,6 @@
 {
   "mes": "2026-06",
-  "actualizado": "2026-12-09 22:17",
+  "actualizado": "2026-12-10 00:44",
   "items": [
     {
       "id": "26d94905d70f5f18",
@@ -18649,6 +18649,32 @@
       "agregado": "2026-12-09 22:17"
     },
     {
+      "id": "f4b2d23734404b89",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a3c3198c544e383100b6a9155fc0e&url=https%3a%2f%2fwww.atv.pe%2fnoticia%2fasesinatos-con-arma-de-fuego-peru-2026-sinadef%2f&c=15567523251740772053&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a3c3198c544e383100b6a9155fc0e&url=https%3A%2F%2Fwww.atv.pe%2Fnoticia%2Fasesinatos-con-arma-de-fuego-peru-2026-sinadef%2F&c=15567523251740772053&mkt=es-us",
+      "titulo": "Más de 600 asesinatos en lo que va del año en el Perú, según SINADEF",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-06-01",
+      "fecha_hecho": null,
+      "snippet": "Las estadísticas oficiales del SINADEF muestran que, solo entre enero y marzo, se reportaron 518 homicidios en el Perú. Lima concentró 191 casos, mientras que Puno registró 75 y Piura sumó 59. La ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Piura",
+        "Lima",
+        "Puno"
+      ],
+      "score": 3,
+      "query": "bing:asesinato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-10 00:44"
+    },
+    {
       "id": "f1623f793e6e34c4",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHdSWjZENWs0cW42dTFLbk50NjNicVZtWkZpTG1ENVRjNk5yNXF2MmxidmU3SC1fdGJ4T2swUHNTYVZ2NXR0dDNmd3E0SU5qS2YzVURWV1lEWU1kLWVQbkZJSVZaaUxmWENPMXlnRllfOE9UNGNaeTRXem40cXhVWUpaNTNTdzhiWENNaWt0ZDRXaDE4UnZDR1dETDRETXdrZjY1SnRkeFB0cDRsdmVyN09kQkhZQ1RWRzlpNmp3?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHdSWjZENWs0cW42dTFLbk50NjNicVZtWkZpTG1ENVRjNk5yNXF2MmxidmU3SC1fdGJ4T2swUHNTYVZ2NXR0dDNmd3E0SU5qS2YzVURWV1lEWU1kLWVQbkZJSVZaaUxmWENPMXlnRllfOE9UNGNaeTRXem40cXhVWUpaNTNTdzhiWENNaWt0ZDRXaDE4UnZDR1dETDRETXdrZjY1SnRkeFB0cDRsdmVyN09kQkhZQ1RWRzlpNmp3",
@@ -23803,5 +23829,5 @@
       "descartar": false
     }
   ],
-  "n": 1038
+  "n": 1039
 }
