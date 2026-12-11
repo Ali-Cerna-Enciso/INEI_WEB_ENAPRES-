@@ -53,15 +53,25 @@ h2.page{margin:0;font-size:22px;font-weight:650;color:var(--az);flex:1;text-alig
 .grp.open .chev{transform:rotate(90deg)}
 .grp .gbody{padding:0 14px 12px}
 .grp .desc{font-size:13px;color:var(--mu);margin:10px 2px}
-.mdw{overflow-x:auto;margin:0 0 16px}
-.mdt{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--ln);font-size:13px}
-.mdt th{background:#e7f0fa;color:var(--az);text-align:left;padding:8px 10px;font-weight:650;white-space:nowrap}
-.mdt td{border-top:1px solid var(--ln);padding:8px 10px;vertical-align:top}
-.mdt td.cod{color:var(--mu);white-space:nowrap}
-.mdt td.dl{white-space:nowrap}
-.mdt a.fmt{display:inline-block;border:1px solid var(--az2);color:var(--az2);border-radius:4px;padding:2px 7px;font-size:11px;font-weight:700;text-decoration:none;margin:0 4px 2px 0}
-.mdt a.fmt:hover{background:var(--az2);color:#fff}
-.mdt .no{display:inline-block;color:#b8c2cc;margin:0 8px 2px 4px}
+:root{--spss:#c0392b;--csv:#1e8449;--dbf:#8e44ad;--fic:#0b3d6e}
+.leyenda{display:flex;flex-wrap:wrap;gap:8px 18px;background:#fff;border:1px solid var(--ln);border-radius:6px;padding:10px 14px;margin:0 0 14px;font-size:12px;color:var(--mu)}
+.leyenda span{display:flex;align-items:center;gap:6px}
+.mdw{overflow-x:auto;margin:0 0 16px;border:1px solid var(--ln);border-radius:8px;box-shadow:0 1px 3px rgba(11,61,110,.08)}
+.mdt{width:100%;border-collapse:collapse;background:#fff;font-size:13px}
+.mdt th{background:var(--az);color:#fff;text-align:left;padding:10px 12px;font-weight:600;font-size:12px;letter-spacing:.03em;white-space:nowrap}
+.mdt td{border-top:1px solid #e6ebf1;padding:10px 12px;vertical-align:middle;line-height:1.4}
+.mdt tbody tr:nth-child(even){background:#f8fafc}
+.mdt tbody tr:hover{background:#eef5fc}
+.mdt td.cod{color:var(--mu);font-variant-numeric:tabular-nums;white-space:nowrap}
+.mdt td.mod b{display:inline-block;color:var(--az);background:#e7f0fa;border-radius:4px;padding:1px 7px;margin:0 8px 2px 0;font-size:12px;white-space:nowrap}
+.mdt td.dl,.mdt td.fi{white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:4px;border-radius:5px;padding:4px 9px;font-size:11px;font-weight:700;letter-spacing:.03em;text-decoration:none;margin:0 4px 2px 0;color:#fff;transition:transform .1s,filter .1s}
+.btn:hover{filter:brightness(1.12);transform:translateY(-1px)}
+.btn svg{width:12px;height:12px;fill:currentColor}
+.btn.spss{background:var(--spss)}.btn.csv{background:var(--csv)}.btn.dbf{background:var(--dbf)}
+.btn.fic{background:#fff;color:var(--fic);border:1px solid var(--fic)}
+.btn.no{background:#eef1f4;color:#aab4bf;cursor:not-allowed}
+.btn.no:hover{filter:none;transform:none}
 footer{padding:16px 32px 28px;font-size:12px;color:var(--mu);border-top:1px solid var(--ln)}
 </style>
 </head>
@@ -218,15 +228,39 @@ function notaTile(nom){
   for(i=0;i<bl.length;i++){ys[bl[i].anio]=1;n+=bl[i].modulos.length;}
   return Object.keys(ys).length+" años · "+n+" módulos";
 }
-function enlaceMd(url,lab){
-  return url?'<a class="fmt" href="'+esc(url)+'" target="_blank" rel="noopener">'+lab+'</a>':'<span class="no" title="No disponible en el INEI">—</span>';
+var ICO_BAJAR='<svg viewBox="0 0 16 16"><path d="M7 1h2v8l3-3 1.4 1.4L8 12.8 2.6 7.4 4 6l3 3z"/><path d="M2 14h12v2H2z"/></svg>';
+var ICO_DOC='<svg viewBox="0 0 16 16"><path d="M3 0h7l4 4v12H3zm6 1v4h4zM5 8h6v1H5zm0 2h6v1H5zm0 2h4v1H5z"/></svg>';
+var FORMATOS={
+  spss:{lab:"SPSS",ico:ICO_BAJAR,txt:"SPSS (.sav): para SPSS, R, Python o Stata, con etiquetas de variables"},
+  csv:{lab:"CSV",ico:ICO_BAJAR,txt:"CSV: texto plano, se abre en Excel"},
+  dbf:{lab:"DBF",ico:ICO_BAJAR,txt:"DBF: formato dBase, el histórico del INEI"},
+  ficha:{lab:"Ficha",ico:ICO_DOC,txt:"Ficha técnica (PDF): diseño muestral, cobertura y capítulos",cls:"fic"}
+};
+function botonMd(m,f){
+  var F=FORMATOS[f],cls="btn "+(F.cls||f);
+  if(!m[f])return '<span class="'+cls+' no" title="'+esc(F.lab)+' no publicado por el INEI para este año">'+F.ico+esc(F.lab)+'</span>';
+  var t=f==="ficha"?F.txt:"Descargar el módulo "+m.codigo+" en "+F.txt+" (ZIP)";
+  return '<a class="'+cls+'" href="'+esc(m[f])+'" target="_blank" rel="noopener" title="'+esc(t)+'">'+F.ico+esc(F.lab)+'</a>';
+}
+function nombreMd(n){
+  var r=/^\s*(CAP[IÍ]TULO\s*[0-9A-Z]+|CAP\s*[0-9A-Z]+)\s*:\s*(.+)$/i.exec(String(n||""));
+  if(!r)return esc(n);
+  var resto=r[2].toLowerCase();
+  return '<b>'+esc(r[1].replace(/^CAP(?:[IÍ]TULO)?\s*/i,"Capítulo "))+'</b>'
+    +esc(resto.charAt(0).toUpperCase()+resto.slice(1));
+}
+function leyendaMd(){
+  var h='<div class="leyenda">',f,F;
+  for(f in FORMATOS){F=FORMATOS[f];h+='<span><span class="btn '+(F.cls||f)+'">'+F.ico+esc(F.lab)+'</span>'+esc(F.txt)+'</span>';}
+  return h+'</div>';
 }
 function tablaMd(b){
   var h='<p class="dia">'+esc(b.anio)+' · '+esc(b.periodo)+' · '+b.modulos.length+' módulos</p>'
-    +'<div class="mdw"><table class="mdt"><thead><tr><th>Código</th><th>Módulo</th><th>Ficha</th><th>Descarga</th></tr></thead><tbody>',k,m;
+    +'<div class="mdw"><table class="mdt"><thead><tr><th>Código</th><th>Módulo</th><th>Ficha técnica</th><th>Descargar (ZIP)</th></tr></thead><tbody>',k,m;
   for(k=0;k<b.modulos.length;k++){m=b.modulos[k];
-    h+='<tr><td class="cod">'+esc(m.codigo)+'</td><td>'+esc(m.nombre)+'</td><td>'+enlaceMd(m.ficha,"PDF")+'</td>'
-      +'<td class="dl">'+enlaceMd(m.spss,"SPSS")+enlaceMd(m.csv,"CSV")+enlaceMd(m.dbf,"DBF")+'</td></tr>';}
+    h+='<tr><td class="cod">'+esc(m.codigo)+'</td><td class="mod">'+nombreMd(m.nombre)+'</td>'
+      +'<td class="fi">'+botonMd(m,"ficha")+'</td>'
+      +'<td class="dl">'+botonMd(m,"spss")+botonMd(m,"csv")+botonMd(m,"dbf")+'</td></tr>';}
   return h+'</tbody></table></div>';
 }
 function paginaMicrodatos(nom){
@@ -239,7 +273,7 @@ function paginaMicrodatos(nom){
   if(ys.indexOf(fAnioMd)<0)fAnioMd=ys[0];
   html+='<div class="filt">Año <select id="anioMd">';
   for(i=0;i<ys.length;i++)html+='<option value="'+esc(ys[i])+'"'+(ys[i]===fAnioMd?" selected":"")+'>'+esc(ys[i])+'</option>';
-  html+='</select></div>';
+  html+='</select></div>'+leyendaMd();
   for(i=0;i<bl.length;i++)if(bl[i].anio===fAnioMd)html+=tablaMd(bl[i]);
   list.innerHTML=html;
 }
