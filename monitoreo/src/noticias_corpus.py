@@ -237,6 +237,21 @@ def item_desde_fila(row: dict, area: str, colector: str) -> dict | None:
     }
 
 
+def _rellenar(prev: dict, it: dict) -> bool:
+    """Completa los huecos de prev con it, sin pisar lo ya guardado. True si cambió."""
+    antes = dict(prev)
+    if not prev.get("snippet") and it.get("snippet"):
+        prev["snippet"] = it["snippet"]
+    if it.get("temas") and (not prev.get("temas") or prev.get("descartar")):
+        prev["temas"] = it["temas"]
+        prev["descartar"] = False
+    if not prev.get("ubigeo") and it.get("ubigeo"):
+        prev["ubigeo"] = it["ubigeo"]
+    if not prev.get("tipo_fuente") and it.get("tipo_fuente"):
+        prev["tipo_fuente"] = it["tipo_fuente"]
+    return prev != antes
+
+
 def merge_items(existentes: list[dict], nuevos: list[dict]) -> tuple[list[dict], int, int]:
     """Une por URL canónica / título+fuente. Nunca borra lo ya guardado.
 
@@ -254,6 +269,9 @@ def merge_items(existentes: list[dict], nuevos: list[dict]) -> tuple[list[dict],
         k = clave(it)
         if not k:
             continue
+        if k in best:
+            _rellenar(best[k], it)
+            continue
         best[k] = it
         orden.append(k)
     n_nuevo = n_relleno = 0
@@ -269,21 +287,8 @@ def merge_items(existentes: list[dict], nuevos: list[dict]) -> tuple[list[dict],
             best[k] = it
             orden.append(k)
             n_nuevo += 1
-        else:
-            # Conserva el registro viejo; solo rellena huecos.
-            antes = dict(prev)
-            if not prev.get("snippet") and it.get("snippet"):
-                prev["snippet"] = it["snippet"]
-            if it.get("temas") and (not prev.get("temas") or prev.get("descartar")):
-                prev["temas"] = it["temas"]
-                prev["descartar"] = False
-            if not prev.get("ubigeo") and it.get("ubigeo"):
-                prev["ubigeo"] = it["ubigeo"]
-            if not prev.get("tipo_fuente") and it.get("tipo_fuente"):
-                prev["tipo_fuente"] = it["tipo_fuente"]
-            if prev != antes:
-                n_relleno += 1
-            best[k] = prev
+        elif _rellenar(prev, it):
+            n_relleno += 1
     seen, out = set(), []
     for k in orden:
         if k in seen or k not in best:

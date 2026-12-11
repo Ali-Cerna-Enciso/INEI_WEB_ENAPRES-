@@ -42,7 +42,9 @@ jobs:
       - name: Productos INEI sin cargar en el catálogo
         if: env.SOLO_NOTICIAS != '1'
         continue-on-error: true
-        run: python monitoreo/src/catalogo_vigilar.py | tee -a "$GITHUB_STEP_SUMMARY"
+        run: |
+          set -o pipefail
+          python monitoreo/src/catalogo_vigilar.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"

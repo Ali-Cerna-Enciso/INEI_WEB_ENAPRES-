@@ -302,7 +302,7 @@ def load_rango(dias: int | None = None, desde: str | None = None) -> list[dict]:
     elif dias is not None:
         corte = hoy - timedelta(days=dias - 1)
     out = []
-    en_live = set()
+    vistos = set()
     if LIVE.exists():
         for carpeta in sorted(LIVE.iterdir(), reverse=True):
             if not carpeta.is_dir() or not _es_dia(carpeta.name):
@@ -310,18 +310,21 @@ def load_rango(dias: int | None = None, desde: str | None = None) -> list[dict]:
             d = datetime.strptime(carpeta.name, "%Y-%m-%d").date()
             if corte and d < corte:
                 continue
-            en_live.add(carpeta.name)
             items, _ = load_dia(carpeta.name)
             for it in items:
                 it = dict(it)
                 it["_carpeta"] = carpeta.name
+                vistos.add((carpeta.name, it.get("url")))
                 out.append(it)
+    # Un día archivado puede volver a live con una mención tardía: se leen ambos.
     if ARCHIVO.exists():
         for gz in ARCHIVO.glob("*.jsonl.gz"):
             dia = gz.name[:10]
-            if not _es_dia(dia) or dia in en_live or (corte and dia < corte.isoformat()):
+            if not _es_dia(dia) or (corte and dia < corte.isoformat()):
                 continue
             for it in load_archivo_dia(dia):
+                if (dia, it.get("url")) in vistos:
+                    continue
                 it["_carpeta"] = dia
                 out.append(it)
     out.sort(key=lambda r: (r.get("fecha_pub") or "", int(r.get("score") or 0)), reverse=True)
