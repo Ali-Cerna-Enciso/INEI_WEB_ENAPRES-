@@ -55,14 +55,17 @@ def parse(html):
 def fecha_video(vid):
     """Fecha de publicación desde la página del video; la búsqueda solo da 'hace N días'."""
     fechas = cache("_yt.json")
-    if vid not in fechas:
-        try:
-            h = request("https://www.youtube.com/watch?v=" + vid).decode("utf-8", "replace")
-        except Exception:
-            return ""
-        m = FECHA.search(h)
-        fechas[vid] = (m.group(1) or m.group(2)) if m else ""
-        time.sleep(1)
+    if fechas.get(vid):
+        return fechas[vid]
+    try:
+        h = request("https://www.youtube.com/watch?v=" + vid).decode("utf-8", "replace")
+    except Exception:
+        return ""
+    time.sleep(1)
+    m = FECHA.search(h)
+    if not m:
+        return ""
+    fechas[vid] = m.group(1) or m.group(2)
     return fechas[vid]
 
 

@@ -211,22 +211,26 @@ def _archivar(dia_iso: str) -> Path:
     items = read_json(carpeta / "menciones.json", [])
     ARCHIVO.mkdir(parents=True, exist_ok=True)
     dest = ARCHIVO / f"{dia_iso}.jsonl.gz"
+    compactos = [{
+        "dia": dia_iso,
+        "titulo": it.get("titulo", ""),
+        "url": it.get("url", ""),
+        "fuente": it.get("fuente", ""),
+        "colector": it.get("colector", ""),
+        "fecha_pub": it.get("fecha_pub", ""),
+        "score": it.get("score", 0),
+        "temas": it.get("temas") or [],
+        "snippet": (it.get("snippet") or "")[:200],
+        "alerta": it.get("alerta") or "",
+    } for it in items]
+    # Una mención tardía recrea el día en live; al rotarlo de nuevo se suma a lo
+    # ya archivado en vez de reemplazarlo.
+    urls = {c["url"] for c in compactos}
+    compactos += [c for c in load_archivo_dia(dia_iso) if c.get("url") not in urls]
     tmp = dest.with_suffix(dest.suffix + ".tmp")
     with gzip.open(tmp, "wt", encoding="utf-8") as fh:
-        for it in items:
-            compacto = {
-                "dia": dia_iso,
-                "titulo": it.get("titulo", ""),
-                "url": it.get("url", ""),
-                "fuente": it.get("fuente", ""),
-                "colector": it.get("colector", ""),
-                "fecha_pub": it.get("fecha_pub", ""),
-                "score": it.get("score", 0),
-                "temas": it.get("temas") or [],
-                "snippet": (it.get("snippet") or "")[:200],
-                "alerta": it.get("alerta") or "",
-            }
-            fh.write(json.dumps(compacto, ensure_ascii=False) + "\n")
+        for c in compactos:
+            fh.write(json.dumps(c, ensure_ascii=False) + "\n")
     tmp.replace(dest)
     shutil.rmtree(carpeta, ignore_errors=True)
     inv = read_json(ARCHIVO_INDICE, {"dias": []})
@@ -234,7 +238,7 @@ def _archivar(dia_iso: str) -> Path:
     inv["dias"] = [d for d in inv["dias"] if d.get("dia") != dia_iso]
     inv["dias"].append({
         "dia": dia_iso,
-        "n": len(items),
+        "n": len(compactos),
         "archivo": dest.name,
         "bytes": dest.stat().st_size,
         "archivado": ahora_lima().strftime("%Y-%m-%d %H:%M"),
@@ -298,19 +302,28 @@ def load_rango(dias: int | None = None, desde: str | None = None) -> list[dict]:
     elif dias is not None:
         corte = hoy - timedelta(days=dias - 1)
     out = []
-    if not LIVE.exists():
-        return out
-    for carpeta in sorted(LIVE.iterdir(), reverse=True):
-        if not carpeta.is_dir() or not _es_dia(carpeta.name):
-            continue
-        d = datetime.strptime(carpeta.name, "%Y-%m-%d").date()
-        if corte and d < corte:
-            continue
-        items, _ = load_dia(carpeta.name)
-        for it in items:
-            it = dict(it)
-            it["_carpeta"] = carpeta.name
-            out.append(it)
+    en_live = set()
+    if LIVE.exists():
+        for carpeta in sorted(LIVE.iterdir(), reverse=True):
+            if not carpeta.is_dir() or not _es_dia(carpeta.name):
+                continue
+            d = datetime.strptime(carpeta.name, "%Y-%m-%d").date()
+            if corte and d < corte:
+                continue
+            en_live.add(carpeta.name)
+            items, _ = load_dia(carpeta.name)
+            for it in items:
+                it = dict(it)
+                it["_carpeta"] = carpeta.name
+                out.append(it)
+    if ARCHIVO.exists():
+        for gz in ARCHIVO.glob("*.jsonl.gz"):
+            dia = gz.name[:10]
+            if not _es_dia(dia) or dia in en_live or (corte and dia < corte.isoformat()):
+                continue
+            for it in load_archivo_dia(dia):
+                it["_carpeta"] = dia
+                out.append(it)
     out.sort(key=lambda r: (r.get("fecha_pub") or "", int(r.get("score") or 0)), reverse=True)
     return out
 

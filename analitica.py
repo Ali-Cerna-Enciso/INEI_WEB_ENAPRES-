@@ -109,12 +109,13 @@ def eco_publicaciones(catalogo: list[dict], menciones: list[dict],
 
 
 def vista_eco(catalogo: list[dict], menciones: list[dict]) -> None:
-    eco = eco_publicaciones(catalogo, menciones)
     serie = Counter((m.get("fecha_pub") or "")[:10] for m in menciones
                     if (m.get("fecha_pub") or "") >= "2026-01-01")
-    if not serie and eco.empty:
-        st.caption("Sin menciones ni publicaciones 2026 para cruzar.")
+    if not serie:
+        st.caption("Sin menciones 2026 para cruzar con las publicaciones.")
         return
+    desde = min(serie)
+    eco = eco_publicaciones(catalogo, menciones, desde=desde)
     df = pd.DataFrame(sorted(serie.items()), columns=["fecha", "menciones"])
     df["fecha"] = pd.to_datetime(df["fecha"])
     barras = alt.Chart(df).mark_bar(color="#145da0").encode(
@@ -129,8 +130,10 @@ def vista_eco(catalogo: list[dict], menciones: list[dict]) -> None:
             x="fecha:T", tooltip=["producto", alt.Tooltip("fecha:T", title="Publicado"),
                                   "menciones"]))
     st.altair_chart(alt.layer(*capas).properties(height=260), width="stretch")
-    st.caption(f"Barras: menciones por semana. Líneas: publicaciones INEI del catálogo. "
-               f"Tabla: menciones en los {DIAS_ECO} días siguientes a cada publicación.")
+    st.caption(f"Barras: menciones de prensa y redes por semana (sin trabajos académicos). "
+               f"Líneas: publicaciones INEI del catálogo. Tabla: menciones en los {DIAS_ECO} "
+               f"días siguientes a cada publicación. Hay menciones guardadas desde {desde}; "
+               f"las publicaciones anteriores no se muestran porque su eco no es medible.")
     if not eco.empty:
         st.dataframe(eco.sort_values("menciones", ascending=False), hide_index=True,
                      width="stretch")

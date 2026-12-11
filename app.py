@@ -459,6 +459,9 @@ def _tarjeta_noticia(it: dict, extra_meta: str = "") -> None:
 
 @st.fragment
 def _panel_noticias(area: str, titulo: str, caption: str, clave: str) -> bool:
+    if noticias_corpus is None:
+        st.error("No se encontró monitoreo/src: sin módulos para leer datos/noticias.")
+        return False
     top1, top2 = st.columns([3, 1])
     with top1:
         st.markdown(f"### {titulo}")
@@ -556,8 +559,8 @@ def _panel_noticias(area: str, titulo: str, caption: str, clave: str) -> bool:
     if agrup:
         gid = _grupo_de(area, ventana, mes_sel, _hoy_lima().isoformat())
         grupos: dict = {}
-        for it in filtradas:
-            grupos.setdefault(gid.get(_clave_nota(it)), []).append(it)
+        for i, it in enumerate(filtradas):
+            grupos.setdefault(gid.get(_clave_nota(it), f"solo-{i}"), []).append(it)
         tarjetas = [(g[0], len(g)) for g in grupos.values()]
     else:
         tarjetas = [(it, 1) for it in filtradas]
@@ -744,7 +747,8 @@ with tab_mon:
     with st.expander("Eco mediático de las publicaciones INEI"):
         anio = (_filtrar_snapshot(_SNAP_ITEMS, "Año 2026") if SIN_MONITOREO
                 else corpus.load_rango(desde="2026-01-01"))
-        analitica.vista_eco(_catalogo_items(), anio)
+        analitica.vista_eco(_catalogo_items(),
+                            [m for m in anio if m.get("colector") != "academico"])
 
     dias = indice.get("dias") or []
     if dias:

@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import urlparse, urlunparse, parse_qsl, urlencode
 from zoneinfo import ZoneInfo
 
-from filtro import norm, parse_fecha
+from filtro import norm, parse_fecha, url_real
 from noticias_clasificar import clasificar, tipo_fuente
 from rutas import datos as datos_dir
 
@@ -71,7 +71,7 @@ def read_json(path: Path, default=None):
 
 
 def canon_url(url: str) -> str:
-    u = (url or "").strip()
+    u = url_real((url or "").strip())
     if not u:
         return ""
     try:
@@ -320,16 +320,19 @@ def incorporar(area: str, filas: list[dict], colector: str) -> dict:
 
 
 def reclasificar_existentes(areas: tuple[str, ...] | None = None) -> dict:
-    """Reetiqueta el JSON ya guardado. No borra ítems (el archivo solo crece)."""
+    """Reetiqueta el JSON ya guardado y une copias de la misma URL; no borra notas distintas."""
     areas = areas or AREAS
     resumen = {}
     for area in areas:
-        n_ok = n_desc = n_tema = 0
+        n_ok = n_desc = n_tema = n_unidos = 0
         for mes in meses_guardados(area):
             bloque = load_mes(area, mes)
             nuevos = []
             for it in bloque.get("items") or []:
                 it = dict(it)
+                it["url"] = url_real(it.get("url") or "")
+                it["url_canon"] = canon_url(it["url"])
+                it["id"] = item_id(it["url"])
                 r = clasificar(area, it.get("titulo") or "",
                                it.get("snippet") or "", it.get("url") or "")
                 it["tipo_fuente"] = tipo_fuente(it.get("fuente") or "",
@@ -348,12 +351,16 @@ def reclasificar_existentes(areas: tuple[str, ...] | None = None) -> dict:
                     if cats:
                         n_tema += 1
                 nuevos.append(it)
+            unidos, _, _ = merge_items(nuevos, [])
+            n_unidos += len(nuevos) - len(unidos)
+            nuevos = unidos
             if nuevos == bloque.get("items"):
                 continue
             bloque["items"] = nuevos
             bloque["actualizado"] = ahora_lima().strftime("%Y-%m-%d %H:%M")
             save_mes(area, bloque)
-        resumen[area] = {"conservados": n_ok, "descartar": n_desc, "con_tema": n_tema}
+        resumen[area] = {"conservados": n_ok, "descartar": n_desc, "con_tema": n_tema,
+                         "copias_unidas": n_unidos}
     reconstruir_indice()
     return resumen
 

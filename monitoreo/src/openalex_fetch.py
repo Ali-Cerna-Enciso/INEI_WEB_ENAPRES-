@@ -10,7 +10,8 @@ from filtro import alerta_titulo, guardar_csv, hoy_lima, load_taxonomy, norm, re
 
 API = "https://api.openalex.org/works"
 QUERIES = ["ENAPRES", '"Encuesta Nacional de Programas Presupuestales"']
-CAMPOS = "id,doi,display_name,publication_date,primary_location,abstract_inverted_index"
+CAMPOS = ("id,doi,display_name,publication_date,primary_location,"
+          "abstract_inverted_index,authorships")
 
 
 def fetch(query):
@@ -30,6 +31,16 @@ def resumen(inv):
         return ""
     pos = sorted((i, w) for w, idx in inv.items() for i in idx)
     return " ".join(w for _, w in pos)
+
+
+def es_peruano(work, texto_norm):
+    """Autor con institución en Perú, o Perú/INEI en título, resumen o revista."""
+    for a in work.get("authorships") or []:
+        if "PE" in (a.get("countries") or []):
+            return True
+        if any(i.get("country_code") == "PE" for i in a.get("institutions") or []):
+            return True
+    return any(w in texto_norm for w in ("peru", "inei"))
 
 
 def recolectar():
@@ -52,10 +63,14 @@ def recolectar():
             loc = w.get("primary_location") or {}
             fuente = ((loc.get("source") or {}).get("display_name") or "OpenAlex").strip()
             url = w.get("doi") or loc.get("landing_page_url") or w.get("id")
-            nt = norm(titulo)
-            # OpenAlex ya encontró el ancla en el texto completo, que no viene en la
-            # respuesta; se agrega para que score() aplique solo temas y vetos.
-            r = score(nt, norm(abstract) + " " + norm(q.strip('"')), ancla, temas, excl)
+            nt, nd = norm(titulo), norm(abstract)
+            # La búsqueda de texto completo de OpenAlex trae falsos positivos (textos
+            # catalanes, latín medieval); solo se confía en ella si el trabajo es peruano.
+            if not es_peruano(w, f"{nt} {nd} {norm(fuente)}"):
+                continue
+            # El ancla está en el texto completo, que no viene en la respuesta; se
+            # agrega para que score() aplique solo temas y vetos.
+            r = score(nt, nd + " " + norm(q.strip('"')), ancla, temas, excl)
             if r is None or not titulo or not url:
                 continue
             s, cats, veto = r

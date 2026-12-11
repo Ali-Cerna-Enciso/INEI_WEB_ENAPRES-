@@ -158,6 +158,18 @@ def gnews_rss_url(query, when=None):
             + "&hl=es-419&gl=PE&ceid=PE:es-419")
 
 
+def url_real(url):
+    """Desenvuelve el enlace de seguimiento de Bing News (apiclick.aspx?...&url=<destino>).
+
+    Cada lectura del RSS trae otro tid, así que sin esto la misma nota entra repetida.
+    """
+    if "bing.com/news/apiclick.aspx" in (url or ""):
+        destino = urllib.parse.parse_qs(urllib.parse.urlparse(url).query).get("url")
+        if destino:
+            return destino[0]
+    return url
+
+
 def parse_gnews_items(xml_bytes):
     root = ET.fromstring(xml_bytes)
     out = []
@@ -165,7 +177,7 @@ def parse_gnews_items(xml_bytes):
         src = it.find("source")
         out.append({
             "titulo": (it.findtext("title") or "").strip(),
-            "url": (it.findtext("link") or "").strip(),
+            "url": url_real((it.findtext("link") or "").strip()),
             "fecha_pub": (it.findtext("pubDate") or "").strip(),
             "desc": clean_html(it.findtext("description")),
             "fuente": (src.text.strip() if src is not None and src.text else ""),

@@ -75,6 +75,10 @@ def pendientes(items: list[dict]) -> list[dict]:
             except Exception as e:
                 print(f"[AVISO] colección {coleccion}: {e}")
                 cache_col[coleccion] = []
+            else:
+                if not cache_col[coleccion]:
+                    print(f"[AVISO] colección {coleccion}: 0 tarjetas leídas; "
+                          "¿cambió el HTML de gob.pe? El resultado no es confiable.")
             time.sleep(1)
         for t in cache_col[coleccion]:
             if t["id"] in en_catalogo or t["id"] in vistos:
