@@ -1,112 +1,106 @@
-# ENAPRES — catálogo y monitoreo de menciones
+# ENAPRES — Catálogo y Monitoreo Automatizado
 
-Aplicación en Streamlit con el catálogo de productos de la Encuesta Nacional de
-Programas Presupuestales (INEI) y el seguimiento de las menciones que la encuesta
-tiene en prensa, gob.pe y redes sociales. Un juego de colectores corre cuatro
-veces al día desde GitHub Actions y deja todo listo para consulta.
+**[Demo en vivo → webenaprescatalogo.streamlit.app](https://webenaprescatalogo.streamlit.app/)**
 
-## Pestañas
+Plataforma web y pipeline de datos automatizado para centralizar las publicaciones oficiales de la **Encuesta Nacional de Programas Presupuestales (ENAPRES)** del INEI (Perú), monitorear sus menciones en prensa, Estado, redes sociales y literatura académica, y dar seguimiento diario a noticias de seguridad ciudadana y servicios básicos.
 
-| Pestaña | Contenido |
-|---|---|
-| Catálogo | Boletines, publicaciones, microdatos y difusión, agrupados por libro, con portadas y enlaces al INEI. |
-| Menciones | Notas que nombran la encuesta, con filtro por periodo, fuente y tema. |
-| Noticias inseguridad | Delitos consumados de la ENAPRES (P424): extorsión, secuestro, estafa, robos, homicidio. |
-| Noticias servicios básicos | Agua, alcantarillado, electricidad, residuos sólidos e indicadores de acceso/cobertura en medios peruanos, con ubigeo sugerido por el título. |
-| Cargar | Alta de productos al catálogo desde la propia aplicación, disponible en la instalación local. |
+Opera de forma **100 % automatizada y sin APIs de pago** mediante colectores en Python estándar, ejecución programada en GitHub Actions (4 corridas diarias) y despliegue continuo en Streamlit Community Cloud.
 
-## Cómo funciona
+---
+
+## Qué incluye la aplicación
+
+- **Catálogo oficial de productos:** boletines periódicos, publicaciones anuales, microdatos y documentos metodológicos del INEI agrupados por serie, con fechas verificadas en `gob.pe` y enlaces directos de descarga.
+- **Vigilante automático de nuevas ediciones:** en cada corrida revisa las colecciones oficiales del INEI en `gob.pe` y alerta en la interfaz cuando se publica un boletín o informe que aún no figura en el catálogo.
+- **Monitoreo multicanal de menciones (9 fuentes):** recolecta y clasifica menciones a la ENAPRES en `gob.pe`, medios peruanos, feeds RSS, Google News, Bing News, YouTube (búsqueda y feeds de canales), GDELT y trabajos académicos peruanos indexados en **OpenAlex**.
+- **Eco mediático de publicaciones:** cruza las fechas de publicación del catálogo INEI contra la serie semanal de menciones en prensa y redes para medir la repercusión en los 14 días posteriores a cada lanzamiento.
+- **Monitoreo temático de noticias (Inseguridad y Servicios básicos):**
+  - Clasificación por taxonomía basada en indicadores ENAPRES (delitos consumados del módulo de seguridad ciudadana y cobertura/incidencias de agua, saneamiento, electricidad y residuos sólidos).
+  - **Agrupación por hecho:** colapsa en una tarjeta las notas del mismo día con titulares equivalentes (similitud de Jaccard) indicando cuántas notas cubrieron el suceso.
+  - **Distribución territorial:** inferencia de departamento a partir del titular/resumen y visualización comparativa por región y tema.
+
+---
+
+## Arquitectura
 
 ```
-colectores (monitoreo/src) --> datos/live/<fecha>/   corpus por día
-                                    |
-                                    v
-                           datos/indice.json  ·  archivo (jsonl.gz)
-                                    |
-        exportadores ---------------+--> datos_publicos/*.json --> app.py
+  Fuentes públicas (9 colectores en Python stdlib)
+  gob.pe · RSS medios · Google News · Bing News · YouTube · GDELT · OpenAlex
+                              │
+                              ▼
+             GitHub Actions (4 corridas/día, hora Lima)
+             ├── monitoreo/src/actualizar.py
+             │     ├── Menciones ──▶ datos/live/<YYYY-MM-DD>/  (últimos 31 días)
+             │     │                 datos/archivo/<dia>.jsonl.gz (histórico)
+             │     │                 datos_publicos/menciones.json (respaldo)
+             │     └── Noticias  ──▶ datos/noticias/<área>/<YYYY-MM>.json
+             └── monitoreo/src/catalogo_vigilar.py
+                   └── Pendientes ──▶ datos/catalogo_pendientes.json
+                              │
+                              ▼
+             Streamlit Community Cloud (app.py + analitica.py)
 ```
 
-Nueve colectores reúnen difusión OTD, gob.pe, prensa y redes, Google News,
-feeds RSS, YouTube (búsqueda y feeds de canales), GDELT, Bing News y trabajos
-académicos de OpenAlex. La clasificación sale de la taxonomía en
-`monitoreo/keywords/` y de las consultas por área en `monitoreo/queries/`.
-Cada corrida agrega lo nuevo y los duplicados se unen por URL o título. Las
-URLs resueltas y las notas de gob.pe quedan en caché (`monitoreo/salidas/_*.json`,
-conservada entre corridas con `actions/cache`).
+### Decisiones técnicas destacadas
 
-Las noticias se leen de los archivos mensuales `datos/noticias/<área>/<mes>.json`;
-en pantalla, las notas del mismo día con títulos casi iguales se agrupan en un
-solo hecho. Las menciones salen de `datos/live`; `datos_publicos/menciones.json`
-es el respaldo si la app corre sin los módulos de monitoreo. En local la app
-puede lanzar el rastreo desde el botón de la pestaña Menciones.
+- **Cero dependencias externas en recolección:** todos los colectores (`monitoreo/src/`) usan únicamente la librería estándar de Python (`urllib`, `xml.etree`, `gzip`, `json`, `re`), manteniendo el pipeline liviano y fácil de mantener.
+- **Deduplicación y limpieza de enlaces:** normalización de URLs canónicas (incluyendo el desempaquetado de enlaces de seguimiento de Bing News) y fusión incremental que conserva los registros previos y completa metadatos faltantes sin duplicar filas.
+- **Escritura incremental y control de peso en Git:** los archivos mensuales de noticias solo se reescriben cuando hay cambios reales; las cachés de resolución (`monitoreo/salidas/_*.json`) se preservan entre ejecuciones con `actions/cache`; el histórico de menciones mayores a 31 días se comprime en `jsonl.gz`.
+- **Consistencia temporal:** normalización de fechas ISO/RSS y ventanas de corte fijadas explícitamente en zona horaria `America/Lima` para evitar desfases con los runners UTC de GitHub Actions.
+- **Analítica desacoplada:** las vistas de eco mediático, clustering de eventos y ranking departamental viven en un módulo dedicado (`analitica.py`, Altair + Pandas) con caché en memoria en Streamlit.
 
-`monitoreo/src/catalogo_vigilar.py` revisa las colecciones INEI de gob.pe y
-deja en `datos/catalogo_pendientes.json` los productos de las series del
-catálogo que aún no están cargados; la pestaña Cargar los muestra.
+---
 
-## Actualización automática
+## Estructura del repositorio
 
-`.github/workflows/monitoreo.yml`, horario de Lima:
+```
+├── app.py                              # Aplicación Streamlit
+├── analitica.py                        # Eco mediático, agrupación por hecho y ranking territorial
+├── catalogo/
+│   ├── index.html                      # Vista embebida del catálogo
+│   ├── data.json                       # Catálogo compilado (generado desde datos/catalogo.json)
+│   ├── libros.json                     # Reglas de agrupación por serie/libro
+│   └── img/                            # Portadas optimizadas
+├── datos/
+│   ├── catalogo.json                   # Fuente de verdad del catálogo INEI
+│   ├── catalogo_pendientes.json        # Nuevas publicaciones detectadas en gob.pe
+│   ├── live/<YYYY-MM-DD>/              # Menciones recientes (31 días)
+│   ├── archivo/<YYYY-MM-DD>.jsonl.gz   # Histórico comprimido de menciones
+│   ├── noticias/<área>/<YYYY-MM>.json  # Noticias mensuales por área temática
+│   └── indice.json                     # Índice de corridas y colectores
+├── datos_publicos/
+│   └── menciones.json                  # Instantánea de respaldo de menciones
+├── monitoreo/
+│   ├── src/                            # Colectores, corpus, filtros y vigilante del catálogo
+│   ├── keywords/                       # Taxonomías de clasificación (anclas, temas, exclusiones)
+│   ├── queries/                        # Consultas de búsqueda por área
+│   └── fuentes/                        # Feeds RSS, medios y fuentes oficiales
+├── .github/workflows/monitoreo.yml     # Automatización programada y manual en Actions
+├── .streamlit/                         # Configuración y plantilla de secretos
+└── requirements.txt
+```
 
-| Cron (UTC) | Lima | Corrida |
-|---|---|---|
-| `17 12 * * *` | 07:17 | menciones y noticias |
-| `17 15 * * *` | 10:17 | noticias |
-| `17 21 * * *` | 16:17 | menciones y noticias |
-| `50 4 * * *` | 23:50 | cierre del día |
+---
 
-Las corridas hacen commit de `datos/live`, `datos/indice.json`,
-`datos/noticias`, `datos/catalogo_pendientes.json` y
-`datos_publicos/menciones.json`; solo se reescriben los meses de noticias que
-cambiaron. Desde la pestaña **Actions** del repo el
-workflow también arranca a mano, igual que desde el botón de actualización
-de la app.
-
-## Desarrollo local
+## Ejecución local
 
 ```bash
 python -m venv .venv
+# Windows
 .venv\Scripts\activate
+# Linux / macOS
+source .venv/bin/activate
+
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Streamlit es la única dependencia de `requirements.txt`; los colectores usan
-la librería estándar de Python.
+### Variables de despliegue (opcional)
 
-## Despliegue
+Para habilitar el alta de productos desde la interfaz o disparar el workflow de GitHub Actions desde la app desplegada, configura `.streamlit/secrets.toml` tomando como base `.streamlit/secrets.toml.example` (`ADMIN_TOKEN`, `GH_TOKEN`, `GH_REPO`, `GH_WORKFLOW`). El archivo real queda excluido de Git.
 
-La app corre en Streamlit Community Cloud apuntando a `app.py`. Los valores
-configurables (`ADMIN_TOKEN`, `GH_TOKEN`, `GH_REPO`, `GH_WORKFLOW`) viven en
-`.streamlit/secrets.toml`, con su plantilla en
-`.streamlit/secrets.toml.example`; el archivo real queda fuera del repo.
+---
 
-## Estructura
+## Fuentes y alcance
 
-```
-├── app.py                        # Aplicación Streamlit
-├── catalogo/
-│   ├── index.html                # Plantilla del catálogo
-│   ├── data.json                 # Productos INEI
-│   ├── libros.json               # Reglas de agrupación por libro
-│   └── img/                      # Portadas
-├── datos_publicos/               # JSON que consume la app
-├── datos/
-│   ├── live/<fecha>/             # Capturas por día
-│   ├── noticias/<area>/2026-MM.json  # Archivo mensual por área
-│   └── indice.json               # Índice de días y colectores
-├── monitoreo/
-│   ├── src/                      # Colectores, corpus y exportadores
-│   ├── keywords/                 # Taxonomía (anclas y temas)
-│   ├── queries/                  # Consultas por área
-│   └── fuentes/                  # Feeds, medios y fuentes oficiales
-├── .github/workflows/monitoreo.yml
-├── .streamlit/
-└── requirements.txt
-```
-
-## Fuentes
-
-Enlaces y titulares de INEI, gob.pe, medios de comunicación peruanos y redes
-sociales, enlazados a su origen. Las noticias de inseguridad corresponden a
-los delitos consumados de la ENAPRES (P424).
+Este proyecto consume exclusivamente información de acceso público proveniente del INEI, `gob.pe`, medios periodísticos peruanos y OpenAlex, enlazando siempre a su fuente original. No almacena bases privadas ni credenciales; es una herramienta independiente de catalogación y seguimiento de información pública.
