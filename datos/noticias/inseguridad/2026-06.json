@@ -1,6 +1,6 @@
 {
   "mes": "2026-06",
-  "actualizado": "2026-12-11 02:39",
+  "actualizado": "2026-12-11 06:04",
   "items": [
     {
       "id": "26d94905d70f5f18",
@@ -1132,6 +1132,31 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-11 02:39"
+    },
+    {
+      "id": "bc85cfc145c4fab1",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bd89e3d4343c1af1c49ce885d33c6&url=https%3a%2f%2fperu21.pe%2fpoliciales%2fcapturan-desertor-de-la-marina-de-guerra-que-asaltaba-mano-armada-en-san-martin-porres%2f&c=13543220706225005460&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bd89e3d4343c1af1c49ce885d33c6&url=https%3A%2F%2Fperu21.pe%2Fpoliciales%2Fcapturan-desertor-de-la-marina-de-guerra-que-asaltaba-mano-armada-en-san-martin-porres%2F&c=13543220706225005460&mkt=es-us",
+      "titulo": "Capturan a desertor de la Marina de Guerra que asaltaba a mano armada en San Martín Porres",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-06-25",
+      "fecha_hecho": null,
+      "snippet": "El alcalde del distrito, Hernán Sifuentes, destacó la valentía y el despliegue del personal municipal ante la peligrosidad de la situación. \"Una vecina que caminaba por la zona fue asaltada con un ...",
+      "temas": [
+        "Asalto a mano armada"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "San Martín",
+        "San Martin"
+      ],
+      "score": 3,
+      "query": "bing:\"mano armada\" Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-11 06:04"
     },
     {
       "id": "cb6415ce39e21b52",
@@ -19075,6 +19100,32 @@
       "agregado": "2026-12-11 02:39"
     },
     {
+      "id": "e669e049f8b49018",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bd88d46b34fcd9aecb550146bf3e5&url=https%3a%2f%2fwww.atv.pe%2fnoticia%2fasesinatos-con-arma-de-fuego-peru-2026-sinadef%2f&c=15567523251740772053&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bd88d46b34fcd9aecb550146bf3e5&url=https%3A%2F%2Fwww.atv.pe%2Fnoticia%2Fasesinatos-con-arma-de-fuego-peru-2026-sinadef%2F&c=15567523251740772053&mkt=es-us",
+      "titulo": "Más de 600 asesinatos en lo que va del año en el Perú, según SINADEF",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-06-01",
+      "fecha_hecho": null,
+      "snippet": "Las estadísticas oficiales del SINADEF muestran que, solo entre enero y marzo, se reportaron 518 homicidios en el Perú. Lima concentró 191 casos, mientras que Puno registró 75 y Piura sumó 59. La ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Piura",
+        "Lima",
+        "Puno"
+      ],
+      "score": 3,
+      "query": "bing:asesinato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-11 06:04"
+    },
+    {
       "id": "f1623f793e6e34c4",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHdSWjZENWs0cW42dTFLbk50NjNicVZtWkZpTG1ENVRjNk5yNXF2MmxidmU3SC1fdGJ4T2swUHNTYVZ2NXR0dDNmd3E0SU5qS2YzVURWV1lEWU1kLWVQbkZJSVZaaUxmWENPMXlnRllfOE9UNGNaeTRXem40cXhVWUpaNTNTdzhiWENNaWt0ZDRXaDE4UnZDR1dETDRETXdrZjY1SnRkeFB0cDRsdmVyN09kQkhZQ1RWRzlpNmp3?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHdSWjZENWs0cW42dTFLbk50NjNicVZtWkZpTG1ENVRjNk5yNXF2MmxidmU3SC1fdGJ4T2swUHNTYVZ2NXR0dDNmd3E0SU5qS2YzVURWV1lEWU1kLWVQbkZJSVZaaUxmWENPMXlnRllfOE9UNGNaeTRXem40cXhVWUpaNTNTdzhiWENNaWt0ZDRXaDE4UnZDR1dETDRETXdrZjY1SnRkeFB0cDRsdmVyN09kQkhZQ1RWRzlpNmp3",
@@ -24254,5 +24305,5 @@
       "descartar": false
     }
   ],
-  "n": 1056
+  "n": 1058
 }
