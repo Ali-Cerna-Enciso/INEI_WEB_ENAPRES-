@@ -45,11 +45,15 @@ jobs:
         run: |
           set -o pipefail
           python monitoreo/src/catalogo_vigilar.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Índice de microdatos ENAPRES (portal INEI)
+        if: env.SOLO_NOTICIAS != '1'
+        continue-on-error: true
+        run: python monitoreo/src/microdatos_enapres.py
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add datos/live datos/archivo datos/indice.json datos_publicos/menciones.json \
-                  datos/noticias datos/catalogo_pendientes.json
+                  datos/noticias datos/catalogo_pendientes.json catalogo/microdatos.json
           git diff --cached --quiet || git commit -m "menciones y noticias $(date -u +%Y-%m-%d)"
           git push

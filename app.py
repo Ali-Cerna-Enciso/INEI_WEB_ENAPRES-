@@ -221,6 +221,12 @@ def _html_catalogo(mt: float = 0.0) -> str:
 
     data = carga("data.json")
     libros = carga("libros.json")
+    microdatos = carga("microdatos.json")
+    if isinstance(microdatos, dict):
+        h = _embeber_js(
+            h, "//<!--MICRODATOS-INI-->", "//<!--MICRODATOS-FIN-->",
+            "var MICRODATOS=" + json.dumps(microdatos, ensure_ascii=False) + ";",
+        )
     if isinstance(data, list):
         h = _embeber_js(
             h, "//<!--DATOS-INI-->", "//<!--DATOS-FIN-->",
@@ -294,7 +300,8 @@ def _mtime(p: Path) -> float:
 
 
 def _catalogo_mtime() -> float:
-    cands = [CATALOGO, DIR / "catalogo" / "data.json", DIR / "catalogo" / "libros.json"]
+    cands = [CATALOGO, DIR / "catalogo" / "data.json", DIR / "catalogo" / "libros.json",
+             DIR / "catalogo" / "microdatos.json"]
     try:
         cands += sorted((DIR / "catalogo" / "img").glob("*.png"))
     except OSError:

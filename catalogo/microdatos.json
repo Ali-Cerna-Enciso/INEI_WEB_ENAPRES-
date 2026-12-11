@@ -1,0 +1,1662 @@
+{
+ "fuente": "https://proyectos.inei.gob.pe/microdatos/",
+ "encuesta": "Encuesta Nacional de Programas Presupuestales - ENAPRES",
+ "bloques": [
+  {
+   "anio": "2025",
+   "periodo": "Anual",
+   "modulos": [
+    {
+     "codigo": "2071",
+     "nombre": "CAPÍTULO 100E : CARACTERÍSTICAS DE LA VIVIENDA Y DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=1030&MO=2071",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/1030-Modulo2071.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/1030-Modulo2071.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/1030-Modulo2071.zip"
+    },
+    {
+     "codigo": "2072",
+     "nombre": "CAPÍTULO 200 : CARACTERÍSTICAS DE LOS RESIDENTES HABITUALES DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=1030&MO=2072",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/1030-Modulo2072.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/1030-Modulo2072.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/1030-Modulo2072.zip"
+    },
+    {
+     "codigo": "2073",
+     "nombre": "CAPÍTULO 300C : IDENTIDAD, DISCAPACIDAD, EMERGENCIAS MÉDICAS, PROGRAMAS SOCIALES, IDIOMA QUE APRENDIÓ EN SU NIÑEZ, EDUCACIÓN Y AUTOIDENTIFICACIÓN ÉTNICA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=1030&MO=2073",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/1030-Modulo2073.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/1030-Modulo2073.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/1030-Modulo2073.zip"
+    },
+    {
+     "codigo": "2074",
+     "nombre": "CAPÍTULO 400 : SEGURIDAD CIUDADANA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=1030&MO=2074",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/1030-Modulo2074.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/1030-Modulo2074.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/1030-Modulo2074.zip"
+    },
+    {
+     "codigo": "2075",
+     "nombre": "CAPÍTULO 500 : TELECOMUNICACIÓN",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=1030&MO=2075",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/1030-Modulo2075.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/1030-Modulo2075.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/1030-Modulo2075.zip"
+    },
+    {
+     "codigo": "2076",
+     "nombre": "CAPÍTULO 700 : SALUD",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=1030&MO=2076",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/1030-Modulo2076.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/1030-Modulo2076.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/1030-Modulo2076.zip"
+    },
+    {
+     "codigo": "2077",
+     "nombre": "CAPÍTULO 800 : SEGURIDAD VIAL Y ORIENTACIÓN SEXUAL E IDENTIDAD DE GÉNERO",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=1030&MO=2077",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/1030-Modulo2077.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/1030-Modulo2077.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/1030-Modulo2077.zip"
+    },
+    {
+     "codigo": "2078",
+     "nombre": "CAPÍTULO 800A : PATRIMONIO, SERVICIOS Y BIENES CULTURALES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=1030&MO=2078",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/1030-Modulo2078.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/1030-Modulo2078.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/1030-Modulo2078.zip"
+    },
+    {
+     "codigo": "2079",
+     "nombre": "CAPÍTULO 900 : ATENCIÓN DE INCENDIOS, INFRAESTRUCTURA Y EXPOSICIÓN A DESASTRES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=1030&MO=2079",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/1030-Modulo2079.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/1030-Modulo2079.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/1030-Modulo2079.zip"
+    },
+    {
+     "codigo": "2080",
+     "nombre": "CAPÍTULO 1000 : PROTECCIÓN AL CONSUMIDOR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=1030&MO=2080",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/1030-Modulo2080.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/1030-Modulo2080.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/1030-Modulo2080.zip"
+    }
+   ]
+  },
+  {
+   "anio": "2024",
+   "periodo": "Anual",
+   "modulos": [
+    {
+     "codigo": "1856",
+     "nombre": "CAPÍTULO 100E : CARACTERÍSTICAS DE LA VIVIENDA Y DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=965&MO=1856",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/965-Modulo1856.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/965-Modulo1856.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/965-Modulo1856.zip"
+    },
+    {
+     "codigo": "1857",
+     "nombre": "CAPÍTULO 200 : CARACTERÍSTICAS DE LOS RESIDENTES HABITUALES DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=965&MO=1857",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/965-Modulo1857.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/965-Modulo1857.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/965-Modulo1857.zip"
+    },
+    {
+     "codigo": "1858",
+     "nombre": "CAPÍTULO 300C : DISCAPACIDAD, PROGRAMAS SOCIALES, EDUCACIÓN, AUTOIDENTIFICACIÓN ÉTNICA Y ORIENTACIÓN SEXUAL E IDENTIDAD DE GÉNERO",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=965&MO=1858",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/965-Modulo1858.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/965-Modulo1858.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/965-Modulo1858.zip"
+    },
+    {
+     "codigo": "1859",
+     "nombre": "CAPÍTULO 500 : TELECOMUNICACIÓN",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=965&MO=1859",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/965-Modulo1859.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/965-Modulo1859.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/965-Modulo1859.zip"
+    },
+    {
+     "codigo": "1860",
+     "nombre": "CAPÍTULO 600 : SEGURIDAD CIUDADANA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=965&MO=1860",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/965-Modulo1860.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/965-Modulo1860.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/965-Modulo1860.zip"
+    },
+    {
+     "codigo": "1861",
+     "nombre": "CAPÍTULO 700 : SALUD",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=965&MO=1861",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/965-Modulo1861.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/965-Modulo1861.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/965-Modulo1861.zip"
+    },
+    {
+     "codigo": "1862",
+     "nombre": "CAPÍTULO 800 : SEGURIDAD VIAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=965&MO=1862",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/965-Modulo1862.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/965-Modulo1862.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/965-Modulo1862.zip"
+    },
+    {
+     "codigo": "1863",
+     "nombre": "CAPÍTULO 800A : PATRIMONIO, SERVICIOS Y BIENES CULTURALES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=965&MO=1863",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/965-Modulo1863.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/965-Modulo1863.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/965-Modulo1863.zip"
+    },
+    {
+     "codigo": "1864",
+     "nombre": "CAPÍTULO 900 : ATENCIÓN DE INCENDIOS, INFRAESTRUCTURA Y EXPOSICIÓN A DESASTRES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=965&MO=1864",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/965-Modulo1864.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/965-Modulo1864.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/965-Modulo1864.zip"
+    },
+    {
+     "codigo": "1865",
+     "nombre": "CAPÍTULO 1000 : PROTECCIÓN AL CONSUMIDOR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=965&MO=1865",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/965-Modulo1865.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/965-Modulo1865.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/965-Modulo1865.zip"
+    }
+   ]
+  },
+  {
+   "anio": "2023",
+   "periodo": "Anual",
+   "modulos": [
+    {
+     "codigo": "1815",
+     "nombre": "CAPÍTULO 100 : CARACTERÍSTICAS DE LA VIVIENDA Y DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=903&MO=1815",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/903-Modulo1815.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/903-Modulo1815.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/903-Modulo1815.zip"
+    },
+    {
+     "codigo": "1816",
+     "nombre": "CAPÍTULO 200 : CARACTERÍSTICAS DE LOS RESIDENTES HABITUALES DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=903&MO=1816",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/903-Modulo1816.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/903-Modulo1816.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/903-Modulo1816.zip"
+    },
+    {
+     "codigo": "1817",
+     "nombre": "CAPÍTULO 300 : IDENTIDAD, DISCAPACIDAD, EMERGENCIAS MÉDICAS, PROGRAMAS SOCIALES, EDUCACIÓN, AUTOIDENTIFICACIÓN ÉTNICA, PERCEPCIÓN DE INSEGURIDAD Y ORIENTACIÓN SEXUAL E IDENTIDAD DE GÉNERO",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=903&MO=1817",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/903-Modulo1817.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/903-Modulo1817.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/903-Modulo1817.zip"
+    },
+    {
+     "codigo": "1818",
+     "nombre": "CAPÍTULO 500 : TELECOMUNICACIÓN",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=903&MO=1818",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/903-Modulo1818.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/903-Modulo1818.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/903-Modulo1818.zip"
+    },
+    {
+     "codigo": "1819",
+     "nombre": "CAPÍTULO 600 : SEGURIDAD CIUDADANA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=903&MO=1819",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/903-Modulo1819.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/903-Modulo1819.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/903-Modulo1819.zip"
+    },
+    {
+     "codigo": "1820",
+     "nombre": "CAPÍTULO 700 : SALUD",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=903&MO=1820",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/903-Modulo1820.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/903-Modulo1820.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/903-Modulo1820.zip"
+    },
+    {
+     "codigo": "1821",
+     "nombre": "CAPÍTULO 800 : SEGURIDAD VIAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=903&MO=1821",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/903-Modulo1821.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/903-Modulo1821.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/903-Modulo1821.zip"
+    },
+    {
+     "codigo": "1822",
+     "nombre": "CAPÍTULO 800A : PATRIMONIO, SERVICIOS Y BIENES CULTURALES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=903&MO=1822",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/903-Modulo1822.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/903-Modulo1822.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/903-Modulo1822.zip"
+    },
+    {
+     "codigo": "1823",
+     "nombre": "CAPÍTULO 900 : ATENCIÓN DE INCENDIOS, MORTALIDAD, INFRAESTRUCTURA Y EXPOSICIÓN A DESASTRES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=903&MO=1823",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/903-Modulo1823.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/903-Modulo1823.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/903-Modulo1823.zip"
+    },
+    {
+     "codigo": "1824",
+     "nombre": "CAPÍTULO 1000 : PROTECCIÓN AL CONSUMIDOR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=903&MO=1824",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/903-Modulo1824.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/903-Modulo1824.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/903-Modulo1824.zip"
+    }
+   ]
+  },
+  {
+   "anio": "2022",
+   "periodo": "Anual",
+   "modulos": [
+    {
+     "codigo": "1727",
+     "nombre": "CAPÍTULO 100 : CARACTERÍSTICAS DE LA VIVIENDA Y DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=785&MO=1727",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/785-Modulo1727.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/785-Modulo1727.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/785-Modulo1727.zip"
+    },
+    {
+     "codigo": "1728",
+     "nombre": "CAPÍTULO 200 : CARACTERÍSTICAS DE LOS RESIDENTES HABITUALES DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=785&MO=1728",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/785-Modulo1728.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/785-Modulo1728.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/785-Modulo1728.zip"
+    },
+    {
+     "codigo": "1729",
+     "nombre": "CAPÍTULO 300 : IDENTIDAD, DISCAPACIDAD, EMERGENCIAS MÉDICAS, PROGRAMAS SOCIALES, EDUCACIÓN, AUTOIDENTIFICACIÓN ÉTNICA, PERCEPCIÓN DE INSEGURIDAD Y ORIENTACIÓN SEXUAL E IDENTIDAD DE GÉNERO",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=785&MO=1729",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/785-Modulo1729.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/785-Modulo1729.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/785-Modulo1729.zip"
+    },
+    {
+     "codigo": "1730",
+     "nombre": "CAPÍTULO 500 : TELECOMUNICACIÓN",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=785&MO=1730",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/785-Modulo1730.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/785-Modulo1730.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/785-Modulo1730.zip"
+    },
+    {
+     "codigo": "1731",
+     "nombre": "CAPÍTULO 600 : SEGURIDAD CIUDADANA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=785&MO=1731",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/785-Modulo1731.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/785-Modulo1731.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/785-Modulo1731.zip"
+    },
+    {
+     "codigo": "1732",
+     "nombre": "CAPÍTULO 700 : SALUD",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=785&MO=1732",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/785-Modulo1732.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/785-Modulo1732.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/785-Modulo1732.zip"
+    },
+    {
+     "codigo": "1733",
+     "nombre": "CAPÍTULO 800 : SEGURIDAD VIAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=785&MO=1733",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/785-Modulo1733.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/785-Modulo1733.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/785-Modulo1733.zip"
+    },
+    {
+     "codigo": "1734",
+     "nombre": "CAPÍTULO 800A : PATRIMONIO, SERVICIOS Y BIENES CULTURALES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=785&MO=1734",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/785-Modulo1734.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/785-Modulo1734.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/785-Modulo1734.zip"
+    },
+    {
+     "codigo": "1735",
+     "nombre": "CAPÍTULO 900 : ATENCIÓN DE INCENDIOS, MORTALIDAD, INFRAESTRUCTURA Y EXPOSICIÓN A DESASTRES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=785&MO=1735",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/785-Modulo1735.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/785-Modulo1735.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/785-Modulo1735.zip"
+    },
+    {
+     "codigo": "1736",
+     "nombre": "CAPÍTULO 1000 : PROTECCIÓN AL CONSUMIDOR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=785&MO=1736",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/785-Modulo1736.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/785-Modulo1736.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/785-Modulo1736.zip"
+    }
+   ]
+  },
+  {
+   "anio": "2021",
+   "periodo": "Anual",
+   "modulos": [
+    {
+     "codigo": "1675",
+     "nombre": "CAPÍTULO 100 : CARACTERÍSTICAS DE LA VIVIENDA Y DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=761&MO=1675",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/761-Modulo1675.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/761-Modulo1675.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/761-Modulo1675.zip"
+    },
+    {
+     "codigo": "1676",
+     "nombre": "CAPÍTULO 200 : CARACTERÍSTICAS DE LOS RESIDENTES HABITUALES DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=761&MO=1676",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/761-Modulo1676.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/761-Modulo1676.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/761-Modulo1676.zip"
+    },
+    {
+     "codigo": "1677",
+     "nombre": "CAPÍTULO 300 : IDENTIDAD, DISCAPACIDAD, EMERGENCIAS MÉDICAS, PROGRAMAS SOCIALES, EDUCACIÓN, AUTOIDENTIFICACIÓN ÉTNICA, PERCEPCIÓN DE INSEGURIDAD Y ORIENTACIÓN SEXUAL E IDENTIDAD DE GÉNERO",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=761&MO=1677",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/761-Modulo1677.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/761-Modulo1677.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/761-Modulo1677.zip"
+    },
+    {
+     "codigo": "1678",
+     "nombre": "CAPÍTULO 500 : TELECOMUNICACIÓN",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=761&MO=1678",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/761-Modulo1678.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/761-Modulo1678.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/761-Modulo1678.zip"
+    },
+    {
+     "codigo": "1679",
+     "nombre": "CAPÍTULO 600 : SEGURIDAD CIUDADANA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=761&MO=1679",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/761-Modulo1679.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/761-Modulo1679.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/761-Modulo1679.zip"
+    },
+    {
+     "codigo": "1680",
+     "nombre": "CAPÍTULO 700 : SALUD",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=761&MO=1680",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/761-Modulo1680.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/761-Modulo1680.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/761-Modulo1680.zip"
+    },
+    {
+     "codigo": "1681",
+     "nombre": "CAPÍTULO 800 : SEGURIDAD VIAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=761&MO=1681",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/761-Modulo1681.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/761-Modulo1681.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/761-Modulo1681.zip"
+    },
+    {
+     "codigo": "1682",
+     "nombre": "CAPÍTULO 800A : PATRIMONIO, SERVICIOS Y BIENES CULTURALES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=761&MO=1682",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/761-Modulo1682.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/761-Modulo1682.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/761-Modulo1682.zip"
+    },
+    {
+     "codigo": "1683",
+     "nombre": "CAPÍTULO 900 : ATENCIÓN DE INCENDIOS, MORTALIDAD, INFRAESTRUCTURA Y EXPOSICIÓN A DESASTRES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=761&MO=1683",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/761-Modulo1683.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/761-Modulo1683.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/761-Modulo1683.zip"
+    },
+    {
+     "codigo": "1684",
+     "nombre": "CAPÍTULO 1000 : PROTECCIÓN AL CONSUMIDOR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=761&MO=1684",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/761-Modulo1684.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/761-Modulo1684.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/761-Modulo1684.zip"
+    },
+    {
+     "codigo": "1685",
+     "nombre": "CAPÍTULO 100AB : TV PERÚ - RADIO NACIONAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=761&MO=1685",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/761-Modulo1685.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/761-Modulo1685.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/761-Modulo1685.zip"
+    }
+   ]
+  },
+  {
+   "anio": "2020",
+   "periodo": "Anual",
+   "modulos": [
+    {
+     "codigo": "1618",
+     "nombre": "CAPÍTULO 100 : CARACTERÍSTICAS DE LA VIVIENDA Y DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=736&MO=1618",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/736-Modulo1618.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/736-Modulo1618.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/736-Modulo1618.zip"
+    },
+    {
+     "codigo": "1619",
+     "nombre": "CAPÍTULO 200 : CARACTERÍSTICAS DE LOS RESIDENTES HABITUALES DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=736&MO=1619",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/736-Modulo1619.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/736-Modulo1619.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/736-Modulo1619.zip"
+    },
+    {
+     "codigo": "1620",
+     "nombre": "CAPÍTULO 300 : IDENTIDAD, DISCAPACIDAD, EMERGENCIAS MÉDICAS, PROGRAMAS SOCIALES, EDUCACIÓN, AUTOIDENTIFICACIÓN ÉTNICA, PERCEPCIÓN DE INSEGURIDAD Y ORIENTACIÓN SEXUAL E IDENTIDAD DE GÉNERO",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=736&MO=1620",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/736-Modulo1620.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/736-Modulo1620.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/736-Modulo1620.zip"
+    },
+    {
+     "codigo": "1621",
+     "nombre": "CAPÍTULO 500 : TELECOMUNICACIÓN",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=736&MO=1621",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/736-Modulo1621.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/736-Modulo1621.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/736-Modulo1621.zip"
+    },
+    {
+     "codigo": "1622",
+     "nombre": "CAPÍTULO 600 : SEGURIDAD CIUDADANA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=736&MO=1622",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/736-Modulo1622.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/736-Modulo1622.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/736-Modulo1622.zip"
+    },
+    {
+     "codigo": "1623",
+     "nombre": "CAPÍTULO 700 : SALUD",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=736&MO=1623",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/736-Modulo1623.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/736-Modulo1623.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/736-Modulo1623.zip"
+    },
+    {
+     "codigo": "1624",
+     "nombre": "CAPÍTULO 800 : SEGURIDAD VIAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=736&MO=1624",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/736-Modulo1624.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/736-Modulo1624.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/736-Modulo1624.zip"
+    },
+    {
+     "codigo": "1625",
+     "nombre": "CAPÍTULO 800A : PATRIMONIO, SERVICIOS Y BIENES CULTURALES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=736&MO=1625",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/736-Modulo1625.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/736-Modulo1625.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/736-Modulo1625.zip"
+    },
+    {
+     "codigo": "1626",
+     "nombre": "CAPÍTULO 900 : ATENCIÓN DE INCENDIOS, MORTALIDAD, INFRAESTRUCTURA Y EXPOSICIÓN A DESASTRES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=736&MO=1626",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/736-Modulo1626.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/736-Modulo1626.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/736-Modulo1626.zip"
+    },
+    {
+     "codigo": "1627",
+     "nombre": "CAPÍTULO 1000 : PROTECCIÓN AL CONSUMIDOR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=736&MO=1627",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/736-Modulo1627.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/736-Modulo1627.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/736-Modulo1627.zip"
+    },
+    {
+     "codigo": "1628",
+     "nombre": "CAPÍTULO 200A : CARACTERÍSTICAS MIGRATORIAS Y REMESAS DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=736&MO=1628",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/736-Modulo1628.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/736-Modulo1628.zip",
+     "csv": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/CSV/736-Modulo1628.zip"
+    }
+   ]
+  },
+  {
+   "anio": "2019",
+   "periodo": "Anual",
+   "modulos": [
+    {
+     "codigo": "1490",
+     "nombre": "CAPÍTULO 100 : CARACTERÍSTICAS DE LA VIVIENDA Y DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=684&MO=1490",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/684-Modulo1490.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/684-Modulo1490.zip"
+    },
+    {
+     "codigo": "1491",
+     "nombre": "CAPÍTULO 200 : CARACTERÍSTICAS DE LOS RESIDENTES HABITUALES DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=684&MO=1491",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/684-Modulo1491.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/684-Modulo1491.zip"
+    },
+    {
+     "codigo": "1492",
+     "nombre": "CAPÍTULO 300 : IDENTIDAD, DISCAPACIDAD, EMERGENCIAS, PROGRAMAS SOCIALES, EDUCACIÓN, AUTOIDENTIFICACIÓN ÉTNICA Y PERCEPCIÓN DE INSEGURIDAD",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=684&MO=1492",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/684-Modulo1492.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/684-Modulo1492.zip"
+    },
+    {
+     "codigo": "1493",
+     "nombre": "CAPÍTULO 500 : TELECOMUNICACIÓN",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=684&MO=1493",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/684-Modulo1493.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/684-Modulo1493.zip"
+    },
+    {
+     "codigo": "1494",
+     "nombre": "CAPÍTULO 600 : SEGURIDAD CIUDADANA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=684&MO=1494",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/684-Modulo1494.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/684-Modulo1494.zip"
+    },
+    {
+     "codigo": "1495",
+     "nombre": "CAPÍTULO 700 : SALUD",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=684&MO=1495",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/684-Modulo1495.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/684-Modulo1495.zip"
+    },
+    {
+     "codigo": "1496",
+     "nombre": "CAPÍTULO 800 : SEGURIDAD VIAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=684&MO=1496",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/684-Modulo1496.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/684-Modulo1496.zip"
+    },
+    {
+     "codigo": "1497",
+     "nombre": "CAPÍTULO 800A : PATRIMONIO, SERVICIOS Y BIENES CULTURALES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=684&MO=1497",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/684-Modulo1497.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/684-Modulo1497.zip"
+    },
+    {
+     "codigo": "1498",
+     "nombre": "CAPÍTULO 900 : ATENCIÓN DE INCENDIOS, MORTALIDAD, INFRAESTRUCTURA Y EXPOSICIÓN A DESASTRES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=684&MO=1498",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/684-Modulo1498.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/684-Modulo1498.zip"
+    },
+    {
+     "codigo": "1499",
+     "nombre": "CAPÍTULO 1000 : MEDIO AMBIENTE Y PROTECCIÓN AL CONSUMIDOR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=684&MO=1499",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/684-Modulo1499.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/684-Modulo1499.zip"
+    },
+    {
+     "codigo": "1504",
+     "nombre": "CAPÍTULO 100D : MEDIOS DE COMUNICACIÓN",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=684&MO=1504",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/684-Modulo1504.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/684-Modulo1504.zip"
+    },
+    {
+     "codigo": "1527",
+     "nombre": "CAPÍTULO 200A : CARACTERÍSTICAS MIGRATORIAS Y REMESAS DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=684&MO=1527",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/684-Modulo1527.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/684-Modulo1527.zip"
+    }
+   ]
+  },
+  {
+   "anio": "2018",
+   "periodo": "Anual",
+   "modulos": [
+    {
+     "codigo": "1370",
+     "nombre": "CAPÍTULO 100 : CARACTERÍSTICAS DE LA VIVIENDA Y DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=626&MO=1370",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/626-Modulo1370.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/626-Modulo1370.zip"
+    },
+    {
+     "codigo": "1371",
+     "nombre": "CAPÍTULO 200 : CARACTERÍSTICAS DE LOS RESIDENTES HABITUALES DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=626&MO=1371",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/626-Modulo1371.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/626-Modulo1371.zip"
+    },
+    {
+     "codigo": "1372",
+     "nombre": "CAPÍTULO 300 : IDENTIDAD, DISCAPACIDAD, EMERGENCIAS, PROGRAMAS SOCIALES, EDUCACIÓN, AUTOIDENTIFICACIÓN ÉTNICA Y PERCEPCIÓN DE INSEGURIDAD",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=626&MO=1372",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/626-Modulo1372.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/626-Modulo1372.zip"
+    },
+    {
+     "codigo": "1373",
+     "nombre": "CAPÍTULO 500 : TELECOMUNICACIÓN",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=626&MO=1373",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/626-Modulo1373.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/626-Modulo1373.zip"
+    },
+    {
+     "codigo": "1374",
+     "nombre": "CAPÍTULO 600 : SEGURIDAD CIUDADANA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=626&MO=1374",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/626-Modulo1374.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/626-Modulo1374.zip"
+    },
+    {
+     "codigo": "1375",
+     "nombre": "CAPÍTULO 700 : SALUD",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=626&MO=1375",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/626-Modulo1375.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/626-Modulo1375.zip"
+    },
+    {
+     "codigo": "1376",
+     "nombre": "CAPÍTULO 800 : SEGURIDAD VIAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=626&MO=1376",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/626-Modulo1376.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/626-Modulo1376.zip"
+    },
+    {
+     "codigo": "1377",
+     "nombre": "CAPÍTULO 800A : PATRIMONIO, SERVICIOS Y BIENES CULTURALES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=626&MO=1377",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/626-Modulo1377.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/626-Modulo1377.zip"
+    },
+    {
+     "codigo": "1378",
+     "nombre": "CAPÍTULO 900 : ATENCIÓN DE INCENDIOS, MORTALIDAD, INFRAESTRUCTURA Y EXPOSICIÓN A DESASTRES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=626&MO=1378",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/626-Modulo1378.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/626-Modulo1378.zip"
+    },
+    {
+     "codigo": "1379",
+     "nombre": "CAPÍTULO 1000 : MEDIO AMBIENTE Y PROTECCIÓN AL CONSUMIDOR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=626&MO=1379",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/626-Modulo1379.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/626-Modulo1379.zip"
+    },
+    {
+     "codigo": "1381",
+     "nombre": "CAPÍTULO 200A : CARACTERÍSTICAS MIGRATORIAS Y REMESAS DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=626&MO=1381",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/626-Modulo1381.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/626-Modulo1381.zip"
+    },
+    {
+     "codigo": "1528",
+     "nombre": "CAPÍTULO 100AB. TV PERU Y RADIO NACIONAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=626&MO=1528",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/626-Modulo1528.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/626-Modulo1528.zip"
+    }
+   ]
+  },
+  {
+   "anio": "2017",
+   "periodo": "Anual",
+   "modulos": [
+    {
+     "codigo": "1235",
+     "nombre": "CAPÍTULO 100 : CARACTERÍSTICAS DE LA VIVIENDA Y DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=596&MO=1235",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/596-Modulo1235.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/596-Modulo1235.zip"
+    },
+    {
+     "codigo": "1236",
+     "nombre": "CAPÍTULO 200 : CARACTERÍSTICAS DE LOS RESIDENTES HABITUALES DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=596&MO=1236",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/596-Modulo1236.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/596-Modulo1236.zip"
+    },
+    {
+     "codigo": "1237",
+     "nombre": "CAPÍTULO 300 : DISCAPACIDAD, PROGRAMAS SOCIALES, EDUCACIÓN Y AUTOIDENTIFICACIÓN ÉTNICA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=596&MO=1237",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/596-Modulo1237.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/596-Modulo1237.zip"
+    },
+    {
+     "codigo": "1238",
+     "nombre": "CAPÍTULO 500 : TELECOMUNICACIÓN",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=596&MO=1238",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/596-Modulo1238.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/596-Modulo1238.zip"
+    },
+    {
+     "codigo": "1239",
+     "nombre": "CAPÍTULO 600 : SEGURIDAD CIUDADANA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=596&MO=1239",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/596-Modulo1239.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/596-Modulo1239.zip"
+    },
+    {
+     "codigo": "1240",
+     "nombre": "CAPÍTULO 700 : SALUD",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=596&MO=1240",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/596-Modulo1240.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/596-Modulo1240.zip"
+    },
+    {
+     "codigo": "1241",
+     "nombre": "CAPÍTULO 800 : SEGURIDAD VIAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=596&MO=1241",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/596-Modulo1241.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/596-Modulo1241.zip"
+    },
+    {
+     "codigo": "1242",
+     "nombre": "CAPÍTULO 800A : PATRIMONIO, SERVICIOS Y BIENES CULTURALES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=596&MO=1242",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/596-Modulo1242.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/596-Modulo1242.zip"
+    },
+    {
+     "codigo": "1243",
+     "nombre": "CAPÍTULO 900 : ATENCIÓN DE INCENDIOS, MORTALIDAD, INFRAESTRUCTURA Y EXPOSICIÓN A DESASTRES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=596&MO=1243",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/596-Modulo1243.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/596-Modulo1243.zip"
+    },
+    {
+     "codigo": "1244",
+     "nombre": "CAPÍTULO 1000 : MEDIO AMBIENTE Y PROTECCIÓN AL CONSUMIDOR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=596&MO=1244",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/596-Modulo1244.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/596-Modulo1244.zip"
+    },
+    {
+     "codigo": "1245",
+     "nombre": "CAPÍTULO 100AB. TV PERU Y RADIO NACIONAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=596&MO=1245",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/596-Modulo1245.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/596-Modulo1245.zip"
+    },
+    {
+     "codigo": "1246",
+     "nombre": "CAPÍTULO 200A : CARACTERÍSTICAS MIGRATORIAS Y REMESAS DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=596&MO=1246",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/596-Modulo1246.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/596-Modulo1246.zip"
+    }
+   ]
+  },
+  {
+   "anio": "2016",
+   "periodo": "Anual",
+   "modulos": [
+    {
+     "codigo": "1073",
+     "nombre": "CAPÍTULO 100 : CARACTERÍSTICAS DE LA VIVIENDA Y DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=544&MO=1073",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/544-Modulo1073.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/544-Modulo1073.zip"
+    },
+    {
+     "codigo": "1074",
+     "nombre": "CAPÍTULO 200 : CARACTERÍSTICAS DE LOS RESIDENTES HABITUALES DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=544&MO=1074",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/544-Modulo1074.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/544-Modulo1074.zip"
+    },
+    {
+     "codigo": "1075",
+     "nombre": "CAPÍTULO 300 : DISCAPACIDAD, PROGRAMAS SOCIALES, EDUCACIÓN Y AUTOIDENTIFICACIÓN ÉTNICA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=544&MO=1075",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/544-Modulo1075.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/544-Modulo1075.zip"
+    },
+    {
+     "codigo": "1076",
+     "nombre": "CAPÍTULO 500 : TELECOMUNICACIÓN",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=544&MO=1076",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/544-Modulo1076.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/544-Modulo1076.zip"
+    },
+    {
+     "codigo": "1077",
+     "nombre": "CAPÍTULO 600 : SEGURIDAD CIUDADANA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=544&MO=1077",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/544-Modulo1077.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/544-Modulo1077.zip"
+    },
+    {
+     "codigo": "1078",
+     "nombre": "CAPÍTULO 700 : SALUD",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=544&MO=1078",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/544-Modulo1078.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/544-Modulo1078.zip"
+    },
+    {
+     "codigo": "1079",
+     "nombre": "CAPÍTULO 800 : SEGURIDAD VIAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=544&MO=1079",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/544-Modulo1079.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/544-Modulo1079.zip"
+    },
+    {
+     "codigo": "1080",
+     "nombre": "CAPÍTULO 800A : PATRIMONIO, SERVICIOS Y BIENES CULTURALES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=544&MO=1080",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/544-Modulo1080.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/544-Modulo1080.zip"
+    },
+    {
+     "codigo": "1081",
+     "nombre": "CAPÍTULO 900 : ATENCIÓN DE INCENDIOS, MORTALIDAD, INFRAESTRUCTURA Y EXPOSICIÓN A DESASTRES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=544&MO=1081",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/544-Modulo1081.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/544-Modulo1081.zip"
+    },
+    {
+     "codigo": "1082",
+     "nombre": "CAPÍTULO 1000 : MEDIO AMBIENTE Y PROTECCIÓN AL CONSUMIDOR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=544&MO=1082",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/544-Modulo1082.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/544-Modulo1082.zip"
+    },
+    {
+     "codigo": "1083",
+     "nombre": "CAPÍTULO 100AB. TV PERU Y RADIO NACIONAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=544&MO=1083",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/544-Modulo1083.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/544-Modulo1083.zip"
+    },
+    {
+     "codigo": "1084",
+     "nombre": "CAPÍTULO 200A : CARACTERÍSTICAS MIGRATORIAS Y REMESAS DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=544&MO=1084",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/544-Modulo1084.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/544-Modulo1084.zip"
+    }
+   ]
+  },
+  {
+   "anio": "2015",
+   "periodo": "Anual",
+   "modulos": [
+    {
+     "codigo": "699",
+     "nombre": "CAPÍTULO 100 : CARACTERÍSTICAS DE LA VIVIENDA Y DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=495&MO=699",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/495-Modulo699.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/495-Modulo699.zip"
+    },
+    {
+     "codigo": "700",
+     "nombre": "CAPÍTULO 200 : CARACTERÍSTICAS DE LOS RESIDENTES HABITUALES DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=495&MO=700",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/495-Modulo700.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/495-Modulo700.zip"
+    },
+    {
+     "codigo": "701",
+     "nombre": "CAPÍTULO 300 : DISCAPACIDAD, PROGRAMAS SOCIALES, EDUCACIÓN Y AUTOIDENTIFICACIÓN ÉTNICA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=495&MO=701",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/495-Modulo701.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/495-Modulo701.zip"
+    },
+    {
+     "codigo": "702",
+     "nombre": "CAPÍTULO 500 : TELECOMUNICACIÓN",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=495&MO=702",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/495-Modulo702.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/495-Modulo702.zip"
+    },
+    {
+     "codigo": "703",
+     "nombre": "CAPÍTULO 600 : SEGURIDAD CIUDADANA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=495&MO=703",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/495-Modulo703.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/495-Modulo703.zip"
+    },
+    {
+     "codigo": "704",
+     "nombre": "CAPÍTULO 700 : SALUD",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=495&MO=704",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/495-Modulo704.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/495-Modulo704.zip"
+    },
+    {
+     "codigo": "705",
+     "nombre": "CAPÍTULO 800 : SEGURIDAD VIAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=495&MO=705",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/495-Modulo705.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/495-Modulo705.zip"
+    },
+    {
+     "codigo": "706",
+     "nombre": "CAPÍTULO 900 : ATENCIÓN DE INCENDIOS, MORTALIDAD, INFRAESTRUCTURA Y EXPOSICIÓN A DESASTRES",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=495&MO=706",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/495-Modulo706.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/495-Modulo706.zip"
+    },
+    {
+     "codigo": "707",
+     "nombre": "CAPÍTULO 1000 : MEDIO AMBIENTE Y PROTECCIÓN AL CONSUMIDOR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=495&MO=707",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/495-Modulo707.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/495-Modulo707.zip"
+    },
+    {
+     "codigo": "708",
+     "nombre": "CAPÍTULO 100AB : TV PERU Y RADIO NACIONAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=495&MO=708",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/495-Modulo708.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/495-Modulo708.zip"
+    },
+    {
+     "codigo": "709",
+     "nombre": "CAPÍTULO 200A : CARACTERÍSTICAS MIGRATORIAS Y REMESAS DEL HOGAR",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=495&MO=709",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/495-Modulo709.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/495-Modulo709.zip"
+    }
+   ]
+  },
+  {
+   "anio": "2014",
+   "periodo": "Anual",
+   "modulos": [
+    {
+     "codigo": "560",
+     "nombre": "CAP 100: CARACTERISTICAS DEL HOGAR Y LA VIVIENDA (URBANO Y RURAL)",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=438&MO=560",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/438-Modulo560.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/438-Modulo560.zip"
+    },
+    {
+     "codigo": "561",
+     "nombre": "CAP 100AB: TV PERÚ - RADIO NACIONAL (URBANO Y RURAL)",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=438&MO=561",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/438-Modulo561.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/438-Modulo561.zip"
+    },
+    {
+     "codigo": "562",
+     "nombre": "CAP 200: CARACTERISTICAS DE LOS RESIDENTES HABITUALES DEL HOGAR (URBANO Y RURAL)",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=438&MO=562",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/438-Modulo562.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/438-Modulo562.zip"
+    },
+    {
+     "codigo": "563",
+     "nombre": "CAP 200A: CARACTERISTICAS MIGRATORIAS Y REMESAS DEL HOGAR (URBANO Y RURAL)",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=438&MO=563",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/438-Modulo563.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/438-Modulo563.zip"
+    },
+    {
+     "codigo": "564",
+     "nombre": "CAP 300: DISCAPACIDAD, PROGRAMAS SOCIALES, EDUCACIÓN Y AUTOIDENTIFICACIÓN ÉTNICA (URBANO Y RURAL)",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=438&MO=564",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/438-Modulo564.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/438-Modulo564.zip"
+    },
+    {
+     "codigo": "565",
+     "nombre": "CAP 500: TELECOMUNICACIÓN RURAL (RURAL)",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=438&MO=565",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/438-Modulo565.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/438-Modulo565.zip"
+    },
+    {
+     "codigo": "566",
+     "nombre": "CAP 600: SEGURIDAD CIUDADANA (URBANO)",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=438&MO=566",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/438-Modulo566.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/438-Modulo566.zip"
+    },
+    {
+     "codigo": "567",
+     "nombre": "CAP 700: SALUD (URBANO Y RURAL)",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=438&MO=567",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/438-Modulo567.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/438-Modulo567.zip"
+    },
+    {
+     "codigo": "568",
+     "nombre": "CAP 900: MEDIO AMBIENTE, EMERGENCIAS MÉDICAS Y EXPOSICIÓN A DESASTRES (URBANO)",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=438&MO=568",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/438-Modulo568.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/438-Modulo568.zip"
+    }
+   ]
+  },
+  {
+   "anio": "2013",
+   "periodo": "Anual",
+   "modulos": [
+    {
+     "codigo": "415",
+     "nombre": "CARACTERÍSTICAS DE LA VIVIENDA Y DEL HOGAR-URBANO Y RURAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=415",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo415.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo415.zip"
+    },
+    {
+     "codigo": "416",
+     "nombre": "CARACTERÍSTICAS DE LOS RESIDENTES HABITUALES DEL HOGAR-URBANO Y RURAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=416",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo416.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo416.zip"
+    },
+    {
+     "codigo": "417",
+     "nombre": "SERVICIOS EDUCATIVOS BÁSICOS-URBANO Y RURAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=417",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo417.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo417.zip"
+    },
+    {
+     "codigo": "418",
+     "nombre": "TELECOMUNICACIÓN-RURAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=418",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo418.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo418.zip"
+    },
+    {
+     "codigo": "419",
+     "nombre": "SEGURIDAD CIUDADANA-URBANO",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=419",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo419.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo419.zip"
+    },
+    {
+     "codigo": "420",
+     "nombre": "EMPLEO-URBANO Y RURAL",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=420",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo420.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo420.zip"
+    },
+    {
+     "codigo": "421",
+     "nombre": "CARACTERÍSTICAS DE LA ACTIVIDAD Y LA EXPLOTACIÓN AGROPECUARIA 1",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=421",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo421.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo421.zip"
+    },
+    {
+     "codigo": "422",
+     "nombre": "CARACTERÍSTICAS DE LA ACTIVIDAD Y LA EXPLOTACIÓN AGROPECUARIA 2",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=422",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo422.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo422.zip"
+    },
+    {
+     "codigo": "423",
+     "nombre": "CULTIVOS COSECHADOS DE LA EXPLOTACIÓN AGROPECUARIA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=423",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo423.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo423.zip"
+    },
+    {
+     "codigo": "424",
+     "nombre": "CARACTERÍSTICAS DE LOS CULTIVOS COSECHADOS",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=424",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo424.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo424.zip"
+    },
+    {
+     "codigo": "425",
+     "nombre": "BUENAS PRÁCTICAS AGRÍCOLAS",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=425",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo425.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo425.zip"
+    },
+    {
+     "codigo": "426",
+     "nombre": "PRODUCCIÓN DE LA ACTIVIDAD PECUARIA 1",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=426",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo426.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo426.zip"
+    },
+    {
+     "codigo": "427",
+     "nombre": "PRODUCCIÓN DE LA ACTIVIDAD PECUARIA 2",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=427",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo427.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo427.zip"
+    },
+    {
+     "codigo": "428",
+     "nombre": "BUENAS PRÁCTICAS PECUARIAS",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=428",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo428.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo428.zip"
+    },
+    {
+     "codigo": "429",
+     "nombre": "INOCUIDAD",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=429",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo429.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo429.zip"
+    },
+    {
+     "codigo": "430",
+     "nombre": "SERVICIOS DE EXTENSIÓN AGRARIA",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=430",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo430.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo430.zip"
+    },
+    {
+     "codigo": "431",
+     "nombre": "FINANCIAMIENTO",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=406&MO=431",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/406-Modulo431.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/406-Modulo431.zip"
+    }
+   ]
+  },
+  {
+   "anio": "2012",
+   "periodo": "Anual",
+   "modulos": [
+    {
+     "codigo": "169",
+     "nombre": "Características de la Vivienda y del Hogar - Urbano y Rural",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=169",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo169.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo169.zip"
+    },
+    {
+     "codigo": "170",
+     "nombre": "Características de los Residentes habituales del Hogar - Urbano y Rural",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=170",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo170.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo170.zip"
+    },
+    {
+     "codigo": "171",
+     "nombre": "Servicios Educativos Básicos - Urbano y Rural",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=171",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo171.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo171.zip"
+    },
+    {
+     "codigo": "172",
+     "nombre": "Telecomunicación Rural",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=172",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo172.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo172.zip"
+    },
+    {
+     "codigo": "173",
+     "nombre": "Seguridad Ciudadana - Urbano",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=173",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo173.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo173.zip"
+    },
+    {
+     "codigo": "174",
+     "nombre": "Empleo - Urbano y Rural",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=174",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo174.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo174.zip"
+    },
+    {
+     "codigo": "175",
+     "nombre": "Características de la Actividad y explotación agropecuaria 1",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=175",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo175.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo175.zip"
+    },
+    {
+     "codigo": "176",
+     "nombre": "Características de la Actividad y explotación agropecuaria 2",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=176",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo176.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo176.zip"
+    },
+    {
+     "codigo": "177",
+     "nombre": "Superficie Sembrada y Cosechada de los Cultivos",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=177",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo177.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo177.zip"
+    },
+    {
+     "codigo": "178",
+     "nombre": "Características de los Cultivos Cosechados",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=178",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo178.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo178.zip"
+    },
+    {
+     "codigo": "179",
+     "nombre": "Producción y Destino de los Cultivos Cosechados",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=179",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo179.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo179.zip"
+    },
+    {
+     "codigo": "180",
+     "nombre": "SubProductos Agricolas",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=180",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo180.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo180.zip"
+    },
+    {
+     "codigo": "181",
+     "nombre": "Buenas Prácticas Agricolas",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=181",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo181.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo181.zip"
+    },
+    {
+     "codigo": "182",
+     "nombre": "Producción de la Actividad Pecuaria 1",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=182",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo182.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo182.zip"
+    },
+    {
+     "codigo": "183",
+     "nombre": "Producción de la Actividad Pecuaria 2",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=183",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo183.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo183.zip"
+    },
+    {
+     "codigo": "184",
+     "nombre": "SubProductos Pecuarios",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=184",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo184.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo184.zip"
+    },
+    {
+     "codigo": "185",
+     "nombre": "Buenas Prácticas Pecuarias",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=185",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo185.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo185.zip"
+    },
+    {
+     "codigo": "186",
+     "nombre": "Inocuidad",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=186",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo186.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo186.zip"
+    },
+    {
+     "codigo": "187",
+     "nombre": "Servicios de Extensión Agraria",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=187",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo187.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo187.zip"
+    },
+    {
+     "codigo": "188",
+     "nombre": "Financiamiento",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=188",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo188.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo188.zip"
+    },
+    {
+     "codigo": "189",
+     "nombre": "Costos de Producción de la Actividad Agropecuaria",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=325&MO=189",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/325-Modulo189.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/325-Modulo189.zip"
+    }
+   ]
+  },
+  {
+   "anio": "2011",
+   "periodo": "Anual",
+   "modulos": [
+    {
+     "codigo": "133",
+     "nombre": "Características de la Vivienda y del Hogar - Urbano y Rural",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=133",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo133.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo133.zip"
+    },
+    {
+     "codigo": "134",
+     "nombre": "Características de los Residentes Habituales del Hogar - Urbano y Rural",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=134",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo134.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo134.zip"
+    },
+    {
+     "codigo": "135",
+     "nombre": "Servicios Educativos Básicos - Urbano y Rural",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=135",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo135.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo135.zip"
+    },
+    {
+     "codigo": "136",
+     "nombre": "Telecomunicación Rural - Rural",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=136",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo136.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo136.zip"
+    },
+    {
+     "codigo": "137",
+     "nombre": "Seguridad Ciudadana - Urbano",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=137",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo137.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo137.zip"
+    },
+    {
+     "codigo": "138",
+     "nombre": "Empleo - Urbano y Rural",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=138",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo138.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo138.zip"
+    },
+    {
+     "codigo": "139",
+     "nombre": "Características de la Actividad y explotacion agropecuaria 1",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=139",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo139.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo139.zip"
+    },
+    {
+     "codigo": "140",
+     "nombre": "Características de la Actividad y explotacion agropecuaria 2",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=140",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo140.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo140.zip"
+    },
+    {
+     "codigo": "141",
+     "nombre": "Superficie Sembrada y Cosechada de los Cultivos",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=141",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo141.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo141.zip"
+    },
+    {
+     "codigo": "142",
+     "nombre": "Características de los Cultivos Cosechados",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=142",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo142.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo142.zip"
+    },
+    {
+     "codigo": "143",
+     "nombre": "Producción y Destino de los Cultivos Cosechados",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=143",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo143.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo143.zip"
+    },
+    {
+     "codigo": "144",
+     "nombre": "SubProductos Agrícolas",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=144",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo144.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo144.zip"
+    },
+    {
+     "codigo": "145",
+     "nombre": "Buenas Prácticas Agrícolas",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=145",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo145.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo145.zip"
+    },
+    {
+     "codigo": "146",
+     "nombre": "Tecnología Agrícola",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=146",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo146.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo146.zip"
+    },
+    {
+     "codigo": "147",
+     "nombre": "Producción de la Actividad Pecuaria 1",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=147",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo147.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo147.zip"
+    },
+    {
+     "codigo": "148",
+     "nombre": "Producción de la Actividad Pecuaria 2",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=148",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo148.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo148.zip"
+    },
+    {
+     "codigo": "149",
+     "nombre": "SubProductos Pecuarios",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=149",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo149.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo149.zip"
+    },
+    {
+     "codigo": "150",
+     "nombre": "Buenas Prácticas Pecuarias",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=150",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo150.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo150.zip"
+    },
+    {
+     "codigo": "151",
+     "nombre": "Tecnología Pecuaria",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=151",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo151.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo151.zip"
+    },
+    {
+     "codigo": "152",
+     "nombre": "Inocuidad",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=152",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo152.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo152.zip"
+    },
+    {
+     "codigo": "153",
+     "nombre": "Servicios de Extensión Agraria",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=153",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo153.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo153.zip"
+    },
+    {
+     "codigo": "154",
+     "nombre": "Financiamiento",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=154",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo154.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo154.zip"
+    },
+    {
+     "codigo": "155",
+     "nombre": "Costos de Producción de la Actividad Agropecuaria",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=293&MO=155",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/293-Modulo155.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/293-Modulo155.zip"
+    }
+   ]
+  },
+  {
+   "anio": "2010",
+   "periodo": "Anual",
+   "modulos": [
+    {
+     "codigo": "101",
+     "nombre": "Características de la Vivienda y del Hogar Urbano y Rural",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=101",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo101.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo101.zip"
+    },
+    {
+     "codigo": "102",
+     "nombre": "Características de los Residentes Habituales del Hogar Urbano y Rural",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=102",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo102.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo102.zip"
+    },
+    {
+     "codigo": "103",
+     "nombre": "Acceso a Servicios Básicos Rural",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=103",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo103.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo103.zip"
+    },
+    {
+     "codigo": "104",
+     "nombre": "Telecomunicación Rural",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=104",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo104.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo104.zip"
+    },
+    {
+     "codigo": "105",
+     "nombre": "Seguridad Ciudadana",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=105",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo105.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo105.zip"
+    },
+    {
+     "codigo": "106",
+     "nombre": "Empleo Urbano y Rural versión1 (Mayo - Julio)",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=106",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo106.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo106.zip"
+    },
+    {
+     "codigo": "107",
+     "nombre": "Empleo Urbano y Rural versión2 (Agosto - Diciembre)",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=107",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo107.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo107.zip"
+    },
+    {
+     "codigo": "108",
+     "nombre": "Características de la Actividad y Explotación Agropecuaria 1",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=108",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo108.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo108.zip"
+    },
+    {
+     "codigo": "109",
+     "nombre": "Características de la Actividad y Explotación Agropecuaria 2",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=109",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo109.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo109.zip"
+    },
+    {
+     "codigo": "110",
+     "nombre": "Superficie Sembrada y Producida de los Cultivos",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=110",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo110.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo110.zip"
+    },
+    {
+     "codigo": "111",
+     "nombre": "Característica de los Cultivos Producidos",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=111",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo111.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo111.zip"
+    },
+    {
+     "codigo": "112",
+     "nombre": "Producción y Destino de los Productos Producidos",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=112",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo112.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo112.zip"
+    },
+    {
+     "codigo": "113",
+     "nombre": "Sub Productos Agrícolas",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=113",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo113.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo113.zip"
+    },
+    {
+     "codigo": "114",
+     "nombre": "Buenas Prácticas Agrícolas",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=114",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo114.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo114.zip"
+    },
+    {
+     "codigo": "115",
+     "nombre": "Tecnología agrícola",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=115",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo115.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo115.zip"
+    },
+    {
+     "codigo": "116",
+     "nombre": "Producción de la Actividad Pecuaria 1",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=116",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo116.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo116.zip"
+    },
+    {
+     "codigo": "117",
+     "nombre": "Producción de la Actividad Pecuaria 2",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=117",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo117.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo117.zip"
+    },
+    {
+     "codigo": "118",
+     "nombre": "Sub Productos Pecuarios",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=118",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo118.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo118.zip"
+    },
+    {
+     "codigo": "119",
+     "nombre": "Buenas Practicas Pecuarias",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=119",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo119.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo119.zip"
+    },
+    {
+     "codigo": "120",
+     "nombre": "Tecnologia Pecuaria - Inocuedad",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=120",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo120.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo120.zip"
+    },
+    {
+     "codigo": "121",
+     "nombre": "Servicios de Extensión Agraria",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=121",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo121.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo121.zip"
+    },
+    {
+     "codigo": "122",
+     "nombre": "Financiamiento",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=122",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo122.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo122.zip"
+    },
+    {
+     "codigo": "123",
+     "nombre": "Costos de Producción",
+     "ficha": "https://proyectos.inei.gob.pe/microdatos/VerificaFicha.asp?CE=266&MO=123",
+     "spss": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/SPSS/266-Modulo123.zip",
+     "dbf": "https://proyectos.inei.gob.pe/iinei/srienaho/descarga/DBF/266-Modulo123.zip"
+    }
+   ]
+  }
+ ]
+}

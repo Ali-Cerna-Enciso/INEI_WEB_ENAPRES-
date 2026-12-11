@@ -11,6 +11,7 @@ Opera de forma **100 % automatizada y sin APIs de pago** mediante colectores en 
 ## Qué incluye la aplicación
 
 - **Catálogo oficial de productos:** boletines periódicos, publicaciones anuales, microdatos y documentos metodológicos del INEI agrupados por serie, con fechas verificadas en `gob.pe` y enlaces directos de descarga.
+- **Índice de microdatos 2010–2025:** selector por año con todos los módulos de la ENAPRES y enlaces directos a SPSS, CSV, DBF y ficha técnica del portal de microdatos del INEI, actualizado automáticamente cuando aparece un año nuevo.
 - **Vigilante automático de nuevas ediciones:** en cada corrida revisa las colecciones oficiales del INEI en `gob.pe` y alerta en la interfaz cuando se publica un boletín o informe que aún no figura en el catálogo.
 - **Monitoreo multicanal de menciones (9 fuentes):** recolecta y clasifica menciones a la ENAPRES en `gob.pe`, medios peruanos, feeds RSS, Google News, Bing News, YouTube (búsqueda y feeds de canales), GDELT y trabajos académicos peruanos indexados en **OpenAlex**.
 - **Eco mediático de publicaciones:** cruza las fechas de publicación del catálogo INEI contra la serie semanal de menciones en prensa y redes para medir la repercusión en los 14 días posteriores a cada lanzamiento.
@@ -34,8 +35,10 @@ Opera de forma **100 % automatizada y sin APIs de pago** mediante colectores en 
              │     │                 datos/archivo/<dia>.jsonl.gz (histórico)
              │     │                 datos_publicos/menciones.json (respaldo)
              │     └── Noticias  ──▶ datos/noticias/<área>/<YYYY-MM>.json
-             └── monitoreo/src/catalogo_vigilar.py
-                   └── Pendientes ──▶ datos/catalogo_pendientes.json
+             ├── monitoreo/src/catalogo_vigilar.py
+             │     └── Pendientes ──▶ datos/catalogo_pendientes.json
+             └── monitoreo/src/microdatos_enapres.py
+                   └── Módulos   ──▶ catalogo/microdatos.json
                               │
                               ▼
              Streamlit Community Cloud (app.py + analitica.py)
@@ -60,6 +63,7 @@ Opera de forma **100 % automatizada y sin APIs de pago** mediante colectores en 
 │   ├── index.html                      # Vista embebida del catálogo
 │   ├── data.json                       # Catálogo compilado (generado desde datos/catalogo.json)
 │   ├── libros.json                     # Reglas de agrupación por serie/libro
+│   ├── microdatos.json                 # Índice de módulos ENAPRES por año (portal INEI)
 │   └── img/                            # Portadas optimizadas
 ├── datos/
 │   ├── catalogo.json                   # Fuente de verdad del catálogo INEI
