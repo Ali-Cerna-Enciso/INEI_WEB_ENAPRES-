@@ -15,5 +15,23 @@
     "del_dia": true,
     "nuevo": true,
     "query": "oficial:otd"
+  },
+  {
+    "titulo": "El derecho social a la vivienda adecuada en el Perú: estándares internacionales, competencias institucionales y jurisprudencia del Tribunal Constitucional",
+    "url": "https://revista.tc.gob.pe/index.php/revista/article/view/517",
+    "fuente": "OpenAlex/Revista Peruana de Derecho Constitucional",
+    "colector": "academico",
+    "fecha_pub": "2026-09-02",
+    "fecha_pub_raw": "2026-09-02",
+    "snippet": "The article analyzes the right to adequate housing within the constitutional and international framework, with emphasis on the jurisprudence of the Constitutional Court of Peru and its impact on the powers of municipalit",
+    "score": 3,
+    "temas": [
+      "contexto",
+      "sociales"
+    ],
+    "alerta": "",
+    "del_dia": true,
+    "nuevo": true,
+    "query": "openalex:\"Encuesta Nacional de Programas Presupuestales\""
   }
 ]

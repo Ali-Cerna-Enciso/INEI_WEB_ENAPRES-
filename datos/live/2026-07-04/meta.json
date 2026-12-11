@@ -1,7 +1,7 @@
 {
   "dia": "2026-07-04",
-  "actualizado": "2026-12-11 06:00",
-  "revisado": "2026-12-11 06:00",
+  "actualizado": "2026-12-11 16:34",
+  "revisado": "2026-12-11 16:34",
   "n": 1,
   "n_del_dia": 1,
   "n_nuevo": 1,
@@ -19,14 +19,14 @@
       "ok": true
     },
     "medios": {
-      "n": 24,
-      "crudo": 24,
+      "n": 17,
+      "crudo": 17,
       "error": "",
       "ok": true
     },
     "gnews": {
-      "n": 27,
-      "crudo": 27,
+      "n": 3,
+      "crudo": 3,
       "error": "",
       "ok": true
     },
@@ -51,6 +51,12 @@
     "bing": {
       "n": 2,
       "crudo": 2,
+      "error": "",
+      "ok": true
+    },
+    "academico": {
+      "n": 27,
+      "crudo": 27,
       "error": "",
       "ok": true
     }
