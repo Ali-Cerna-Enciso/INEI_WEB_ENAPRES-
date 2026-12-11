@@ -101,7 +101,7 @@
   "tipo": "publicacion",
   "titulo": "Victimización en el Perú (2024)",
   "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/6761498-victimizacion-en-el-peru-2024",
-  "fecha": "2025-06-01",
+  "fecha": "2025-05-13",
   "periodo": "",
   "imagen": "",
   "descripcion": "Publicación anual. gob.pe / INEI.",
@@ -187,7 +187,7 @@
   "tipo": "publicacion",
   "titulo": "Acceso a los servicios básicos en el Perú (2024)",
   "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/6847826-acceso-a-los-servicios-basicos-en-el-peru-2024",
-  "fecha": "2025-06-01",
+  "fecha": "2025-06-03",
   "periodo": "",
   "imagen": "",
   "descripcion": "Publicación anual. gob.pe / INEI.",
@@ -930,7 +930,7 @@
   "tipo": "boletin",
   "titulo": "Estadísticas de seguridad ciudadana N°2 (set–feb 2024)",
   "url": "https://m.inei.gob.pe/media/MenuRecursivo/boletines/boletin_seguridad_set23_feb24.pdf",
-  "fecha": "2024-03-01",
+  "fecha": "2024-05-06",
   "periodo": "set–feb 2024",
   "imagen": "",
   "descripcion": "Boletín semestral móvil. PDF INEI.",
@@ -946,7 +946,7 @@
   "tipo": "boletin",
   "titulo": "Estadísticas de seguridad ciudadana N°1 (jul–dic 2023)",
   "url": "https://m.inei.gob.pe/media/MenuRecursivo/boletines/seguridad-ciudadana-julio-diciembre-2023.pdf",
-  "fecha": "2024-02-01",
+  "fecha": "2024-02-13",
   "periodo": "jul–dic 2023",
   "imagen": "",
   "descripcion": "Boletín semestral móvil. PDF INEI.",
@@ -971,5 +971,39 @@
    "Seguridad ciudadana"
   ],
   "id": "bol-26"
+ },
+ {
+  "tema": "Seguridad ciudadana",
+  "tipo": "boletin",
+  "titulo": "Estadísticas de seguridad ciudadana N°3 (nov–abr 2024)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/6429352/5627192-03-informe-tecnico-estadisticas-de-seguridad-ciudadana-nov-2023-abril-2024.pdf?v=1717205267",
+  "fecha": "2024-05-31",
+  "periodo": "nov–abr 2024",
+  "imagen": "",
+  "descripcion": "Boletín semestral móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-12-11",
+  "temas": [
+   "Seguridad ciudadana"
+  ],
+  "id": "bol-27"
+ },
+ {
+  "tema": "Servicios básicos",
+  "tipo": "boletin",
+  "titulo": "Acceso a servicios básicos N°3 (set 2025–ago 2026)",
+  "url": "https://cdn.www.gob.pe/uploads/document/file/10922530/8799009-acceso-a-los-servicios-basicos-en-el-peru-ano-movil-setiembre-2025-agosto-2026.pdf?v=1793983225",
+  "fecha": "2026-11-06",
+  "periodo": "set 2025–ago 2026",
+  "imagen": "",
+  "descripcion": "Boletín año móvil. PDF INEI.",
+  "agregado_por": "manual",
+  "agregado_en": "2026-12-11",
+  "temas": [
+   "Servicios básicos",
+   "Agua y saneamiento",
+   "Electrificación"
+  ],
+  "id": "bol-28"
  }
 ]
