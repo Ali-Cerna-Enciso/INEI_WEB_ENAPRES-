@@ -1,6 +1,6 @@
 {
   "mes": "2026-05",
-  "actualizado": "2026-12-10 15:29",
+  "actualizado": "2026-12-11 01:02",
   "items": [
     {
       "id": "afe3597b96dcb38e",
@@ -1477,6 +1477,28 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-10 15:29"
+    },
+    {
+      "id": "0aa02c1ff17c5f9f",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91e23eba4673b907599501a6f540&url=https%3a%2f%2flarepublica.pe%2fsociedad%2f2026%2f05%2f29%2fempresario-secuestrado-por-los-pulpos-en-trujillo-exige-detener-a-su-expareja-por-presunta-complicidad-ella-sabia-el-mas-minimo-detalle-de-mi-vida-1228614&c=1451523508696013958&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91e23eba4673b907599501a6f540&url=https%3A%2F%2Flarepublica.pe%2Fsociedad%2F2026%2F05%2F29%2Fempresario-secuestrado-por-los-pulpos-en-trujillo-exige-detener-a-su-expareja-por-presunta-complicidad-ella-sabia-el-mas-minimo-detalle-de-mi-vida-1228614&c=1451523508696013958&mkt=es-us",
+      "titulo": "Empresario secuestrado por 'Los Pulpos' exige detener a su expareja por presunta complicidad: “Ella sabía el más mínimo detalle de mi vida”",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-05-29",
+      "fecha_hecho": null,
+      "snippet": "El empresario trujillano Iván Díaz Garrido denunció públicamente a su expareja, Juanita Gilber Sandoval, como presunta colaboradora de la organización criminal Los Pulpos, banda a la que ...",
+      "temas": [
+        "Secuestro"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:\"Los Pulpos\" Trujillo",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-11 01:02"
     },
     {
       "id": "9866493f5b07240e",
@@ -5683,6 +5705,30 @@
       "agregado": "2026-12-10 15:29"
     },
     {
+      "id": "6c0a4fc13d971cfa",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91e489894f33850a824fadc4fc4f&url=https%3a%2f%2fwww.elheraldo.hn%2ffotogalerias%2fsucesos%2fsepultan-primeras-13-victimas-masacre-finca-rigores-trujillo-JB30759880&c=14755907560534254788&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91e489894f33850a824fadc4fc4f&url=https%3A%2F%2Fwww.elheraldo.hn%2Ffotogalerias%2Fsucesos%2Fsepultan-primeras-13-victimas-masacre-finca-rigores-trujillo-JB30759880&c=14755907560534254788&mkt=es-us",
+      "titulo": "Sepultan a las primeras 13 víctimas de masacre en finca de Rigores, Trujillo",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-05-22",
+      "fecha_hecho": null,
+      "snippet": "Entre gritos desgarradores, llantos colectivos, dolor e impotencia 13 de las víctimas de la masacre en una finca de palma africana fueron sepultados este viernes.",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Trujillo"
+      ],
+      "score": 3,
+      "query": "bing:\"masacre\" Trujillo",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-11 01:02"
+    },
+    {
       "id": "ec52b8365f349e95",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVzU3cGxta240U3BUZDVqQkF1dEd5Ti1vMEU5RXJiRDJPbFBydTh0Z0lsUzhzTk1zd3lDeWFPMHZmZTZqYUVYWG82RkMxVmhvRjNpVng4S29hNHR6bXpIRVZFLU1WNWk5bnpfTkI1MEdFQUVjNlpTQjRwUU1ncjVxaC1GUmplMWs4aDJJSW9RNUJuT2k3b3l4cmR0VHU4cXMtT2tBLTR2Y2Rsd3psQUJnWUgyTk1EWVo0dEHSAdQBQVVfeXFMTUlhcVFEQnE3Tk04OXA5ZlhVTF9oODZHakppdk80bzRIUjhyWlF6RFhDYlNPRy0xZE1pbEZ6bU42WWJ4aWFxVXFmYVZtTGdvV3RZdDExSVZHT0cxZ254OHI2SmdKdE5ZaDZ3aXgxaGFOZE1hR0FBenFubER2NnNvZ3Y5SUpyWUlLM2R1aWRLTm9EWk51cHZsV19jU0t0cGtVeW9oU3RTM2dfM05lQlRwekk3amZrMWphZDh1dXZTUzhKb05iQldYRWVVMTZpOEQyLWNGMm4?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVzU3cGxta240U3BUZDVqQkF1dEd5Ti1vMEU5RXJiRDJPbFBydTh0Z0lsUzhzTk1zd3lDeWFPMHZmZTZqYUVYWG82RkMxVmhvRjNpVng4S29hNHR6bXpIRVZFLU1WNWk5bnpfTkI1MEdFQUVjNlpTQjRwUU1ncjVxaC1GUmplMWs4aDJJSW9RNUJuT2k3b3l4cmR0VHU4cXMtT2tBLTR2Y2Rsd3psQUJnWUgyTk1EWVo0dEHSAdQBQVVfeXFMTUlhcVFEQnE3Tk04OXA5ZlhVTF9oODZHakppdk80bzRIUjhyWlF6RFhDYlNPRy0xZE1pbEZ6bU42WWJ4aWFxVXFmYVZtTGdvV3RZdDExSVZHT0cxZ254OHI2SmdKdE5ZaDZ3aXgxaGFOZE1hR0FBenFubER2NnNvZ3Y5SUpyWUlLM2R1aWRLTm9EWk51cHZsV19jU0t0cGtVeW9oU3RTM2dfM05lQlRwekk3amZrMWphZDh1dXZTUzhKb05iQldYRWVVMTZpOEQyLWNGMm4",
@@ -9830,6 +9876,30 @@
       "agregado": "2026-12-10 15:29"
     },
     {
+      "id": "39843514201080f1",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91e489894f33850a824fadc4fc4f&url=https%3a%2f%2fwww.elheraldo.hn%2felheraldoplus%2ffactchecking%2fanalisis%2fimagenes-atribuidas-masacre-rigores-trujillo-colon-inteligencia-artificial-21-mayo-2026-honduras-IC30768426&c=12508070753978320806&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91e489894f33850a824fadc4fc4f&url=https%3A%2F%2Fwww.elheraldo.hn%2Felheraldoplus%2Ffactchecking%2Fanalisis%2Fimagenes-atribuidas-masacre-rigores-trujillo-colon-inteligencia-artificial-21-mayo-2026-honduras-IC30768426&c=12508070753978320806&mkt=es-us",
+      "titulo": "Estas imágenes atribuidas a masacre en Trujillo, Colón, fueron creadas con IA",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-05-22",
+      "fecha_hecho": null,
+      "snippet": "Un análisis visual y los resultados de herramientas especializadas en detección de contenidos generados con IA confirmaron que las imágenes fueron creadas con inteligencia artificial ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Trujillo"
+      ],
+      "score": 3,
+      "query": "bing:\"masacre\" Trujillo",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-11 01:02"
+    },
+    {
       "id": "b6eb09d2fff1c097",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0844a251b94fa19d5a521764c5a8b0&url=https%3a%2f%2fwww.infobae.com%2fhonduras%2f2026%2f05%2f22%2fentre-lagrimas-y-clamor-de-justicia-sepultan-a-once-de-las-victimas-de-la-masacre-en-trujillo-honduras%2f&c=6944673321727899990&mkt=es-us",
       "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0844a251b94fa19d5a521764c5a8b0&url=https%3A%2F%2Fwww.infobae.com%2Fhonduras%2F2026%2F05%2F22%2Fentre-lagrimas-y-clamor-de-justicia-sepultan-a-once-de-las-victimas-de-la-masacre-en-trujillo-honduras%2F&c=6944673321727899990&mkt=es-us",
@@ -13563,6 +13633,30 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-10 15:29"
+    },
+    {
+      "id": "8311c212e7741678",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91e489894f33850a824fadc4fc4f&url=https%3a%2f%2fwww.laprensa.hn%2fsucesos%2fministerio-publico-activa-equipo-especial-para-investigar-masacre-trujillo-colon-BB30750320&c=14316536727300117995&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91e489894f33850a824fadc4fc4f&url=https%3A%2F%2Fwww.laprensa.hn%2Fsucesos%2Fministerio-publico-activa-equipo-especial-para-investigar-masacre-trujillo-colon-BB30750320&c=14316536727300117995&mkt=es-us",
+      "titulo": "Ministerio Público activa equipo especial para investigar masacre en Trujillo, Colón",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-05-21",
+      "fecha_hecho": null,
+      "snippet": "Ministerio Público activa equipo especial para investigar masacre en Trujillo, Colón El Ministerio Público activó un equipo especial de investigación tras la masacre en Trujillo, Colón, y prometió ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Trujillo"
+      ],
+      "score": 3,
+      "query": "bing:\"masacre\" Trujillo",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-11 01:02"
     },
     {
       "id": "d1096faa479e4208",
@@ -19747,6 +19841,30 @@
       "agregado": "2026-12-10 15:29"
     },
     {
+      "id": "7b222f0cf8ab3d8d",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91e489894f33850a824fadc4fc4f&url=https%3a%2f%2fwww.laprensa.hn%2fpremium%2fhipotesis-masacre-trujillo-pleito-bandas-amenazas-MB30757380&c=7320002656868494535&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91e489894f33850a824fadc4fc4f&url=https%3A%2F%2Fwww.laprensa.hn%2Fpremium%2Fhipotesis-masacre-trujillo-pleito-bandas-amenazas-MB30757380&c=7320002656868494535&mkt=es-us",
+      "titulo": "Hipótesis de masacre en Trujillo apuntan a pleito de bandas y amenazas",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-05-21",
+      "fecha_hecho": null,
+      "snippet": "Las víctimas fueron sometidas y luego les dispararon en la cabeza. Pobladores dijeron a LA PRENSA que \"quisieron huir y fueron alcanzados por las balas”. Contaron dos versiones sobre las posibles ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Trujillo"
+      ],
+      "score": 3,
+      "query": "bing:\"masacre\" Trujillo",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-11 01:02"
+    },
+    {
       "id": "875a8eef4c1780da",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOV2NwOENyZ1hleGx4b3NBQXkxalBtVUptU01KaGpsSVVfSUNzTDJsNkV6d0Q1b1RNTWpfVVJ2b1pBUGxsRTFvM0hXeFFpVVB1V3VyeGd6ZUtiU2h1ajNyU05OaWpJUThaN24xQjctTTZiRGZZc0NuUkYxMUsyT1JzSGRhMWk1al90bGNpeGZlUUprOWt0cC1CWF9BWi1QVUFMQkl2LXJNWU50ZmtJMlczLW1CTnVyaGhSMnFGdUsxbUVsWFJhQS1IYmVMd2YwU3BoUm0wT2cxRDZWU3VNbnc4cFZjMUFlU0dLNGNZVi1TWmtUT0NE0gGPAkFVX3lxTE5YeXpyTU9neEQzdzBENmVMTm5adzYyWDB3YlFMcHZWcXh4M1dHa2RJX3R0Ykx6TDlEdGRvYU4wTktOMEZxOVZJY1hXZHBSVTdpc1BoQU5CS0ktQ1NrOUx4ZHh0MmJOaWI3YXpWa1ZubnZyVEJJLWo5allHVk44UlRoODlSUkhCQWYyaml0eHBERFRRYk9pTzQ1WUhPRlRaYzZMb3Q5eW5hejcwYjV4SVJiQjl1MHJwRVY1TEtCdHdtYmtZU3ZDTVA4SmhzY21wN0ZLeUVDb2JKUXRRZ3RkTUlJMnVnS3Nmc0ViZHpGUE1aNEJvQlB6ZmxJNmt6ckl1ZlJEVzB6dGp6TG5oTmhfNjg?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOV2NwOENyZ1hleGx4b3NBQXkxalBtVUptU01KaGpsSVVfSUNzTDJsNkV6d0Q1b1RNTWpfVVJ2b1pBUGxsRTFvM0hXeFFpVVB1V3VyeGd6ZUtiU2h1ajNyU05OaWpJUThaN24xQjctTTZiRGZZc0NuUkYxMUsyT1JzSGRhMWk1al90bGNpeGZlUUprOWt0cC1CWF9BWi1QVUFMQkl2LXJNWU50ZmtJMlczLW1CTnVyaGhSMnFGdUsxbUVsWFJhQS1IYmVMd2YwU3BoUm0wT2cxRDZWU3VNbnc4cFZjMUFlU0dLNGNZVi1TWmtUT0NE0gGPAkFVX3lxTE5YeXpyTU9neEQzdzBENmVMTm5adzYyWDB3YlFMcHZWcXh4M1dHa2RJX3R0Ykx6TDlEdGRvYU4wTktOMEZxOVZJY1hXZHBSVTdpc1BoQU5CS0ktQ1NrOUx4ZHh0MmJOaWI3YXpWa1ZubnZyVEJJLWo5allHVk44UlRoODlSUkhCQWYyaml0eHBERFRRYk9pTzQ1WUhPRlRaYzZMb3Q5eW5hejcwYjV4SVJiQjl1MHJwRVY1TEtCdHdtYmtZU3ZDTVA4SmhzY21wN0ZLeUVDb2JKUXRRZ3RkTUlJMnVnS3Nmc0ViZHpGUE1aNEJvQlB6ZmxJNmt6ckl1ZlJEVzB6dGp6TG5oTmhfNjg",
@@ -25146,6 +25264,30 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-10 15:29"
+    },
+    {
+      "id": "a262144a6e72fe56",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91e23eba4673b907599501a6f540&url=https%3a%2f%2frpp.pe%2fperu%2fla-libertad%2ftrujillo-detienen-a-dos-hombres-investigados-por-crimenes-vinculados-a-los-pulpos-noticia-1687335&c=8132484723322190863&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91e23eba4673b907599501a6f540&url=https%3A%2F%2Frpp.pe%2Fperu%2Fla-libertad%2Ftrujillo-detienen-a-dos-hombres-investigados-por-crimenes-vinculados-a-los-pulpos-noticia-1687335&c=8132484723322190863&mkt=es-us",
+      "titulo": "Trujillo: detienen a dos hombres investigados por crímenes vinculados a 'Los Pulpos'",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-05-07",
+      "fecha_hecho": null,
+      "snippet": "Agentes de la Policía Nacional detuvieron en Trujillo a dos personas acusadas de formar parte de la banda criminal 'Los Sicarios del Norte', presunto brazo armado de 'Los Pulpos'. Durante el operativo ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Trujillo"
+      ],
+      "score": 2,
+      "query": "bing:\"Los Pulpos\" Trujillo",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-11 01:02"
     },
     {
       "id": "b16786f101ed94f9",
@@ -32598,6 +32740,30 @@
       "agregado": "2026-12-10 15:29"
     },
     {
+      "id": "d77b5005914f8817",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91d0898c4c479ad0b9477c1b9ce7&url=https%3a%2f%2fefe.com%2fmundo%2f2026-05-08%2forganizaciones-rechazan-proyecto-eliminacion-delito-feminicidio-peru%2f&c=13239562359694979301&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91d0898c4c479ad0b9477c1b9ce7&url=https%3A%2F%2Fefe.com%2Fmundo%2F2026-05-08%2Forganizaciones-rechazan-proyecto-eliminacion-delito-feminicidio-peru%2F&c=13239562359694979301&mkt=es-us",
+      "titulo": "Diversas organizaciones rechazan un proyecto de ley que elimina el delito de feminicidio en Perú",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-05-07",
+      "fecha_hecho": null,
+      "snippet": "Lima (EFE).- Diversas organizaciones de derechos humanos y feministas de Perú, así como familiares de víctimas de violencia machista rechazaron este jueves el proyecto de ley de la congresista y ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:feminicidio Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-11 01:02"
+    },
+    {
       "id": "decb527f280ebf81",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTDA2MjdqekdnVlV5X0xGUXJtR19PeG5Qd2RnREUtekkwRjVQR0M5MVRKNUJOMVFGMGd0bnYwNXhBV3FHWV9zYm9RTkFZUGV1MU5YYW5UYlVSSjJtVlhwQ1o4OHhhM3IyOV8xbEFUMDFzaUNJemhwREFMZ19UUUs0c0dFZUNtTnNOZzk0Nm9oMnNvUkQ4WUNFYWk2dWQxVGlhZFkzSW50U1NIR2F3WmYtTEVHbGhZQjFEMERjT2tvNG5XTi1lbFg4Zk5VYUFZTk3SAeoBQVVfeXFMUFd3bDVkODNfR0xXUERKd3FkYzgxX2pxV1RmRjhpVG5pSXBSMzZ3VG43TXFSRTltak10bzFiMmdTR2tiY0FZNEdGVkwwb2MwZUo3dlhNMTZpS1lTQ2hSUWRmbTBVQmlyT252WWNWUk9wbFVYVFk2bUM2bFVFaFdCTkF0SjQwOFFEZ2FMWHBCdFlRd1JwZmFkM2JJc1lrNWdkazYzNkk3bmZlQkhfNWVySkFmbHJkTVZTSjVQUVZmSWg3U3hSZFFjRUU3MVFyVUd4ZDRSVnd5SFhZNDN4UFhBYXhlOTU1b1pEbXBn?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTDA2MjdqekdnVlV5X0xGUXJtR19PeG5Qd2RnREUtekkwRjVQR0M5MVRKNUJOMVFGMGd0bnYwNXhBV3FHWV9zYm9RTkFZUGV1MU5YYW5UYlVSSjJtVlhwQ1o4OHhhM3IyOV8xbEFUMDFzaUNJemhwREFMZ19UUUs0c0dFZUNtTnNOZzk0Nm9oMnNvUkQ4WUNFYWk2dWQxVGlhZFkzSW50U1NIR2F3WmYtTEVHbGhZQjFEMERjT2tvNG5XTi1lbFg4Zk5VYUFZTk3SAeoBQVVfeXFMUFd3bDVkODNfR0xXUERKd3FkYzgxX2pxV1RmRjhpVG5pSXBSMzZ3VG43TXFSRTltak10bzFiMmdTR2tiY0FZNEdGVkwwb2MwZUo3dlhNMTZpS1lTQ2hSUWRmbTBVQmlyT252WWNWUk9wbFVYVFk2bUM2bFVFaFdCTkF0SjQwOFFEZ2FMWHBCdFlRd1JwZmFkM2JJc1lrNWdkazYzNkk3bmZlQkhfNWVySkFmbHJkTVZTSjVQUVZmSWg3U3hSZFFjRUU3MVFyVUd4ZDRSVnd5SFhZNDN4UFhBYXhlOTU1b1pEbXBn",
@@ -34264,6 +34430,31 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-10 15:29"
+    },
+    {
+      "id": "f1a7a84c08ba271e",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91c0c7354e74b5f730b313b043d7&url=https%3a%2f%2fipsnoticias.net%2f2026%2f05%2famenazas-y-extorsion-recortan-libertad-de-informar-en-peru%2f&c=17751687556140102511&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91c0c7354e74b5f730b313b043d7&url=https%3A%2F%2Fipsnoticias.net%2F2026%2F05%2Famenazas-y-extorsion-recortan-libertad-de-informar-en-peru%2F&c=17751687556140102511&mkt=es-us",
+      "titulo": "Amenazas y extorsión recortan libertad de informar en Perú",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-05-05",
+      "fecha_hecho": null,
+      "snippet": "LIMA – La extorsión es un patrón de hostigamiento a la libertad de expresión en Perú que se suma a otras formas de hostilidad contra el periodismo que hace vigilancia al poder, en un escenario ...",
+      "temas": [
+        "Extorsión"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "La Libertad",
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:extorsión Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-11 01:02"
     },
     {
       "id": "2ae17f2d4eec3a5b",
@@ -41148,6 +41339,28 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-12-10 15:29"
+    },
+    {
+      "id": "c599192117a30a41",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91c0c7354e74b5f730b313b043d7&url=https%3a%2f%2fgestion.pe%2fperu%2fcongreso-proponen-eliminar-el-anonimato-en-lineas-moviles-y-aplicativos-para-frenar-la-extorsion-noticia%2f&c=1374518467399817542&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91c0c7354e74b5f730b313b043d7&url=https%3A%2F%2Fgestion.pe%2Fperu%2Fcongreso-proponen-eliminar-el-anonimato-en-lineas-moviles-y-aplicativos-para-frenar-la-extorsion-noticia%2F&c=1374518467399817542&mkt=es-us",
+      "titulo": "Congreso: proponen eliminar el anonimato en líneas móviles y aplicativos para frenar la extorsión",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-05-04",
+      "fecha_hecho": null,
+      "snippet": "Una propuesta legislativa impulsada por el congresista Paul Silvio Gutiérrez Ticona, del grupo parlamentario Somos Perú, busca eliminar el anonimato en las líneas móviles y aplicativos digitales con ...",
+      "temas": [
+        "Extorsión"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:extorsión Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-11 01:02"
     },
     {
       "id": "cd34d0397e20966c",
@@ -48039,6 +48252,28 @@
       "agregado": "2026-12-10 15:29"
     },
     {
+      "id": "fada7ffa6709e402",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91ce338d487c8def0356529fa29e&url=https%3a%2f%2fdiariocorreo.pe%2fmundo%2fecuador-extradita-a-peru-a-un-hombre-requerido-por-presunto-homicidio-interpol-noticia%2f&c=894570939631287793&mkt=es-us",
+      "url_canon": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b91ce338d487c8def0356529fa29e&url=https%3A%2F%2Fdiariocorreo.pe%2Fmundo%2Fecuador-extradita-a-peru-a-un-hombre-requerido-por-presunto-homicidio-interpol-noticia%2F&c=894570939631287793&mkt=es-us",
+      "titulo": "Ecuador extradita a Perú a un hombre requerido por presunto homicidio",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-05-01",
+      "fecha_hecho": null,
+      "snippet": "La Policía ecuatoriana, en coordinación con la Interpol, extraditó a un hombre de nacionalidad peruana que es requerido por la Justicia de su país por el delito de homicidio, informó este viernes la ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:homicidio Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-11 01:02"
+    },
+    {
       "id": "d5fa21287157bfa8",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQ0JKRVJ3UDBQNmswTTE3M3dxMzdUcGhydTJBN3Y1OXNFVmQ2V3dTU2dsOV9yazlBWG1qR0VKRjJ1Q2ROOWdyNUVfam5QVm9lQ2tZUXAwemxQTzEwcVQ5bHFsVTdKZm1rSXJuR0JOWnV4eFdQalFGbEFIeldZZU9ySnNETDF3bjRFbWx2bXlKU245U05SMTZFa3FpX0JsOEtoS3ZOT1lYeWFyT3RHQW5tbEQzUlo1RTM3bWV3YmFFUDdCNFFtdzhqTHB0Y24zZGJvTDZFeEhqNEZwTGZFQ3hPOWdlc28zMFg4YU5XZNIBgAJBVV95cUxOYl9Sc2JyZWVJVVZoenlGUkxVMVdMX2Z5QW5sXzlvNmIxMkI0UWhoYkx5OXAyQmVRdmlyZjdrNTBnbWxIVzB5R2JESV9UTXoxYzJZckpJN3pnV3dmdHZzQU1RWVVOZGFpcU5BY2FoZ0kxUXVrRUdOVjZ4Tk5TNy11dzhYekMwU014d0lsVldyby1IQjZicHJyc19hOFhFa005V0FkLUZOeU9oaVJjZGJVYzNrclNPTm1FQjBQSFpqWnBnN2QwT2dGbGhRQlFwYmZNcHdJMzZpLWt2WmFyYkVoWXZJQ3h5T0QwTURGUnZSdkRNczczci1qd1VZVFRnb3Fx?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQ0JKRVJ3UDBQNmswTTE3M3dxMzdUcGhydTJBN3Y1OXNFVmQ2V3dTU2dsOV9yazlBWG1qR0VKRjJ1Q2ROOWdyNUVfam5QVm9lQ2tZUXAwemxQTzEwcVQ5bHFsVTdKZm1rSXJuR0JOWnV4eFdQalFGbEFIeldZZU9ySnNETDF3bjRFbWx2bXlKU245U05SMTZFa3FpX0JsOEtoS3ZOT1lYeWFyT3RHQW5tbEQzUlo1RTM3bWV3YmFFUDdCNFFtdzhqTHB0Y24zZGJvTDZFeEhqNEZwTGZFQ3hPOWdlc28zMFg4YU5XZNIBgAJBVV95cUxOYl9Sc2JyZWVJVVZoenlGUkxVMVdMX2Z5QW5sXzlvNmIxMkI0UWhoYkx5OXAyQmVRdmlyZjdrNTBnbWxIVzB5R2JESV9UTXoxYzJZckpJN3pnV3dmdHZzQU1RWVVOZGFpcU5BY2FoZ0kxUXVrRUdOVjZ4Tk5TNy11dzhYekMwU014d0lsVldyby1IQjZicHJyc19hOFhFa005V0FkLUZOeU9oaVJjZGJVYzNrclNPTm1FQjBQSFpqWnBnN2QwT2dGbGhRQlFwYmZNcHdJMzZpLWt2WmFyYkVoWXZJQ3h5T0QwTURGUnZSdkRNczczci1qd1VZVFRnb3Fx",
@@ -48063,5 +48298,5 @@
       "descartar": false
     }
   ],
-  "n": 2063
+  "n": 2073
 }
