@@ -26,14 +26,23 @@ colectores (monitoreo/src) --> datos/live/<fecha>/   corpus por día
         exportadores ---------------+--> datos_publicos/*.json --> app.py
 ```
 
-Ocho colectores reúnen difusión OTD, gob.pe, prensa y redes, Google News,
-feeds RSS, YouTube, GDELT y Bing News. La clasificación sale de la taxonomía en
+Nueve colectores reúnen difusión OTD, gob.pe, prensa y redes, Google News,
+feeds RSS, YouTube (búsqueda y feeds de canales), GDELT, Bing News y trabajos
+académicos de OpenAlex. La clasificación sale de la taxonomía en
 `monitoreo/keywords/` y de las consultas por área en `monitoreo/queries/`.
-Cada corrida agrega lo nuevo y los duplicados se unen por URL o título.
+Cada corrida agrega lo nuevo y los duplicados se unen por URL o título. Las
+URLs resueltas y las notas de gob.pe quedan en caché (`monitoreo/salidas/_*.json`,
+conservada entre corridas con `actions/cache`).
 
-En la nube la app lee los JSON de `datos_publicos/`; en local usa el corpus
-completo (31 días en vivo más el archivo) y puede lanzar el rastreo desde el
-mismo botón de la pestaña Menciones.
+Las noticias se leen de los archivos mensuales `datos/noticias/<área>/<mes>.json`;
+en pantalla, las notas del mismo día con títulos casi iguales se agrupan en un
+solo hecho. Las menciones salen de `datos/live`; `datos_publicos/menciones.json`
+es el respaldo si la app corre sin los módulos de monitoreo. En local la app
+puede lanzar el rastreo desde el botón de la pestaña Menciones.
+
+`monitoreo/src/catalogo_vigilar.py` revisa las colecciones INEI de gob.pe y
+deja en `datos/catalogo_pendientes.json` los productos de las series del
+catálogo que aún no están cargados; la pestaña Cargar los muestra.
 
 ## Actualización automática
 
@@ -47,7 +56,9 @@ mismo botón de la pestaña Menciones.
 | `50 4 * * *` | 23:50 | cierre del día |
 
 Las corridas hacen commit de `datos/live`, `datos/indice.json`,
-`datos/noticias` y `datos_publicos/`. Desde la pestaña **Actions** del repo el
+`datos/noticias`, `datos/catalogo_pendientes.json` y
+`datos_publicos/menciones.json`; solo se reescriben los meses de noticias que
+cambiaron. Desde la pestaña **Actions** del repo el
 workflow también arranca a mano, igual que desde el botón de actualización
 de la app.
 

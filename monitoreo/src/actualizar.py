@@ -17,11 +17,13 @@ if str(SRC) not in sys.path:
 import bing_fetch  # noqa: E402
 import corpus  # noqa: E402
 import feed_poll  # noqa: E402
+import filtro  # noqa: E402
 import gdelt_fetch  # noqa: E402
 import gobpe_fetch  # noqa: E402
 import medios_fetch  # noqa: E402
 import noticias_actualizar  # noqa: E402
 import oficial_fetch  # noqa: E402
+import openalex_fetch  # noqa: E402
 import rss_fetch  # noqa: E402
 import yt_search  # noqa: E402
 
@@ -34,6 +36,7 @@ COLECTORES = (
     ("youtube", yt_search.recolectar),
     ("gdelt", gdelt_fetch.recolectar),
     ("bing", bing_fetch.recolectar),
+    ("academico", openalex_fetch.recolectar),
 )
 
 
@@ -77,16 +80,17 @@ def correr(dia: str | None = None, solo: list[str] | None = None, on_paso=None,
                 "0", "false", "no")
     if sin_noticias:
         print("NOTICIAS: omitidas (corrida solo de menciones)")
-        return resultado
-    try:
-        sin_gdelt = os.environ.get("NOTICIAS_SIN_GDELT", "1").strip().lower() not in (
-            "0", "false", "no")
-        resultado["noticias"] = noticias_actualizar.correr(
-            on_paso=on_paso, sin_gdelt=sin_gdelt)
-    except Exception as e:
-        print(f"[ERROR] noticias: {e}")
-        traceback.print_exc()
-        resultado["noticias"] = {"error": str(e)}
+    else:
+        try:
+            sin_gdelt = os.environ.get("NOTICIAS_SIN_GDELT", "1").strip().lower() not in (
+                "0", "false", "no")
+            resultado["noticias"] = noticias_actualizar.correr(
+                on_paso=on_paso, sin_gdelt=sin_gdelt)
+        except Exception as e:
+            print(f"[ERROR] noticias: {e}")
+            traceback.print_exc()
+            resultado["noticias"] = {"error": str(e)}
+    filtro.guardar_caches()
     return resultado
 
 

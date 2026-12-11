@@ -92,7 +92,7 @@ def recolectar(resolver_urls=True):
                     url = resolver_gnews(it["url"])
                 except Exception:
                     url = it["url"]
-            if tag == "redes" and "facebook.com" in (url or ""):
+            if "facebook.com" in (url or ""):
                 try:
                     u2, _t2, d2 = resolver_facebook(url)
                     url = u2

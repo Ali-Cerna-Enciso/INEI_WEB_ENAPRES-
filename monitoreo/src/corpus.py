@@ -9,7 +9,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from filtro import guardar_csv, norm, parse_fecha
+from filtro import guardar_csv, hoy_lima, norm, parse_fecha
 from rutas import datos as datos_dir
 from rutas import web
 
@@ -83,7 +83,7 @@ def item_desde_fila(row: dict, colector: str, _corrida: str, urls_previos: set[s
     fecha = parse_fecha(row.get("fecha_pub"))
     if not fecha:
         return None
-    hoy = hoy or date.today()
+    hoy = hoy or hoy_lima()
     if fecha > hoy:
         return None
     if fecha.year < hoy.year:
@@ -288,7 +288,7 @@ def load_dia(dia_iso: str) -> tuple[list[dict], dict]:
 
 
 def load_rango(dias: int | None = None, desde: str | None = None) -> list[dict]:
-    hoy = date.today()
+    hoy = hoy_lima()
     corte = None
     if desde:
         try:
@@ -311,7 +311,7 @@ def load_rango(dias: int | None = None, desde: str | None = None) -> list[dict]:
             it = dict(it)
             it["_carpeta"] = carpeta.name
             out.append(it)
-    out.sort(key=lambda r: (r.get("fecha_pub") or "", -int(r.get("score") or 0)), reverse=True)
+    out.sort(key=lambda r: (r.get("fecha_pub") or "", int(r.get("score") or 0)), reverse=True)
     return out
 
 

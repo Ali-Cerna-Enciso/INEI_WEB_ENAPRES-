@@ -8,11 +8,10 @@ import re
 import sys
 import time
 import urllib.parse
-from datetime import date
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from filtro import (alerta_titulo, clean_html, guardar_csv, load_taxonomy, norm,
-                    parse_fecha, request, score)
+from filtro import (alerta_titulo, cache, clean_html, guardar_csv, hoy_lima, load_taxonomy,
+                    norm, parse_fecha, request, score)
 
 GOB = "https://www.gob.pe"
 TERMS = ["ENAPRES"]
@@ -134,7 +133,7 @@ def _snip_con_ancla(texto: str, ancla) -> str:
 
 def recolectar():
     ancla, temas, excl = load_taxonomy()
-    anio = date.today().year
+    anio = hoy_lima().year
     seen, rows = set(), []
     listados = []
     for term in TERMS:
@@ -154,15 +153,18 @@ def recolectar():
         desc_lista = clean_html(item.get("content") or "")
         cuerpo = desc_lista
         snippet = desc_lista[:220]
-        try:
-            snippet_p, cuerpo_p = leer_nota(url)
-            if cuerpo_p:
-                cuerpo = cuerpo_p
-            if snippet_p:
-                snippet = snippet_p
-            time.sleep(PAUSA)
-        except Exception as e:
-            print(f"[AVISO] no se abrió {url}: {e}")
+        notas = cache("_gobpe.json")
+        if url not in notas:
+            try:
+                notas[url] = list(leer_nota(url))
+                time.sleep(PAUSA)
+            except Exception as e:
+                print(f"[AVISO] no se abrió {url}: {e}")
+        snippet_p, cuerpo_p = notas.get(url) or ("", "")
+        if cuerpo_p:
+            cuerpo = cuerpo_p
+        if snippet_p:
+            snippet = snippet_p
         nt, nd = norm(tit), norm(cuerpo)
         r = score(nt, nd, ancla, temas, excl)
         if r is None:

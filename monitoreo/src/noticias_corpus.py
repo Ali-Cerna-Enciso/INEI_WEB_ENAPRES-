@@ -11,7 +11,6 @@ from zoneinfo import ZoneInfo
 from filtro import norm, parse_fecha
 from noticias_clasificar import clasificar, tipo_fuente
 from rutas import datos as datos_dir
-from rutas import web
 
 LIMA = ZoneInfo("America/Lima")
 ANIO = 2026
@@ -51,10 +50,6 @@ def dir_area(area: str) -> Path:
 
 def indice_path() -> Path:
     return raiz_noticias() / "indice.json"
-
-
-def snapshot_path(area: str) -> Path:
-    return web() / "datos_publicos" / f"noticias_{area}.json"
 
 
 def write_json(path: Path, obj, indent=2) -> None:
@@ -242,8 +237,11 @@ def item_desde_fila(row: dict, area: str, colector: str) -> dict | None:
     }
 
 
-def merge_items(existentes: list[dict], nuevos: list[dict]) -> tuple[list[dict], int]:
-    """Une por URL canónica / título+fuente. Nunca borra lo ya guardado."""
+def merge_items(existentes: list[dict], nuevos: list[dict]) -> tuple[list[dict], int, int]:
+    """Une por URL canónica / título+fuente. Nunca borra lo ya guardado.
+
+    Devuelve (items, n_nuevos, n_rellenados).
+    """
     best: dict[str, dict] = {}
     orden: list[str] = []
 
@@ -258,7 +256,7 @@ def merge_items(existentes: list[dict], nuevos: list[dict]) -> tuple[list[dict],
             continue
         best[k] = it
         orden.append(k)
-    n_nuevo = 0
+    n_nuevo = n_relleno = 0
     ahora = ahora_lima().strftime("%Y-%m-%d %H:%M")
     for it in nuevos:
         k = clave(it)
@@ -273,6 +271,7 @@ def merge_items(existentes: list[dict], nuevos: list[dict]) -> tuple[list[dict],
             n_nuevo += 1
         else:
             # Conserva el registro viejo; solo rellena huecos.
+            antes = dict(prev)
             if not prev.get("snippet") and it.get("snippet"):
                 prev["snippet"] = it["snippet"]
             if it.get("temas") and (not prev.get("temas") or prev.get("descartar")):
@@ -282,6 +281,8 @@ def merge_items(existentes: list[dict], nuevos: list[dict]) -> tuple[list[dict],
                 prev["ubigeo"] = it["ubigeo"]
             if not prev.get("tipo_fuente") and it.get("tipo_fuente"):
                 prev["tipo_fuente"] = it["tipo_fuente"]
+            if prev != antes:
+                n_relleno += 1
             best[k] = prev
     seen, out = set(), []
     for k in orden:
@@ -290,7 +291,7 @@ def merge_items(existentes: list[dict], nuevos: list[dict]) -> tuple[list[dict],
         seen.add(k)
         out.append(best[k])
     out.sort(key=lambda r: (r.get("fecha_pub") or "", r.get("titulo") or ""), reverse=True)
-    return out, n_nuevo
+    return out, n_nuevo, n_relleno
 
 
 def incorporar(area: str, filas: list[dict], colector: str) -> dict:
@@ -305,12 +306,15 @@ def incorporar(area: str, filas: list[dict], colector: str) -> dict:
     n_nuevo = 0
     for mes, nuevos in sorted(por_mes.items()):
         bloque = load_mes(area, mes)
-        mezclados, added = merge_items(bloque.get("items") or [], nuevos)
+        previos = bloque.get("items") or []
+        mezclados, added, rellenos = merge_items(previos, nuevos)
+        n_nuevo += added
+        if not added and not rellenos and len(mezclados) == len(previos):
+            continue
         bloque["items"] = mezclados
         bloque["mes"] = mes
         bloque["actualizado"] = ahora_lima().strftime("%Y-%m-%d %H:%M")
         save_mes(area, bloque)
-        n_nuevo += added
     return {"area": area, "colector": colector, "crudo": len(filas),
             "ok": n_ok, "nuevos": n_nuevo, "meses": sorted(por_mes)}
 
@@ -344,6 +348,8 @@ def reclasificar_existentes(areas: tuple[str, ...] | None = None) -> dict:
                     if cats:
                         n_tema += 1
                 nuevos.append(it)
+            if nuevos == bloque.get("items"):
+                continue
             bloque["items"] = nuevos
             bloque["actualizado"] = ahora_lima().strftime("%Y-%m-%d %H:%M")
             save_mes(area, bloque)

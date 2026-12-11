@@ -1,6 +1,7 @@
 """Utilidades HTTP y filtro de menciones ENAPRES."""
 import csv
 import html as htmlmod
+import json
 import os
 import re
 import time
@@ -26,6 +27,11 @@ MESES = {
     "julio": 7, "agosto": 8, "setiembre": 9, "septiembre": 9, "octubre": 10,
     "noviembre": 11, "diciembre": 12,
 }
+
+
+def hoy_lima():
+    """Fecha calendario en Lima; el runner de Actions corre en UTC."""
+    return datetime.now(LIMA).date()
 
 
 def sin_proxy():
@@ -106,6 +112,12 @@ def parse_fecha(s):
             dt = dt.replace(tzinfo=timezone.utc)
         return dt.astimezone(LIMA).date()
     except (TypeError, ValueError, OverflowError):
+        pass
+    try:
+        dt = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        if dt.tzinfo is not None:
+            return dt.astimezone(LIMA).date()
+    except ValueError:
         pass
     m = re.match(r"^(\d{4}-\d{2}-\d{2})", s)
     if m:
@@ -196,78 +208,59 @@ def es_url_gnews(url):
     return "news.google.com/rss/articles/" in (url or "")
 
 
-def _cache_resueltos_path():
-    return os.path.join(OUTDIR, "_resueltos.json")
+TOPE_CACHE = {"_resueltos.json": 20000, "_fb.json": 2000, "_gobpe.json": 3000,
+              "_yt.json": 5000}
+_CACHES = {}
 
 
-def _cargar_resueltos():
-    import json
-    try:
-        with open(_cache_resueltos_path(), encoding="utf-8") as fh:
-            d = json.load(fh)
-            return d if isinstance(d, dict) else {}
-    except (OSError, ValueError):
-        return {}
+def cache(nombre):
+    """Diccionario en memoria respaldado por salidas/<nombre>; se vuelca con guardar_caches()."""
+    if nombre not in _CACHES:
+        try:
+            with open(os.path.join(OUTDIR, nombre), encoding="utf-8") as fh:
+                d = json.load(fh)
+            _CACHES[nombre] = d if isinstance(d, dict) else {}
+        except (OSError, ValueError):
+            _CACHES[nombre] = {}
+    return _CACHES[nombre]
 
 
-def _guardar_resueltos(mapa):
-    import json
-    try:
-        os.makedirs(OUTDIR, exist_ok=True)
-        tmp = _cache_resueltos_path() + ".tmp"
-        with open(tmp, "w", encoding="utf-8") as fh:
+def guardar_caches():
+    os.makedirs(OUTDIR, exist_ok=True)
+    for nombre, mapa in _CACHES.items():
+        tope = TOPE_CACHE.get(nombre, 5000)
+        if len(mapa) > tope:
+            mapa = dict(list(mapa.items())[-tope:])
+            _CACHES[nombre] = mapa
+        ruta = os.path.join(OUTDIR, nombre)
+        with open(ruta + ".tmp", "w", encoding="utf-8") as fh:
             json.dump(mapa, fh, ensure_ascii=False)
-        os.replace(tmp, _cache_resueltos_path())
-    except OSError:
-        pass
+        os.replace(ruta + ".tmp", ruta)
 
 
 def resolver_gnews(url, timeout=20, usar_cache=True):
-    """Sigue el redirect CBMi -> URL final. Con caché en salidas/_resueltos.json.
+    """Sigue el redirect CBMi -> URL final, con caché en salidas/_resueltos.json.
 
     Si falla (429/login/timeout), devuelve la URL original sin romper.
-    Solo stdlib.
     """
     if not es_url_gnews(url):
         return url
-    if usar_cache:
-        mapa = _cargar_resueltos()
-        if url in mapa and mapa[url]:
-            return mapa[url]
-    else:
-        mapa = {}
+    mapa = cache("_resueltos.json") if usar_cache else {}
+    if mapa.get(url):
+        return mapa[url]
     try:
         req = urllib.request.Request(url, headers={"User-Agent": UA})
         with sin_proxy().open(req, timeout=timeout) as r:
             final = r.geturl() or url
     except Exception:
         return url
-    if final and final != url and usar_cache:
-        try:
-            mapa[url] = final
-            if len(mapa) > 5000:
-                mapa = dict(list(mapa.items())[-5000:])
-            _guardar_resueltos(mapa)
-        except Exception:
-            pass
-    return final if final else url
+    # Las CBMi nuevas redirigen por JS y urllib termina en otra URL de news.google.com.
+    # Se guarda igual para no repetir el pedido; solo los errores de red se reintentan.
+    mapa[url] = final
+    return final
 
 
 UA_FB = "facebookexternalhit/1.1"
-
-
-def _fb_cache_path():
-    return os.path.join(OUTDIR, "_fb.json")
-
-
-def _cargar_fb():
-    import json
-    try:
-        with open(_fb_cache_path(), encoding="utf-8") as fh:
-            d = json.load(fh)
-            return d if isinstance(d, dict) else {}
-    except (OSError, ValueError):
-        return {}
 
 
 def _og(html, prop):
@@ -284,17 +277,15 @@ def resolver_facebook(url, timeout=25, usar_cache=True):
 
     Verificado 2026-09-15: con UA facebookexternalhit FB responde 200 con los
     og:tags del post publico (titulo = pagina, descripcion = texto del post).
-    Con UA de navegador devuelve 400. Solo stdlib; cache en salidas/_fb.json.
+    Con UA de navegador devuelve 400. Cache en salidas/_fb.json.
     Si falla, devuelve (url, "", "") sin romper.
     """
-    import json
     if "facebook.com" not in (url or ""):
         return url, "", ""
-    mapa = _cargar_fb() if usar_cache else {}
-    if url in mapa and isinstance(mapa[url], dict):
+    mapa = cache("_fb.json") if usar_cache else {}
+    if isinstance(mapa.get(url), dict):
         m = mapa[url]
         return m.get("u") or url, m.get("t", ""), m.get("d", "")
-    final, titulo, desc = url, "", ""
     try:
         req = urllib.request.Request(url, headers={
             "User-Agent": UA_FB, "Accept-Language": "es-PE,es;q=0.9",
@@ -302,21 +293,10 @@ def resolver_facebook(url, timeout=25, usar_cache=True):
         with sin_proxy().open(req, timeout=timeout) as r:
             final = r.geturl() or url
             html = r.read(1_000_000).decode("utf-8", "replace")
-        titulo = _og(html, "title")
-        desc = _og(html, "description")
     except Exception:
         return url, "", ""
-    if usar_cache:
-        try:
-            mapa[url] = {"u": final, "t": titulo, "d": desc}
-            if len(mapa) > 2000:
-                mapa = dict(list(mapa.items())[-2000:])
-            tmp = _fb_cache_path() + ".tmp"
-            with open(tmp, "w", encoding="utf-8") as fh:
-                json.dump(mapa, fh, ensure_ascii=False)
-            os.replace(tmp, _fb_cache_path())
-        except (OSError, ValueError):
-            pass
+    titulo, desc = _og(html, "title"), _og(html, "description")
+    mapa[url] = {"u": final, "t": titulo, "d": desc}
     return final, titulo, desc
 
 
@@ -328,7 +308,7 @@ def es_fresco(fecha_raw, horizonte=HORIZONTE):
     f = parse_fecha(fecha_raw)
     if not f:
         return False
-    hoy = date.today()
+    hoy = hoy_lima()
     if f > hoy:
         return False
     if horizonte is None:

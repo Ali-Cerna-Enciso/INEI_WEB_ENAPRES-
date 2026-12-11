@@ -6,9 +6,7 @@ import time
 import urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from datetime import date
-
-from filtro import alerta_titulo, guardar_csv, load_taxonomy, norm, request, score
+from filtro import alerta_titulo, guardar_csv, hoy_lima, load_taxonomy, norm, request, score
 
 QUERY = '(ENAPRES OR "Encuesta Nacional de Programas Presupuestales") sourcelang:spanish'
 MAXREC = 75
@@ -16,7 +14,7 @@ MAXREC = 75
 
 def fetch():
     q = urllib.parse.quote_plus(QUERY)
-    ini = f"{date.today().year}0101000000"
+    ini = f"{hoy_lima().year}0101000000"
     url = (f"https://api.gdeltproject.org/api/v2/doc/doc?query={q}&mode=artlist"
            f"&maxrecords={MAXREC}&format=json&startdatetime={ini}&sort=datedesc")
     return json.loads(request(url, timeout=40).decode("utf-8", "replace"))

@@ -17,6 +17,8 @@ from zoneinfo import ZoneInfo
 import streamlit as st
 import streamlit.components.v1 as components
 
+import analitica
+
 DIR = Path(__file__).resolve().parent
 ROOT = DIR.parent if (DIR.parent / "monitoreo").exists() else DIR
 LIMA = ZoneInfo("America/Lima")
@@ -37,11 +39,9 @@ else:
     SIN_MONITOREO = False
 
 try:
-    import noticias_actualizar  # noqa: E402
     import noticias_corpus  # noqa: E402
-    import exportar_noticias  # noqa: E402
 except ImportError:
-    noticias_actualizar = noticias_corpus = exportar_noticias = None  # noqa: E402
+    noticias_corpus = None  # noqa: E402
 
 MARCAS = ("<!--ACTUALIZADO-->", "<!--/ACTUALIZADO-->")
 MESES = "ene feb mar abr may jun jul ago set oct nov dic".split()
@@ -54,6 +54,7 @@ NOMBRE_COLECTOR = {
     "youtube": "YouTube",
     "gdelt": "GDELT",
     "bing": "Bing News",
+    "academico": "Académico (OpenAlex)",
     "legacy": "Corrida anterior",
     "monitoreo": "Google News",
     "yt": "YouTube",
@@ -308,7 +309,7 @@ def _cargar_snapshot(mt: float = 0.0):
     except (OSError, ValueError):
         return {}, []
     items = list(snap.get("items") or [])
-    items.sort(key=lambda r: (r.get("fecha_pub") or "", -int(r.get("score") or 0)), reverse=True)
+    items.sort(key=lambda r: (r.get("fecha_pub") or "", int(r.get("score") or 0)), reverse=True)
     return snap, items
 
 
@@ -329,47 +330,8 @@ def _filtrar_snapshot(items, ventana):
             and (col is None or it.get("colector") == col)]
 
 
-@st.cache_data(ttl=600, show_spinner=False)
-def _cargar_noticias_snap(area: str, mt: float = 0.0) -> tuple[dict, list]:
-    try:
-        snap = json.loads(
-            (DIR / "datos_publicos" / f"noticias_{area}.json").read_text(encoding="utf-8")
-        )
-    except (OSError, ValueError):
-        return {}, []
-    items = list(snap.get("items") or [])
-    items.sort(key=lambda r: (r.get("fecha_pub") or "", r.get("titulo") or ""), reverse=True)
-    return snap, items
-
-
-def _filtrar_noticias(items, ventana, mes=""):
-    hoy = _hoy_lima()
-    out = []
-    for it in items:
-        if it.get("descartar"):
-            continue
-        f = (it.get("fecha_pub") or "")[:10]
-        if mes:
-            if f[:7] == mes:
-                out.append(it)
-            continue
-        if ventana == "Hoy":
-            corte = hoy.isoformat()
-        elif ventana == "Semana":
-            corte = (hoy - timedelta(days=6)).isoformat()
-        elif ventana == "Mes":
-            corte = (hoy - timedelta(days=29)).isoformat()
-        else:
-            corte = "2026-01-01"
-        if f >= corte:
-            out.append(it)
-    return out
-
-
-@st.cache_data(ttl=600, show_spinner=False)
+@st.cache_data(ttl=600, max_entries=6, show_spinner=False)
 def _corpus_noticias(area: str, ventana: str, mes: str, hoy: str) -> list:
-    if noticias_corpus is None:
-        return []
     if mes:
         return noticias_corpus.load_area(area, desde=f"{mes}-01", hasta=f"{mes}-31")
     if ventana == "Hoy":
@@ -381,11 +343,23 @@ def _corpus_noticias(area: str, ventana: str, mes: str, hoy: str) -> list:
     return noticias_corpus.load_area(area, desde="2026-01-01")
 
 
-def _items_noticias(area: str, ventana: str, mes: str = "") -> list:
-    if (not SIN_MONITOREO) and noticias_corpus is not None:
-        return _corpus_noticias(area, ventana, mes, _hoy_lima().isoformat())
-    _, items = _cargar_noticias_snap(area, _mtime(DIR / "datos_publicos" / f"noticias_{area}.json"))
-    return _filtrar_noticias(items, ventana, mes)
+def _clave_nota(it: dict) -> str:
+    return it.get("id") or it.get("url") or ""
+
+
+@st.cache_data(ttl=600, max_entries=6, show_spinner=False)
+def _grupo_de(area: str, ventana: str, mes: str, hoy: str) -> dict:
+    """Clave de nota -> índice de su grupo (mismo hecho, mismo día) dentro de la vista."""
+    items = _corpus_noticias(area, ventana, mes, hoy)
+    return {_clave_nota(items[i]): g
+            for g, idx in enumerate(analitica.agrupar(items)) for i in idx}
+
+
+def _catalogo_items() -> list:
+    try:
+        return json.loads((DIR / "datos" / "catalogo.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
 
 
 def _barra_actualizar(clave: str, snap: Path | None = None) -> bool:
@@ -440,12 +414,6 @@ def _correr_rastreo():
             bitacora.append("✓ Instantánea de menciones")
         except Exception as e:
             bitacora.append(f"⚠ Instantánea menciones: {e}")
-        try:
-            if exportar_noticias:
-                exportar_noticias.main()
-            bitacora.append("✓ Instantánea de noticias")
-        except Exception as e:
-            bitacora.append(f"⚠ Instantánea noticias: {e}")
         caja.markdown("\n\n".join(bitacora))
         st.success("Corpus actualizado. Lo ya guardado no se borra; solo entra lo nuevo.")
         st.rerun()
@@ -454,10 +422,12 @@ def _correr_rastreo():
 _POR_PAGINA = 30
 
 
-def _html_tarjeta(it: dict) -> str:
+def _html_tarjeta(it: dict, cubiertas: int = 1) -> str:
     badges = []
     if it.get("fecha_pub"):
         badges.append(f'<span class="en-badge b-fresco">{html.escape(it["fecha_pub"])}</span>')
+    if cubiertas > 1:
+        badges.append(f'<span class="en-badge b-hist">{cubiertas} notas del mismo hecho</span>')
     for t in (it.get("temas") or [])[:3]:
         badges.append(f'<span class="en-badge b-nuevo">{html.escape(str(t))}</span>')
     ubi = ", ".join(it.get("ubigeo") or [])
@@ -494,14 +464,8 @@ def _panel_noticias(area: str, titulo: str, caption: str, clave: str) -> bool:
         st.markdown(f"### {titulo}")
         st.caption(caption)
     with top2:
-        click = _barra_actualizar(
-            clave, DIR / "datos_publicos" / f"noticias_{area}.json")
-    meses = []
-    if (not SIN_MONITOREO) and noticias_corpus is not None:
-        meses = noticias_corpus.meses_guardados(area)
-    else:
-        _, crudos = _cargar_noticias_snap(area, _mtime(DIR / "datos_publicos" / f"noticias_{area}.json"))
-        meses = sorted({(it.get("fecha_pub") or "")[:7] for it in crudos if it.get("fecha_pub")})
+        click = _barra_actualizar(clave, noticias_corpus.indice_path())
+    meses = noticias_corpus.meses_guardados(area)
     ventana = st.radio(
         "Periodo (fecha de publicación)",
         ["Hoy", "Semana", "Mes", "Año 2026"],
@@ -540,7 +504,7 @@ def _panel_noticias(area: str, titulo: str, caption: str, clave: str) -> bool:
         else:
             st.info(f"Viendo el mes calendario **{mes_sel}**. "
                     "El periodo Hoy/Semana/Mes no se aplica.")
-    items = _items_noticias(area, ventana, mes_sel)
+    items = _corpus_noticias(area, ventana, mes_sel, _hoy_lima().isoformat())
     c1, c2, c3 = st.columns(3)
     c1.metric("Noticias", len(items))
     c2.metric("Días con hallazgo",
@@ -567,7 +531,10 @@ def _panel_noticias(area: str, titulo: str, caption: str, clave: str) -> bool:
             help="Delitos consumados ENAPRES (P424) o servicios básicos. "
                  "Sin intentos ni percepción de inseguridad.",
         )
-    firma = (ventana, mes_sel, f_sel, t_sel, q)
+    agrup = st.toggle("Agrupar notas del mismo hecho", value=True, key=f"ag_{clave}",
+                      help="Une en una tarjeta las notas del mismo día con títulos casi iguales "
+                           "(varios medios o la misma nota repetida).")
+    firma = (ventana, mes_sel, f_sel, t_sel, q, agrup)
     if st.session_state.get(f"firma_{clave}") != firma:
         st.session_state[f"firma_{clave}"] = firma
         st.session_state[f"pag_{clave}"] = 1
@@ -586,7 +553,16 @@ def _panel_noticias(area: str, titulo: str, caption: str, clave: str) -> bool:
             if q not in blob:
                 continue
         filtradas.append(it)
-    n = len(filtradas)
+    if agrup:
+        gid = _grupo_de(area, ventana, mes_sel, _hoy_lima().isoformat())
+        grupos: dict = {}
+        for it in filtradas:
+            grupos.setdefault(gid.get(_clave_nota(it)), []).append(it)
+        tarjetas = [(g[0], len(g)) for g in grupos.values()]
+    else:
+        tarjetas = [(it, 1) for it in filtradas]
+    n = len(tarjetas)
+    unidad = f"hechos ({len(filtradas)} notas)" if agrup else "noticias"
     if not items:
         if ventana == "Hoy" and not mes_sel:
             st.info(
@@ -598,6 +574,8 @@ def _panel_noticias(area: str, titulo: str, caption: str, clave: str) -> bool:
             st.info(f"Sin noticias en «{mes_sel or ventana}». "
                     "La primera corrida llena 2026; las siguientes solo agregan.")
         return click
+    with st.expander("Notas por departamento"):
+        analitica.vista_departamentos(filtradas)
     paginas = max(1, (n + _POR_PAGINA - 1) // _POR_PAGINA)
     pag = st.session_state.get(f"pag_{clave}", 1)
     try:
@@ -617,7 +595,7 @@ def _panel_noticias(area: str, titulo: str, caption: str, clave: str) -> bool:
                 except TypeError:
                     st.rerun()
         with p2:
-            st.caption(f"Página {pag} de {paginas} · {n} noticias")
+            st.caption(f"Página {pag} de {paginas} · {n} {unidad}")
         with p3:
             if st.button("Siguientes ▶", key=f"next_{clave}", disabled=pag >= paginas,
                          use_container_width=True):
@@ -627,10 +605,11 @@ def _panel_noticias(area: str, titulo: str, caption: str, clave: str) -> bool:
                 except TypeError:
                     st.rerun()
     st.markdown(
-        "".join(_html_tarjeta(it) for it in filtradas[(pag - 1) * _POR_PAGINA:pag * _POR_PAGINA]),
+        "".join(_html_tarjeta(it, k)
+                for it, k in tarjetas[(pag - 1) * _POR_PAGINA:pag * _POR_PAGINA]),
         unsafe_allow_html=True,
     )
-    st.caption(f"{min(n, pag * _POR_PAGINA)} de {n} ({mes_sel or ventana}).")
+    st.caption(f"{min(n, pag * _POR_PAGINA)} de {n} {unidad} ({mes_sel or ventana}).")
     if click:
         _correr_rastreo()
         return False
@@ -762,6 +741,11 @@ with tab_mon:
     else:
         st.caption(f"{n} mostradas ({ventana}).")
 
+    with st.expander("Eco mediático de las publicaciones INEI"):
+        anio = (_filtrar_snapshot(_SNAP_ITEMS, "Año 2026") if SIN_MONITOREO
+                else corpus.load_rango(desde="2026-01-01"))
+        analitica.vista_eco(_catalogo_items(), anio)
+
     dias = indice.get("dias") or []
     if dias:
         st.caption("Días en carpeta: " + " · ".join(
@@ -849,6 +833,14 @@ if tab_cargar is not None:
             if pw and not hmac.compare_digest(pw, str(token_cfg)):
                 st.error("Clave incorrecta: no se escribió nada.")
             elif pw:
+                pend = (corpus.read_json(corpus.DATOS / "catalogo_pendientes.json", {})
+                        or {}).get("pendientes") or []
+                if pend:
+                    st.warning(f"{len(pend)} producto(s) INEI publicados que no están en el catálogo:")
+                    for p in pend:
+                        pdf = f" · [PDF]({p['pdf']})" if p.get("pdf") else ""
+                        st.markdown(f"- {p['fecha']} · [{p['titulo']}]({p['pagina']}) · "
+                                    f"{p['tema']} / {p['tipo']}{pdf}")
                 opciones = _opciones_alta()
                 etiquetas = [x.get("label") or x.get("id") for x in opciones]
                 tipos = ["difusion", "boletin", "publicacion", "microdato"]
