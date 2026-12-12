@@ -1,6 +1,6 @@
 {
   "mes": "2026-02",
-  "actualizado": "2026-12-11 16:35",
+  "actualizado": "2026-12-12 06:17",
   "items": [
     {
       "id": "6fd861d9251bce4b",
@@ -597,6 +597,28 @@
       "agregado": "2026-09-18 12:30",
       "tipo_fuente": "Noticias/reportes",
       "descartar": false
+    },
+    {
+      "id": "0f4741cd3273cf4a",
+      "url": "https://www.infobae.com/video/peru/mancora-vecinos-sin-agua-potable-claman-por-ayuda-tras-inundaciones/cZcQdDjn/",
+      "url_canon": "https://www.infobae.com/video/peru/mancora-vecinos-sin-agua-potable-claman-por-ayuda-tras-inundaciones/cZcQdDjn",
+      "titulo": "Máncora: vecinos sin agua potable claman por ayuda tras inundaciones",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-02-25",
+      "fecha_hecho": null,
+      "snippet": "Las secuelas del huaico en Máncora son devastadoras. Los vecinos muestran sus viviendas en riesgo de colapso y vehículos atrapados en el fango, mientras exigen la presencia de maquinaria y la restituc ...",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:\"sin agua potable\" Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-12 06:17"
     },
     {
       "id": "14295e39580e18d3",
@@ -4050,5 +4072,5 @@
       "descartar": false
     }
   ],
-  "n": 175
+  "n": 176
 }
