@@ -1,6 +1,6 @@
 {
   "mes": "2026-02",
-  "actualizado": "2026-12-12 06:17",
+  "actualizado": "2026-12-12 23:37",
   "items": [
     {
       "id": "6fd861d9251bce4b",
@@ -2123,6 +2123,30 @@
       "descartar": false
     },
     {
+      "id": "f6a9ccccd3c96742",
+      "url": "https://www.infobae.com/peru/2026/02/16/corte-de-agua-de-sedapal-este-martes-17-en-al-menos-10-distritos-zonas-afectadas-y-horarios-en-los-que-no-habra-servicio-en-lima/",
+      "url_canon": "https://www.infobae.com/peru/2026/02/16/corte-de-agua-de-sedapal-este-martes-17-en-al-menos-10-distritos-zonas-afectadas-y-horarios-en-los-que-no-habra-servicio-en-lima",
+      "titulo": "Corte de agua de Sedapal este martes 17 en al menos 10 distritos: zonas afectadas y horarios en los que no habrá servicio en Lima",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-02-16",
+      "fecha_hecho": null,
+      "snippet": "La empresa estatal programó trabajos de mantenimiento y limpieza de reservorios que afectarán el suministro por lapsos de hasta ocho horas Por Camila Calderón El Servicio de Agua Potable y ...",
+      "temas": [
+        "Agua por red pública"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:Sedapal",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-12 23:37"
+    },
+    {
       "id": "05a6ba10a4a52586",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcDV4UzJHSWNSeWZSdFhaa0xhOXRSQzhQOU9wSWdfMXlDdmEyU2NRSTVDNGdhdWhTZEVfNU1SOGFEU0VCSDBGRW92Q2dnV3ZpTEtTMmgyLXktb1p6emZMRVI4YXo3MW9KOEhwOHA5YkRnRVJleG40UURNTERfN2VwM3pBZkNCeldiQnRJMExtMWVFRmhKSEVlT3BsQ1VGNG93VEY2VnZPbjRtakVKYnI4bWNGNTJvVFN0QXZUWWdkT1RhNDQwWU10d9IBzgFBVV95cUxOOGZWV1YwZENubmY0b0N2cU9XVHVTZUhLc3ZzaE81Z2ZWeUVuX3Q4RlFjTlhBQ0EzVVRoNlZIVjBhcDFKYXVrRnVhakVYaGxVOGtlZWtEaVMtdk9wdWo2MGZyb3Vnc3UtRlBCZ1lnMmxsYy11aWpFZE4tVUtLVzJfaXJSZDVyMmpQUGNHQktIYWh3NXBLZkZranhRdW5rZElwREstaUtSVUhSU2tIR050bzlXTWRvX3g4OUEwcmg0M05KTVFabmxPSlJ3bTBWdw?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcDV4UzJHSWNSeWZSdFhaa0xhOXRSQzhQOU9wSWdfMXlDdmEyU2NRSTVDNGdhdWhTZEVfNU1SOGFEU0VCSDBGRW92Q2dnV3ZpTEtTMmgyLXktb1p6emZMRVI4YXo3MW9KOEhwOHA5YkRnRVJleG40UURNTERfN2VwM3pBZkNCeldiQnRJMExtMWVFRmhKSEVlT3BsQ1VGNG93VEY2VnZPbjRtakVKYnI4bWNGNTJvVFN0QXZUWWdkT1RhNDQwWU10d9IBzgFBVV95cUxOOGZWV1YwZENubmY0b0N2cU9XVHVTZUhLc3ZzaE81Z2ZWeUVuX3Q4RlFjTlhBQ0EzVVRoNlZIVjBhcDFKYXVrRnVhakVYaGxVOGtlZWtEaVMtdk9wdWo2MGZyb3Vnc3UtRlBCZ1lnMmxsYy11aWpFZE4tVUtLVzJfaXJSZDVyMmpQUGNHQktIYWh3NXBLZkZranhRdW5rZElwREstaUtSVUhSU2tIR050bzlXTWRvX3g4OUEwcmg0M05KTVFabmxPSlJ3bTBWdw",
@@ -4072,5 +4096,5 @@
       "descartar": false
     }
   ],
-  "n": 176
+  "n": 177
 }

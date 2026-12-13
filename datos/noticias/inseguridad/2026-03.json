@@ -1,6 +1,6 @@
 {
   "mes": "2026-03",
-  "actualizado": "2026-12-11 16:34",
+  "actualizado": "2026-12-12 23:36",
   "items": [
     {
       "id": "5976149ac746b5b8",
@@ -540,6 +540,31 @@
       "agregado": "2026-09-18 12:28",
       "tipo_fuente": "Noticias/reportes",
       "descartar": false
+    },
+    {
+      "id": "35c355a8450e6e33",
+      "url": "https://www.infobae.com/peru/2026/03/29/policia-interviene-camioneta-que-trasladaba-mas-de-3000-cartuchos-de-dinamita-en-la-libertad-usados-por-bandas-de-extorsion-y-sicariato/",
+      "url_canon": "https://www.infobae.com/peru/2026/03/29/policia-interviene-camioneta-que-trasladaba-mas-de-3000-cartuchos-de-dinamita-en-la-libertad-usados-por-bandas-de-extorsion-y-sicariato",
+      "titulo": "Policía interviene camioneta que trasladaba más de 3.000 cartuchos de dinamita en La Libertad, usados por bandas de extorsión y sicariato",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-03-28",
+      "fecha_hecho": null,
+      "snippet": "Agentes de la Unidad de Carreteras lograron detener a dos presuntos miembros de la red criminal Los Topos de Quiruvilca, vinculados al transporte ilegal de dinamita en Huamachuco Por Valeria Mendoza ...",
+      "temas": [
+        "Extorsión",
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "La Libertad"
+      ],
+      "score": 5,
+      "query": "bing:sicariato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-12 23:36"
     },
     {
       "id": "459cde4a259e6dd8",
@@ -5948,5 +5973,5 @@
       "descartar": false
     }
   ],
-  "n": 263
+  "n": 264
 }
