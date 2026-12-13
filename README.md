@@ -37,9 +37,9 @@ Este repositorio es la cara pública de un trabajo más grande. Soy analista de 
 ### Hacia dónde va
 
 1. **Ahora: todo lo público de ENAPRES, junto.** Publicaciones, microdatos, menciones y noticias en un solo lugar, siempre al día.
-2. **Siguiente: indicadores.** Publicar en la web los indicadores de la encuesta. Además, convertir el monitoreo diario de noticias de **inseguridad** y **servicios básicos** (agua, saneamiento, electricidad y residuos) en indicadores propios por región y por tema. Al contrastarlos con los oficiales, sirven de señal temprana entre una publicación y la siguiente.
-3. **Después: otras encuestas.** Lo específico de ENAPRES (glosarios, plantillas y reglas de negocio) pasa a configuración. Así, el mismo motor de transcripción de campo, validación con LLM, consolidación y monitoreo sirve para otras encuestas de hogares.
-4. **Largo plazo: un hub abierto de lo público del INEI**, hecho de componentes documentados y reutilizables que cualquier oficina de estadística de la región pueda desplegar sin presupuesto. El objetivo es que haya mejores datos públicos, que salgan antes y que se pueda rastrear de dónde vienen.
+2. **Siguiente: indicadores.** Publicar en la web los indicadores de la encuesta. Además, convertir el monitoreo diario de noticias de **inseguridad** y **servicios básicos** (agua, saneamiento, electricidad y residuos) en indicadores propios por región y por tema. Al contrastarlos con los oficiales, sirven de señal temprana entre una publicación y la siguiente. ([#1](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/1), [#2](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/2), [#3](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/3))
+3. **Después: otras encuestas.** Lo específico de ENAPRES (glosarios, plantillas y reglas de negocio) pasa a configuración. Así, el mismo motor de transcripción de campo, validación con LLM, consolidación y monitoreo sirve para otras encuestas de hogares. ([#4](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/4))
+4. **Largo plazo: un hub abierto de lo público del INEI**, hecho de componentes documentados y reutilizables que cualquier oficina de estadística de la región pueda desplegar sin presupuesto. El objetivo es que haya mejores datos públicos, que salgan antes y que se pueda rastrear de dónde vienen. ([#5](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/5))
 
 ### Por qué Codex
 
@@ -159,6 +159,6 @@ Este proyecto consume exclusivamente información de acceso público proveniente
 
 ---
 
-## Licencia
+## Contribuir y licencia
 
-MIT. Ver [LICENSE](LICENSE).
+Cómo contribuir: [CONTRIBUTING.md](CONTRIBUTING.md). Historial de versiones: [CHANGELOG.md](CHANGELOG.md). Licencia MIT, ver [LICENSE](LICENSE).
