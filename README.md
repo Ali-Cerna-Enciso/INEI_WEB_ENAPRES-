@@ -129,7 +129,11 @@ Trabajo como analista de datos y automatización en el equipo de la ENAPRES. Est
 │   ├── queries/                        # Consultas de búsqueda por área
 │   └── fuentes/                        # Feeds RSS, medios y fuentes oficiales
 ├── .github/workflows/monitoreo.yml     # Automatización programada y manual en Actions
+├── .github/workflows/tests.yml         # Pruebas (pytest) en cada pull request
 ├── .streamlit/                         # Configuración y plantilla de secretos
+├── tests/                              # Pruebas de filtro, clasificación y analítica
+├── pytest.ini
+├── requirements-dev.txt                # Dependencias de desarrollo (pytest)
 └── requirements.txt
 ```
 
@@ -146,6 +150,10 @@ source .venv/bin/activate
 
 pip install -r requirements.txt
 streamlit run app.py
+
+# Pruebas
+pip install -r requirements-dev.txt
+pytest
 ```
 
 ### Variables de despliegue (opcional)
