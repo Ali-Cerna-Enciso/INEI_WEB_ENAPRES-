@@ -1,58 +1,57 @@
-# ENAPRES — Catálogo y Monitoreo Automatizado
+# ENAPRES Catalog & Monitor · Catálogo y Monitoreo Automatizado
 
-**[Demo en vivo → webenaprescatalogo.streamlit.app](https://webenaprescatalogo.streamlit.app/)**
+**[Live demo → webenaprescatalogo.streamlit.app](https://webenaprescatalogo.streamlit.app/)** · [Roadmap](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues?q=label%3Aroadmap) · [Changelog](CHANGELOG.md) · MIT
 
-Plataforma web y pipeline de datos automatizado para centralizar las publicaciones oficiales de la **Encuesta Nacional de Programas Presupuestales (ENAPRES)** del INEI (Perú), monitorear sus menciones en prensa, Estado, redes sociales y literatura académica, y dar seguimiento diario a noticias de seguridad ciudadana y servicios básicos.
+## Overview
 
-Opera de forma **100 % automatizada y sin APIs de pago** mediante colectores en Python estándar, ejecución programada en GitHub Actions (4 corridas diarias) y despliegue continuo en Streamlit Community Cloud.
+**What it is.** An open, fully automated data pipeline and web app that tracks everything public about **ENAPRES**, Peru's national household survey on budget programs, run by the National Institute of Statistics (INEI). It covers:
+
+- **Official outputs:** the catalog of official publications, an index of the 2010–2025 microdata modules, and alerts when INEI releases something new.
+- **Mentions of the survey** across 9 public sources: gob.pe, Peruvian media, RSS, Google News, Bing News, YouTube, GDELT and OpenAlex.
+- **Daily news on crime and basic services** (water, sanitation, electricity and waste). News items are classified with a taxonomy derived from the survey's own indicators, grouped by event and placed by department.
+
+**How it runs.** The collectors use only the Python standard library. GitHub Actions runs them four times a day and Streamlit Community Cloud serves the app. There are no paid APIs and hosting costs nothing. It has been live since September 2026.
+
+**Why it matters.** Official statistics are a public good, but survey outputs are scattered across portals and their public use is hard to follow. This project puts them in one place, keeps them current and always links to the original source.
+
+**Roadmap.**
+1. Publish the survey's headline indicators ([#1](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/1)).
+2. Turn the news monitoring into early-warning indicators on crime and basic services, checked against official figures ([#2](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/2), [#3](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/3)).
+3. Move the ENAPRES-specific parts into configuration so that other INEI household surveys can be tracked ([#4](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/4)).
+4. Grow into an open hub for the public outputs of INEI's surveys, built from parts that other statistics offices in Latin America can reuse ([#5](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/5)).
+
+**Maintenance priorities** (the public repo as it stands today):
+- **Tests and CI.** There are no automated tests yet. The plan is pytest coverage for the collectors, for deduplication and classification (`monitoreo/src/filtro.py`, `noticias_clasificar.py`) and for the analytics (`analitica.py`), run in CI before every deploy.
+- **Breakage triage.** Collectors break when a source changes its HTML or its feed, and each one has to be found and fixed quickly.
+- **Hardening.**
+  - Review the scheduled workflow, which has `contents: write`.
+  - Make HTML escaping consistent wherever scraped titles are rendered with `unsafe_allow_html`.
+  - Pin and audit the dependencies.
+- **Repository size.** The data history committed to git (about 180 MB) should move out of the main history.
+- **LLM classification at scale.** The new news-based indicators will need it, validated against hand-labelled samples.
+
+**Maintainer.** Ali Cerna, B.A. in Economics (PUCP), data and automation analyst on the ENAPRES team at INEI. I build and maintain this repository on my own as an independent project; it is not an official INEI product and uses only public information.
 
 ---
 
-## Visión: infraestructura abierta de IA para las encuestas del INEI
+## Resumen
 
-> **English summary.** This repository is the public front door of a set of AI and automation tools that I build and maintain alone while working as a data & automation analyst on **ENAPRES**, the national household survey on budget programs run by Peru's National Institute of Statistics (INEI). Today it puts everything public about ENAPRES in one place and refreshes it automatically four times a day. Next it will publish survey indicators and turn its daily news monitoring (crime and basic services) into new early-warning indicators. In the long run the goal is a single open hub for the public outputs of INEI's surveys, built from reusable parts (field-audio transcription, LLM validation of free-text answers, automated monitoring) that any statistics office in Latin America can deploy at zero cost. Behind it there is real production work: an AI-assisted field-supervision app used by survey staff across Peru, and an internal LLM validator that cut manual review by 70%.
+Plataforma web y flujo de datos automatizado que centraliza las publicaciones oficiales de la **Encuesta Nacional de Programas Presupuestales (ENAPRES)** del INEI (Perú). También monitorea las menciones de la encuesta en prensa, el Estado, redes sociales y literatura académica, y sigue a diario las noticias de seguridad ciudadana y de servicios básicos.
 
-Este repositorio es la cara pública de un trabajo más grande. Soy analista de datos y automatización en la **ENAPRES (INEI, Perú)** y, desde dentro de la operación de la encuesta, construyo y mantengo solo las herramientas con IA que la hacen más rápida y confiable. Aquí empieza a juntarse todo lo que es público.
-
-### Lo que ya funciona
-
-**Público**
-
-| Pieza | Qué hace |
-|---|---|
-| **Este repo** · [demo](https://webenaprescatalogo.streamlit.app/) | Catálogo oficial de ENAPRES, índice de microdatos 2010–2025, vigilante de nuevas publicaciones y monitoreo de menciones y noticias con 9 colectores. Corre solo 4 veces al día en GitHub Actions, sin APIs de pago. |
-| **Supervisión presencial con IA** · [Space en Hugging Face](https://huggingface.co/spaces/Aliyury/supervision-presencial) | El supervisor dicta el audio de la visita y Whisper (`large-v3-turbo`) lo transcribe. El informe oficial en Word se arma en el navegador y el encuestador lo firma desde su celular, conforme o con descargo. El informe llega solo al Drive de la encuesta. Lo usan supervisores y encuestadores de campo; aguantó 30 de 30 usuarios a la vez en pruebas de carga reales. Costo de operación: S/ 0. |
-| **Validador de delitos con LLM** · [repo](https://github.com/Ali-Cerna-Enciso/Enapres_Delitos_Clasificador_Validador_2026) | Primera versión pública, hoy desfasada. La versión interna que opera en la encuesta está bastante más avanzada (ver abajo). |
-
-**Interno** (en la operación de la encuesta; no se publica porque trabaja con datos protegidos por secreto estadístico)
-
-- **Validador semántico de delitos con LLM:** revisa a nivel nacional los relatos en texto libre contra la categoría marcada, con **90 % de precisión** sobre 1 761 casos reales. Redujo la revisión manual en **70 %**.
-- **Reportes de consistencia** desde los `.sav` de la encuesta: lo que tomaba días ahora sale en **18 minutos**.
-- **Boletín de Seguridad Ciudadana** automatizado en R (nacional, 28 ciudades y Lima Metropolitana): **50 % menos** tiempo de espera.
-- **Alertas tempranas** sobre indicadores de seguridad ciudadana por semestre móvil.
-- **Tabla interactiva de cruces** para el equipo de consistencia, con filtros geográficos (estilo REDATAM).
-- **Modelos de propensión** de victimización y de falta de agua, validados fuera de muestra.
-- **Bots y flujos automáticos:** subida de reportes desde el navegador, sincronización con Google Sheets, infografías y entregables generados solos.
+Funciona **100 % automatizada y sin APIs de pago**: colectores en Python estándar, 4 corridas diarias en GitHub Actions y despliegue continuo en Streamlit Community Cloud.
 
 ### Hacia dónde va
 
-1. **Ahora: todo lo público de ENAPRES, junto.** Publicaciones, microdatos, menciones y noticias en un solo lugar, siempre al día.
-2. **Siguiente: indicadores.** Publicar en la web los indicadores de la encuesta. Además, convertir el monitoreo diario de noticias de **inseguridad** y **servicios básicos** (agua, saneamiento, electricidad y residuos) en indicadores propios por región y por tema. Al contrastarlos con los oficiales, sirven de señal temprana entre una publicación y la siguiente. ([#1](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/1), [#2](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/2), [#3](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/3))
-3. **Después: otras encuestas.** Lo específico de ENAPRES (glosarios, plantillas y reglas de negocio) pasa a configuración. Así, el mismo motor de transcripción de campo, validación con LLM, consolidación y monitoreo sirve para otras encuestas de hogares. ([#4](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/4))
-4. **Largo plazo: un hub abierto de lo público del INEI**, hecho de componentes documentados y reutilizables que cualquier oficina de estadística de la región pueda desplegar sin presupuesto. El objetivo es que haya mejores datos públicos, que salgan antes y que se pueda rastrear de dónde vienen. ([#5](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/5))
+1. **Ahora: todo lo público de ENAPRES en un solo lugar.** Publicaciones, microdatos, menciones y noticias, siempre al día.
+2. **Siguiente: indicadores.**
+   - Publicar los indicadores de la encuesta ([#1](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/1)).
+   - Convertir el monitoreo de noticias de **inseguridad** y de **servicios básicos** en indicadores propios por región y tema. Contrastados con los oficiales, sirven de señal temprana entre una publicación y la siguiente ([#2](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/2), [#3](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/3)).
+3. **Después: otras encuestas.** Lo específico de ENAPRES (consultas, taxonomías y fuentes) pasa a configuración, para que el mismo motor sirva a otras encuestas de hogares ([#4](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/4)).
+4. **Largo plazo: un hub abierto** de la información pública de las encuestas del INEI, hecho de componentes reutilizables por otras oficinas de estadística de la región ([#5](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/5)).
 
-### Por qué Codex
+### Contexto
 
-Mantengo todo esto solo y en paralelo: un sistema en producción que usa personal de campo, pipelines que se rompen cuando cambia una fuente y la construcción de lo que sigue. Codex me permitiría:
-
-- revisar cada cambio antes de desplegarlo a producción;
-- escribir y mantener las pruebas;
-- auditar la seguridad de un sistema que toca información sensible;
-- y, sobre todo, convertir código escrito para una encuesta en componentes reutilizables para muchas.
-
-Los créditos de API servirían para clasificar con LLM las noticias que alimentarán los nuevos indicadores.
-
-> Proyecto personal e independiente. No es un producto oficial del INEI. Usa solo información pública y no publica microdatos ni datos personales.
+Trabajo como analista de datos y automatización en el equipo de la ENAPRES. Este repositorio es un proyecto personal e independiente: no es un producto oficial del INEI, usa solo información pública y no contiene microdatos ni datos personales. En [Enapres_Delitos_Clasificador_Validador_2026](https://github.com/Ali-Cerna-Enciso/Enapres_Delitos_Clasificador_Validador_2026) hay una versión pública temprana, hoy desactualizada, de un validador de texto libre con LLM.
 
 ---
 

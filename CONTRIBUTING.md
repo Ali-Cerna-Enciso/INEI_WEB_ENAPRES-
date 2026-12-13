@@ -1,10 +1,12 @@
 # Cómo contribuir
 
+> **English:** contributions are welcome. Open an issue first, then send a pull request against `main` explaining what changed and how you tested it. Only public data and no credentials. Issues and pull requests in English or Spanish are fine.
+
 Gracias por el interés. Este proyecto reúne y monitorea la información pública de la ENAPRES (INEI, Perú) y busca convertirse en una infraestructura abierta para las encuestas del INEI. Lo mantiene una sola persona, así que cualquier ayuda es bienvenida.
 
 ## Antes de empezar
 
-- Revisa los [issues abiertos](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues), sobre todo los marcados `roadmap` y `good first issue`.
+- Revisa los [issues abiertos](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues), en especial los que tienen la etiqueta `roadmap`.
 - Para algo nuevo, abre primero un issue que explique qué quieres cambiar y por qué.
 
 ## Flujo de trabajo
