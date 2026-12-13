@@ -8,6 +8,54 @@ Opera de forma **100 % automatizada y sin APIs de pago** mediante colectores en 
 
 ---
 
+## Visión: infraestructura abierta de IA para las encuestas del INEI
+
+> **English summary.** This repository is the public front door of a set of AI and automation tools that I build and maintain alone while working as a data & automation analyst on **ENAPRES**, the national household survey on budget programs run by Peru's National Institute of Statistics (INEI). Today it puts everything public about ENAPRES in one place and refreshes it automatically four times a day. Next it will publish survey indicators and turn its daily news monitoring (crime and basic services) into new early-warning indicators. In the long run the goal is a single open hub for the public outputs of INEI's surveys, built from reusable parts (field-audio transcription, LLM validation of free-text answers, automated monitoring) that any statistics office in Latin America can deploy at zero cost. Behind it there is real production work: an AI-assisted field-supervision app used by survey staff across Peru, and an internal LLM validator that cut manual review by 70%.
+
+Este repositorio es la cara pública de un trabajo más grande. Soy analista de datos y automatización en la **ENAPRES (INEI, Perú)** y, desde dentro de la operación de la encuesta, construyo y mantengo solo las herramientas con IA que la hacen más rápida y confiable. Aquí empieza a juntarse todo lo que es público.
+
+### Lo que ya funciona
+
+**Público**
+
+| Pieza | Qué hace |
+|---|---|
+| **Este repo** · [demo](https://webenaprescatalogo.streamlit.app/) | Catálogo oficial de ENAPRES, índice de microdatos 2010–2025, vigilante de nuevas publicaciones y monitoreo de menciones y noticias con 9 colectores. Corre solo 4 veces al día en GitHub Actions, sin APIs de pago. |
+| **Supervisión presencial con IA** · [Space en Hugging Face](https://huggingface.co/spaces/Aliyury/supervision-presencial) | El supervisor dicta el audio de la visita y Whisper (`large-v3-turbo`) lo transcribe. El informe oficial en Word se arma en el navegador y el encuestador lo firma desde su celular, conforme o con descargo. El informe llega solo al Drive de la encuesta. Lo usan supervisores y encuestadores de campo; aguantó 30 de 30 usuarios a la vez en pruebas de carga reales. Costo de operación: S/ 0. |
+| **Validador de delitos con LLM** · [repo](https://github.com/Ali-Cerna-Enciso/Enapres_Delitos_Clasificador_Validador_2026) | Primera versión pública, hoy desfasada. La versión interna que opera en la encuesta está bastante más avanzada (ver abajo). |
+
+**Interno** (en la operación de la encuesta; no se publica porque trabaja con datos protegidos por secreto estadístico)
+
+- **Validador semántico de delitos con LLM:** revisa a nivel nacional los relatos en texto libre contra la categoría marcada, con **90 % de precisión** sobre 1 761 casos reales. Redujo la revisión manual en **70 %**.
+- **Reportes de consistencia** desde los `.sav` de la encuesta: lo que tomaba días ahora sale en **18 minutos**.
+- **Boletín de Seguridad Ciudadana** automatizado en R (nacional, 28 ciudades y Lima Metropolitana): **50 % menos** tiempo de espera.
+- **Alertas tempranas** sobre indicadores de seguridad ciudadana por semestre móvil.
+- **Tabla interactiva de cruces** para el equipo de consistencia, con filtros geográficos (estilo REDATAM).
+- **Modelos de propensión** de victimización y de falta de agua, validados fuera de muestra.
+- **Bots y flujos automáticos:** subida de reportes desde el navegador, sincronización con Google Sheets, infografías y entregables generados solos.
+
+### Hacia dónde va
+
+1. **Ahora: todo lo público de ENAPRES, junto.** Publicaciones, microdatos, menciones y noticias en un solo lugar, siempre al día.
+2. **Siguiente: indicadores.** Publicar en la web los indicadores de la encuesta. Además, convertir el monitoreo diario de noticias de **inseguridad** y **servicios básicos** (agua, saneamiento, electricidad y residuos) en indicadores propios por región y por tema. Al contrastarlos con los oficiales, sirven de señal temprana entre una publicación y la siguiente.
+3. **Después: otras encuestas.** Lo específico de ENAPRES (glosarios, plantillas y reglas de negocio) pasa a configuración. Así, el mismo motor de transcripción de campo, validación con LLM, consolidación y monitoreo sirve para otras encuestas de hogares.
+4. **Largo plazo: un hub abierto de lo público del INEI**, hecho de componentes documentados y reutilizables que cualquier oficina de estadística de la región pueda desplegar sin presupuesto. El objetivo es que haya mejores datos públicos, que salgan antes y que se pueda rastrear de dónde vienen.
+
+### Por qué Codex
+
+Mantengo todo esto solo y en paralelo: un sistema en producción que usa personal de campo, pipelines que se rompen cuando cambia una fuente y la construcción de lo que sigue. Codex me permitiría:
+
+- revisar cada cambio antes de desplegarlo a producción;
+- escribir y mantener las pruebas;
+- auditar la seguridad de un sistema que toca información sensible;
+- y, sobre todo, convertir código escrito para una encuesta en componentes reutilizables para muchas.
+
+Los créditos de API servirían para clasificar con LLM las noticias que alimentarán los nuevos indicadores.
+
+> Proyecto personal e independiente. No es un producto oficial del INEI. Usa solo información pública y no publica microdatos ni datos personales.
+
+---
+
 ## Qué incluye la aplicación
 
 - **Catálogo oficial de productos:** boletines periódicos, publicaciones anuales, microdatos y documentos metodológicos del INEI agrupados por serie, con fechas verificadas en `gob.pe` y enlaces directos de descarga.
@@ -108,3 +156,9 @@ Para habilitar el alta de productos desde la interfaz o disparar el workflow de 
 ## Fuentes y alcance
 
 Este proyecto consume exclusivamente información de acceso público proveniente del INEI, `gob.pe`, medios periodísticos peruanos y OpenAlex, enlazando siempre a su fuente original. No almacena bases privadas ni credenciales; es una herramienta independiente de catalogación y seguimiento de información pública.
+
+---
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
