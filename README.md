@@ -2,6 +2,8 @@
 
 **[Live demo → webenaprescatalogo.streamlit.app](https://webenaprescatalogo.streamlit.app/)** · [Roadmap](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues?q=label%3Aroadmap) · [Changelog](CHANGELOG.md) · MIT
 
+[![tests](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/actions/workflows/tests.yml/badge.svg)](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/actions/workflows/tests.yml)
+
 ## Overview
 
 **What it is.** An open, fully automated data pipeline and web app that tracks everything public about **ENAPRES**, Peru's national household survey on budget programs, run by the National Institute of Statistics (INEI). It covers:
@@ -21,7 +23,7 @@
 4. Grow into an open hub for the public outputs of INEI's surveys, built from parts that other statistics offices in Latin America can reuse ([#5](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues/5)).
 
 **Maintenance priorities** (the public repo as it stands today):
-- **Tests and CI.** There are no automated tests yet. The plan is pytest coverage for the collectors, for deduplication and classification (`monitoreo/src/filtro.py`, `noticias_clasificar.py`) and for the analytics (`analitica.py`), run in CI before every deploy.
+- **Tests and CI.** A first pytest suite covers date parsing, deduplication, news classification and the analytics, and runs in CI on every pull request. Coverage of the network collectors is still missing.
 - **Breakage triage.** Collectors break when a source changes its HTML or its feed, and each one has to be found and fixed quickly.
 - **Hardening.**
   - Review the scheduled workflow, which has `contents: write`.

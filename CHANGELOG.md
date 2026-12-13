@@ -4,6 +4,9 @@ Los cambios relevantes del proyecto. El formato sigue [Keep a Changelog](https:/
 
 ## [Sin publicar]
 
+### Añadido
+- Pruebas con pytest (`tests/`) y workflow de CI (`tests.yml`).
+
 Lo planificado está en los [issues con la etiqueta `roadmap`](https://github.com/Ali-Cerna-Enciso/INEI_WEB_ENAPRES-/issues?q=label%3Aroadmap): indicadores de la encuesta, indicadores a partir de noticias y soporte para otras encuestas del INEI.
 
 ## [1.0.0] - 2026-12-13
