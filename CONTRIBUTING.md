@@ -14,7 +14,8 @@ Gracias por el interés. Este proyecto reúne y monitorea la información públi
 1. Haz un fork y crea una rama desde `main` (`fix/...`, `feat/...` o `docs/...`).
 2. Prueba en local:
    ```bash
-   pip install -r requirements.txt
+   pip install -r requirements.txt -r requirements-dev.txt
+   pytest
    streamlit run app.py
    python monitoreo/src/actualizar.py   # corrida de colectores
    ```
