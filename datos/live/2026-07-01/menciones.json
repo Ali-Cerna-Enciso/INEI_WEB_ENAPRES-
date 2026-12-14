@@ -25,14 +25,15 @@
     "fecha_pub": "2026-07-01",
     "fecha_pub_raw": "2026-07-01",
     "snippet": "La criminalidad y la inseguridad ciudadana constituyen problemas persistentes en el Perú, caracterizados por el incremento de la violencia homicida, las extorsiones y la preocupación de la población frente a la delincuen",
-    "score": 9,
+    "score": 10,
     "temas": [
+      "contexto",
       "seguridad",
       "sociales"
     ],
     "alerta": "",
     "del_dia": true,
     "nuevo": false,
-    "query": "openalex:ENAPRES"
+    "query": "openalex:\"Encuesta Nacional de Programas Presupuestales\""
   }
 ]

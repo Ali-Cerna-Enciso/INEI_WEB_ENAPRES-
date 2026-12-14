@@ -7,14 +7,15 @@
     "fecha_pub": "2026-11-17",
     "fecha_pub_raw": "2026-11-17",
     "snippet": "La presente investigación, desde un nivel exploratorio, analiza la inconsistencia entre el contenido del Plan para la Consolidación de la Reforma Procesal Penal (en adelante, el Plan) y el incremento de la criminalidad y",
-    "score": 4,
+    "score": 5,
     "temas": [
+      "contexto",
       "seguridad",
       "sociales"
     ],
     "alerta": "",
     "del_dia": true,
-    "nuevo": true,
-    "query": "openalex:ENAPRES"
+    "nuevo": false,
+    "query": "openalex:\"Encuesta Nacional de Programas Presupuestales\""
   }
 ]
