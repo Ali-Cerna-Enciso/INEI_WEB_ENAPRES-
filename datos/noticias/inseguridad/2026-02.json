@@ -1,6 +1,6 @@
 {
   "mes": "2026-02",
-  "actualizado": "2026-12-11 16:34",
+  "actualizado": "2026-12-14 00:41",
   "items": [
     {
       "id": "08be74dba74aeb1c",
@@ -2709,6 +2709,30 @@
       "descartar": false
     },
     {
+      "id": "8e580a63de513c41",
+      "url": "https://www.swissinfo.ch/spa/per%c3%ba-condena-secuestro-de-senadora-ind%c3%adgena-colombiana-y-apoya-acciones-de-su-liberaci%c3%b3n/90924008",
+      "url_canon": "https://www.swissinfo.ch/spa/per%c3%ba-condena-secuestro-de-senadora-ind%c3%adgena-colombiana-y-apoya-acciones-de-su-liberaci%c3%b3n/90924008",
+      "titulo": "Perú condena secuestro de senadora indígena colombiana y apoya acciones de su liberación",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-02-10",
+      "fecha_hecho": null,
+      "snippet": "Lima, 10 feb (EFE).- El Gobierno de Perú condenó este martes el secuestro de la senadora indígena colombiana Aida Quilcué, que estuvo retenida durante varias horas en el departamento del Cauca, en el ...",
+      "temas": [
+        "Secuestro"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Lima"
+      ],
+      "score": 3,
+      "query": "bing:secuestro Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-14 00:41"
+    },
+    {
       "id": "cbe8ffbb7b22ffd0",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVEkyb1JDZnY5c0JEVWkweXpQdWFzR0Z6WXdRMnMtN2hOQU1nSldDV1dIRS0tUkJJaUhWYTZHVFFnT0lyNF9lc29zVEx5RnNBdGpJbmNySmE2dGVDdnhlYUlmRS1HVHRBbWpURVZQS0Y5UlYzRzBJa0ZtR1dUdTg1amUzOW9pM25jdWhxeGRoUnRTLTdTV251VTdTZHl3a3NuWVF3N3ZLSmxsYWUyR2NGNU1rLWRQSnlhaHpWUnB0ajVsLVVHdnMxMkJLYkVuV2VNeGxfeHhETGVYLVdER1M5QUtfd9IB_gFBVV95cUxOT0JiY09FT0tvR3B4TDRLNnA5XzdSYThyS09QRlh2Z1JoSGZScVR4cjlvX05yTTFSM3YyWEliZmc4Y2pmLW56cWdOZW9STHhtekZybDJlTjBMWkxUMG9YV0NMM2VMekZnOEVxQTFMRkFDalUzWUtaNWNtZUtTeHFlZzJNbG5TZ3N6Q3Y0NVk5T2hiaEJOcTN2bDg4dVJwNkJsZ0JqaDVlMTJrVHhVRUxuN1lBN2UxdThtMGFWN3JJMlJ5QUY4OUF1Y2VOdThBcmEtNFVVQjRjSEVmOHQzZ09vQ25HUUpBWFI5S0lrMFRQeDJaSFpVMDFLaTNNYnJJUQ?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVEkyb1JDZnY5c0JEVWkweXpQdWFzR0Z6WXdRMnMtN2hOQU1nSldDV1dIRS0tUkJJaUhWYTZHVFFnT0lyNF9lc29zVEx5RnNBdGpJbmNySmE2dGVDdnhlYUlmRS1HVHRBbWpURVZQS0Y5UlYzRzBJa0ZtR1dUdTg1amUzOW9pM25jdWhxeGRoUnRTLTdTV251VTdTZHl3a3NuWVF3N3ZLSmxsYWUyR2NGNU1rLWRQSnlhaHpWUnB0ajVsLVVHdnMxMkJLYkVuV2VNeGxfeHhETGVYLVdER1M5QUtfd9IB_gFBVV95cUxOT0JiY09FT0tvR3B4TDRLNnA5XzdSYThyS09QRlh2Z1JoSGZScVR4cjlvX05yTTFSM3YyWEliZmc4Y2pmLW56cWdOZW9STHhtekZybDJlTjBMWkxUMG9YV0NMM2VMekZnOEVxQTFMRkFDalUzWUtaNWNtZUtTeHFlZzJNbG5TZ3N6Q3Y0NVk5T2hiaEJOcTN2bDg4dVJwNkJsZ0JqaDVlMTJrVHhVRUxuN1lBN2UxdThtMGFWN3JJMlJ5QUY4OUF1Y2VOdThBcmEtNFVVQjRjSEVmOHQzZ09vQ25HUUpBWFI5S0lrMFRQeDJaSFpVMDFLaTNNYnJJUQ",
@@ -4438,5 +4462,5 @@
       "descartar": false
     }
   ],
-  "n": 196
+  "n": 197
 }

@@ -1,6 +1,6 @@
 {
   "mes": "2026-07",
-  "actualizado": "2026-12-11 16:35",
+  "actualizado": "2026-12-14 00:42",
   "items": [
     {
       "id": "bcbc1d8bcd603fca",
@@ -4451,6 +4451,31 @@
       "descartar": false
     },
     {
+      "id": "7aae93434ddbb50d",
+      "url": "https://www.infobae.com/peru/2026/07/07/obras-en-el-rimac-dejan-viviendas-inundadas-por-aniego-vecinos-preocupados-por-los-danos-en-sus-hogares/",
+      "url_canon": "https://www.infobae.com/peru/2026/07/07/obras-en-el-rimac-dejan-viviendas-inundadas-por-aniego-vecinos-preocupados-por-los-danos-en-sus-hogares",
+      "titulo": "Obras en el Rímac dejan viviendas inundadas por aniego: vecinos preocupados por los daños en sus hogares",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-07-07",
+      "fecha_hecho": null,
+      "snippet": "Los vecinos reportaron que el agua ingresó por varias horas a sus viviendas tras la rotura de una tubería durante obras, causando daños en muebles, electrodomésticos y estructuras Por Valeria Mendoza ...",
+      "temas": [
+        "Alcantarillado"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Rímac",
+        "Rimac"
+      ],
+      "score": 3,
+      "query": "bing:aniego Perú",
+      "area": "servicios",
+      "cluster_id": null,
+      "agregado": "2026-12-14 00:42"
+    },
+    {
       "id": "f921626f87efa4e6",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRVVQY0liQWZRVmx4b1F2SWRBVllWTG4xRmVyaXpoSTBpVlJVcTBWSDhYdjdpbWhNM3lNb0RlbHcyX1M3MHZNZGRsVy1FMHpUTlI0QXdrX2pXdXlPa0JYQnlYQnJyNzZ0b1lDanhoNWdfTlhUbFBOQ3BUYUxSTGJTQVlkNENYR2JSNXJBT3ZFUkV6Ul84QXRsZnV6Q1hqT1hleEI3OW45WGR6Q0p4andDS0oycFk5emMwMS1fTTB3NVctellNa1dBRnVyQW1pMHprbmVZSEoyM0vSAfMBQVVfeXFMUGtlR1VIckhiZGZBN1VNWWdfWXZNNWF1LTh2NktDeDJDdVlFdy1ZWTFxalRwZTBNLURVS3c2dUJqWS1xWHB4YTNPQWVpUmdYQ2c0dzF1cDl5S0dGTThOOVVwX01ZMGN0OENpeTVVcVZiN3UzWVlGLU52MTE4b3pSd2t6UTc5VWRoakJpbjlZajZKcHFPNE4xMXBUdDhsdnowWW9KWDVDTnJ5V2NwNWVlQkZwS19iS3hNNDdoUElnbHdTT1BlTk1tSzl0LTZZOHJJTXU0dHpIZDdzVGhZTkxkcDRXQktySVl5TTBYOHU1emUxbEhv?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRVVQY0liQWZRVmx4b1F2SWRBVllWTG4xRmVyaXpoSTBpVlJVcTBWSDhYdjdpbWhNM3lNb0RlbHcyX1M3MHZNZGRsVy1FMHpUTlI0QXdrX2pXdXlPa0JYQnlYQnJyNzZ0b1lDanhoNWdfTlhUbFBOQ3BUYUxSTGJTQVlkNENYR2JSNXJBT3ZFUkV6Ul84QXRsZnV6Q1hqT1hleEI3OW45WGR6Q0p4andDS0oycFk5emMwMS1fTTB3NVctellNa1dBRnVyQW1pMHprbmVZSEoyM0vSAfMBQVVfeXFMUGtlR1VIckhiZGZBN1VNWWdfWXZNNWF1LTh2NktDeDJDdVlFdy1ZWTFxalRwZTBNLURVS3c2dUJqWS1xWHB4YTNPQWVpUmdYQ2c0dzF1cDl5S0dGTThOOVVwX01ZMGN0OENpeTVVcVZiN3UzWVlGLU52MTE4b3pSd2t6UTc5VWRoakJpbjlZajZKcHFPNE4xMXBUdDhsdnowWW9KWDVDTnJ5V2NwNWVlQkZwS19iS3hNNDdoUElnbHdTT1BlTk1tSzl0LTZZOHJJTXU0dHpIZDdzVGhZTkxkcDRXQktySVl5TTBYOHU1emUxbEhv",
@@ -5680,5 +5705,5 @@
       "descartar": false
     }
   ],
-  "n": 239
+  "n": 240
 }

@@ -1,6 +1,6 @@
 {
   "mes": "2026-11",
-  "actualizado": "2026-12-13 22:52",
+  "actualizado": "2026-12-14 00:41",
   "items": [
     {
       "id": "e6417e4a95d6e148",
@@ -10287,9 +10287,7 @@
         "Homicidio / sicariato"
       ],
       "descartar": false,
-      "ubigeo": [
-        "Arequipa"
-      ],
+      "ubigeo": [],
       "score": 3,
       "query": "feed:DiarioCorreo",
       "area": "inseguridad",
@@ -27098,6 +27096,28 @@
       "area": "inseguridad",
       "cluster_id": null,
       "agregado": "2026-11-19 15:49"
+    },
+    {
+      "id": "a4d4d899365d3fe1",
+      "url": "https://www.elobservador.com.uy/bbc-news-mundo/investigue-el-asesinato-mi-padre-y-desafio-la-version-oficial-un-episodio-clave-la-historia-peru-n6064279",
+      "url_canon": "https://www.elobservador.com.uy/bbc-news-mundo/investigue-el-asesinato-mi-padre-y-desafio-la-version-oficial-un-episodio-clave-la-historia-peru-n6064279",
+      "titulo": "Investigué el asesinato de mi padre y desafío la versión oficial de un episodio clave de la historia de Perú",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-11-17",
+      "fecha_hecho": null,
+      "snippet": "Octavio Infante fue uno de los ocho periodistas asesinados el 26 de enero de 1983 en la remota comunidad andina de Uchuraccay, a más de 4.000 metros de altura, cuando intentaban llegar a zonas ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:asesinato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-14 00:41"
     },
     {
       "id": "7e5c9d6a2a297105",
@@ -53012,5 +53032,5 @@
       "agregado": "2026-11-01 19:54"
     }
   ],
-  "n": 2325
+  "n": 2326
 }

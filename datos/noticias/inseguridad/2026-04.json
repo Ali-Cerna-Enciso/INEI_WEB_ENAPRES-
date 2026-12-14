@@ -1,6 +1,6 @@
 {
   "mes": "2026-04",
-  "actualizado": "2026-12-11 16:34",
+  "actualizado": "2026-12-14 00:41",
   "items": [
     {
       "id": "0cac60cdfebbc9e7",
@@ -3285,6 +3285,28 @@
       "descartar": false
     },
     {
+      "id": "e18d78da97c02d02",
+      "url": "https://peru21.pe/peru/piura-asaltan-prestamista-gota-gota-cuando-exigia-dinero-mujer-video/",
+      "url_canon": "https://peru21.pe/peru/piura-asaltan-prestamista-gota-gota-cuando-exigia-dinero-mujer-video",
+      "titulo": "¿Karma instantáneo? Asaltan a prestamista 'gota a gota' cuando exigía dinero a mujer (VIDEO)",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-04-09",
+      "fecha_hecho": null,
+      "snippet": "Minutos antes, el cobrador había llegado en su motocicleta hasta la vivienda de una mujer para exigir el pago diario, una rutina que repetía constantemente en la zona. Mientras esperaba, revisaba su ...",
+      "temas": [
+        "Extorsión"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:\"gota a gota\" Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-14 00:41"
+    },
+    {
       "id": "b0c7e94c49234d62",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFlWUi1FVnprNW5PVmtaSTFqd2RIZHJER1doVXRqRVZnVTBfTW1FWkNTWHYtRDhfcGNpTTFSMkRQU2IwWjFOTGFQVWs0ZXNKLWV2VmhHSGg4NU1uRXZkOTVvcEw0eDE1cVV6aGRGaGlnR2pMMDNHUVIySUxfdHdLck5yYlZvUkdwMk9nMGVIVHRCNTBHaWfSAZsBQVVfeXFMTXBTb3NBTDVVWWxTaWd3WVdDazQweWM4bGFrTGhncWY3U2xxQnNFV2JXSVVBaXdhX2YtYUt4eWFlT2tDN3NrODI2c3Zjdy0wWDhhQmVpU091eWR5RTFoWlQ1aTU3XzkyWnlpVDB6YkVzVUI2ekR6eTJPUEd0cWJlam15UjZRdXNlYUQ2Zmt4WE00b1YxUlJrYU9paDQ?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbFlWUi1FVnprNW5PVmtaSTFqd2RIZHJER1doVXRqRVZnVTBfTW1FWkNTWHYtRDhfcGNpTTFSMkRQU2IwWjFOTGFQVWs0ZXNKLWV2VmhHSGg4NU1uRXZkOTVvcEw0eDE1cVV6aGRGaGlnR2pMMDNHUVIySUxfdHdLck5yYlZvUkdwMk9nMGVIVHRCNTBHaWfSAZsBQVVfeXFMTXBTb3NBTDVVWWxTaWd3WVdDazQweWM4bGFrTGhncWY3U2xxQnNFV2JXSVVBaXdhX2YtYUt4eWFlT2tDN3NrODI2c3Zjdy0wWDhhQmVpU091eWR5RTFoWlQ1aTU3XzkyWnlpVDB6YkVzVUI2ekR6eTJPUEd0cWJlam15UjZRdXNlYUQ2Zmt4WE00b1YxUlJrYU9paDQ",
@@ -3606,6 +3628,28 @@
       "agregado": "2026-09-18 12:28",
       "tipo_fuente": "Noticias/reportes",
       "descartar": true
+    },
+    {
+      "id": "f752c7febfab40b6",
+      "url": "https://www.cnnchile.com/mundo/las-consecuencias-del-secuestro-en-peru/",
+      "url_canon": "https://www.cnnchile.com/mundo/las-consecuencias-del-secuestro-en-peru",
+      "titulo": "Las consecuencias del secuestro en Perú",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-04-08",
+      "fecha_hecho": null,
+      "snippet": "Luego de seis días de secuestro, los 36 trabajadores peruanos lograron escapar de la captura del grupo guerrillero Sendero Luminoso. El rescate se llevó a cabo, gracias al trabajo de las Fuerzas ...",
+      "temas": [
+        "Secuestro"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 3,
+      "query": "bing:secuestro Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-14 00:41"
     },
     {
       "id": "36f3d464c6e1617f",
@@ -5153,5 +5197,5 @@
       "descartar": false
     }
   ],
-  "n": 226
+  "n": 228
 }
