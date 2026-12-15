@@ -345,7 +345,7 @@ def guardar_csv(prefix, rows, outdir=None):
     os.makedirs(dest, exist_ok=True)
     out = os.path.join(dest, f"{prefix}_{datetime.now():%Y%m%d}.csv")
     with open(out, "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=COLS)
+        w = csv.DictWriter(f, fieldnames=COLS, extrasaction="ignore")
         w.writeheader()
         w.writerows(rows)
     return out

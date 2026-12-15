@@ -48,6 +48,7 @@ MESES = "ene feb mar abr may jun jul ago set oct nov dic".split()
 NOMBRE_COLECTOR = {
     "oficial": "Difusión OTD",
     "gobpe": "gob.pe / INEI",
+    "gobpe_estado": "gob.pe / Estado",
     "medios": "Prensa y redes",
     "gnews": "Google News",
     "feeds": "Feeds RSS",
@@ -55,6 +56,7 @@ NOMBRE_COLECTOR = {
     "gdelt": "GDELT",
     "bing": "Bing News",
     "academico": "Académico (OpenAlex)",
+    "repositorios": "Académico (Repositorios)",
     "legacy": "Corrida anterior",
     "monitoreo": "Google News",
     "yt": "YouTube",
@@ -112,7 +114,7 @@ def _lanzar_gha() -> tuple[bool, str]:
 _REDES_HOSTS = (
     "facebook.com", "fb.com", "instagram.com", "x.com", "twitter.com",
     "tiktok.com", "youtube.com", "youtu.be", "t.me", "telegram.me",
-    "whatsapp.com", "threads.net",
+    "whatsapp.com", "threads.net", "linkedin.com", "reddit.com",
 )
 TIPO_NOTICIAS = "Noticias/reportes"
 TIPO_REDES = "Redes sociales"
@@ -727,6 +729,10 @@ with tab_mon:
             badges.append('<span class="en-badge b-nuevo">OTD</span>')
         if it.get("fecha_pub"):
             badges.append(f'<span class="en-badge b-fresco">{it["fecha_pub"]}</span>')
+        if it.get("doc_tipo"):
+            badges.append(f'<span class="en-badge b-hist">{html.escape(str(it["doc_tipo"]))}</span>')
+        if it.get("match_fulltext"):
+            badges.append('<span class="en-badge b-hist" title="Mención detectada dentro del PDF o texto completo">En texto completo</span>')
         if it.get("alerta"):
             badges.append(f'<span class="en-badge b-alerta">{html.escape(it["alerta"])}</span>')
         temas = ", ".join(it.get("temas") or []) or "sin tema"
@@ -734,14 +740,18 @@ with tab_mon:
         snip = html.escape(it.get("snippet") or "")
         fuente = html.escape(it.get("fuente") or "?")
         url = html.escape(it.get("url") or "#", quote=True)
+        pdf_url = html.escape(it.get("pdf_url") or "", quote=True)
         fecha = html.escape(it.get("fecha_pub") or it.get("fecha_pub_raw") or "sin fecha")
         via = html.escape(NOMBRE_COLECTOR.get(it.get("colector") or "", it.get("colector") or ""))
+        enlaces = f"<a href='{url}' target='_blank' rel='noopener'>Abrir ↗</a>"
+        if pdf_url:
+            enlaces += f" &nbsp;·&nbsp; <a href='{pdf_url}' target='_blank' rel='noopener'>PDF ↗</a>"
         st.markdown(
             f"<div class='en-card'><h4>{titulo}</h4>"
             f"<div class='en-meta'>{''.join(badges)} {fuente} · "
             f"{fecha} · {temas} · {via}</div>"
             + (f"<p class='en-snip'>{snip}</p>" if snip else "")
-            + f"<a href='{url}' target='_blank' rel='noopener'>Abrir ↗</a></div>",
+            + f"{enlaces}</div>",
             unsafe_allow_html=True,
         )
     if not items:
@@ -754,8 +764,10 @@ with tab_mon:
     with st.expander("Eco mediático de las publicaciones INEI"):
         anio = (_filtrar_snapshot(_SNAP_ITEMS, "Año 2026") if SIN_MONITOREO
                 else corpus.load_rango(desde="2026-01-01"))
-        analitica.vista_eco(_catalogo_items(),
-                            [m for m in anio if m.get("colector") != "academico"])
+        analitica.vista_eco(
+            _catalogo_items(),
+            [m for m in anio if m.get("colector") not in {"academico", "repositorios"}],
+        )
 
     dias = indice.get("dias") or []
     if dias:

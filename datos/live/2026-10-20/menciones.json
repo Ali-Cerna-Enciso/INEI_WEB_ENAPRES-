@@ -16,6 +16,8 @@
     "alerta": "",
     "del_dia": true,
     "nuevo": true,
-    "query": "openalex:\"Encuesta Nacional de Programas Presupuestales\""
+    "query": "openalex:\"Encuesta Nacional de Programas Presupuestales\"",
+    "doc_tipo": "Artículo",
+    "match_fulltext": true
   }
 ]

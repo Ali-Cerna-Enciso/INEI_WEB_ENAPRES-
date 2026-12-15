@@ -190,6 +190,121 @@ def recolectar():
     return rows
 
 
+_SLUG_RE = re.compile(r"/institucion/([a-z0-9_-]+)/", re.I)
+
+
+def _href_pagina(item: dict) -> str:
+    """Prefiere el enlace de ficha en gob.pe sobre action_url (que en informes es el PDF)."""
+    raw = item.get("url") or ""
+    m = HREF.search(raw)
+    if m:
+        h = htmlmod.unescape(m.group(1)).strip()
+        if h.startswith("http"):
+            return h
+        if h.startswith("/"):
+            return GOB + h
+    return _href(item)
+
+
+def _entidad_slug(url: str) -> str:
+    m = _SLUG_RE.search(url or "")
+    return m.group(1).lower() if m else ""
+
+
+def _buscar_json_estado(contenido: str, term: str, anio: int, max_hojas: int = 5):
+    """Consulta JSON directa de gob.pe sin filtro de institución, ordenada por reciente."""
+    out, vistos = [], set()
+    for sheet in range(1, max_hojas + 1):
+        url = (f"{GOB}/busquedas?contenido[]={contenido}"
+               f"&term={urllib.parse.quote_plus(term)}&sort_by=recent")
+        if sheet > 1:
+            url += f"&sheet={sheet}"
+        try:
+            raw = request(url, timeout=30, headers={"Accept": "application/json"})
+            data = json.loads(raw.decode("utf-8", "replace"))
+            filas = ((data.get("data") or {}).get("attributes") or {}).get("results") or []
+        except Exception as e:
+            print(f"[AVISO] gob.pe estado falló ({contenido} p.{sheet}): {e}")
+            break
+        if not filas:
+            break
+        mas_antiguo = True
+        for item in filas:
+            if not isinstance(item, dict):
+                continue
+            href = _href_pagina(item)
+            if not href or href in vistos:
+                continue
+            vistos.add(href)
+            fecha = parse_fecha(item.get("publication") or "")
+            if fecha and fecha.year >= anio:
+                mas_antiguo = False
+                out.append((href, fecha, item))
+        if mas_antiguo:
+            break
+        time.sleep(PAUSA)
+    return out
+
+
+def recolectar_estado():
+    """Reúso estatal de ENAPRES: notas de otros ministerios y publicaciones en gob.pe."""
+    ancla, temas, excl = load_taxonomy()
+    anio = hoy_lima().year
+    notas = cache("_gobpe.json")
+    seen, rows = set(), []
+    for contenido, doc_tipo in (("noticias", ""), ("publicaciones", "Publicación")):
+        for href, fecha, item in _buscar_json_estado(contenido, '"ENAPRES"', anio):
+            slug = _entidad_slug(href)
+            # Las noticias del propio INEI ya las recoge recolectar().
+            if contenido == "noticias" and slug == "inei":
+                continue
+            tit = (item.get("name_with_parent") or "").strip()
+            desc_lista = clean_html(item.get("content") or "")
+            cuerpo, snippet = desc_lista, desc_lista[:220]
+            if href not in notas:
+                try:
+                    notas[href] = list(leer_nota(href))
+                    time.sleep(PAUSA)
+                except Exception as e:
+                    print(f"[AVISO] no se abrió {href}: {e}")
+            snippet_p, cuerpo_p = notas.get(href) or ("", "")
+            if cuerpo_p:
+                cuerpo = cuerpo_p
+            if snippet_p:
+                snippet = snippet_p
+            nt, nd = norm(tit), norm(cuerpo)
+            r = score(nt, nd, ancla, temas, excl)
+            if r is None:
+                continue
+            s, cats, veto = r
+            key = norm(href)
+            if key in seen:
+                continue
+            seen.add(key)
+            alert = ";".join(x for x in (veto, alerta_titulo(nt)) if x)
+            entidad = slug.upper() if slug else "Estado"
+            action_url = (item.get("action_url") or "").strip()
+            pdf_url = action_url if action_url.lower().endswith(".pdf") and action_url != href else ""
+            row = {
+                "fecha_pub": fecha.isoformat(),
+                "fuente": f"gob.pe/{entidad}",
+                "titulo": tit,
+                "snippet": _snip_con_ancla(cuerpo or snippet, ancla)[:220],
+                "url": href,
+                "query": f"gob.pe:{contenido}-estado",
+                "score": s,
+                "temas": ";".join(cats),
+                "alerta_ruido": alert,
+            }
+            if doc_tipo:
+                row["doc_tipo"] = doc_tipo
+            if pdf_url:
+                row["pdf_url"] = pdf_url
+            rows.append(row)
+    rows.sort(key=lambda r: (r["fecha_pub"], r["score"]), reverse=True)
+    return rows
+
+
 def main():
     rows = recolectar()
     out = guardar_csv("gobpe", rows)

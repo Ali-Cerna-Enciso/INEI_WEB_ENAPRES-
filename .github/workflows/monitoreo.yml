@@ -22,6 +22,7 @@ jobs:
     env:
       CORRER_NOTICIAS: ${{ (github.event_name != 'schedule' || contains(fromJSON('["17 12 * * *","17 15 * * *","17 21 * * *","50 4 * * *"]'), github.event.schedule)) && '1' || '0' }}
       SOLO_NOTICIAS: ${{ github.event.schedule == '17 15 * * *' && '1' || '0' }}
+      CORRER_LENTOS: ${{ (github.event_name != 'schedule' || github.event.schedule == '17 12 * * *') && '1' || '0' }}
       NOTICIAS_SIN_GDELT: "1"
     steps:
       - uses: actions/checkout@v5

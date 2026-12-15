@@ -14,7 +14,24 @@
     "alerta": "",
     "del_dia": true,
     "nuevo": true,
-    "query": "openalex:ENAPRES"
+    "query": "openalex:ENAPRES",
+    "pdf_url": "https://zenodo.org/records/21270335/files/Mollan_2026_recorded_crime_reported_crime_Peru_EN.pdf",
+    "doc_tipo": "Artículo"
+  },
+  {
+    "titulo": "Recorded Crime, Reported Crime: Measured Underreporting and the (Un)Identifiability of Peru States-of-Emergency Effect on Crime",
+    "url": "https://doi.org/10.5281/zenodo.21266741",
+    "fuente": "OpenAIRE/Zenodo",
+    "colector": "repositorios",
+    "fecha_pub": "2026-07-08",
+    "fecha_pub_raw": "2026-07-08",
+    "snippet": "Working paper (English + Spanish versions included). Governments evaluate mano-dura security policies against recorded crime, but recorded crime is a censored, endogenous measurement: whether a victim files a police comp",
+    "score": 1,
+    "temas": [],
+    "alerta": "",
+    "del_dia": true,
+    "nuevo": true,
+    "query": "openaire:ENAPRES"
   },
   {
     "titulo": "How Much of Peru Official Crime Trend Survives Endogenous Underreporting? A Partial-Identification Evaluation of the 2024-2026 States of Emergency",
@@ -29,7 +46,10 @@
     "alerta": "",
     "del_dia": true,
     "nuevo": true,
-    "query": "openalex:ENAPRES"
+    "query": "openalex:ENAPRES",
+    "pdf_url": "https://zenodo.org/records/21250896/files/Mollan_2026_states_of_emergency_underreporting_Peru_v1.pdf",
+    "doc_tipo": "Artículo",
+    "match_fulltext": true
   },
   {
     "titulo": "INEI exhorta a la población a no dejarse engañar por falsos empadronadores",
@@ -50,5 +70,22 @@
     "del_dia": true,
     "nuevo": false,
     "query": "gob.pe:noticias-inei"
+  },
+  {
+    "titulo": "Recorded Crime, Reported Crime: Measured Underreporting and Partial Identification of the States-of-Emergency Effect on Crime in Peru (2024-2026)",
+    "url": "https://doi.org/10.5281/zenodo.21261523",
+    "fuente": "OpenAIRE/Zenodo",
+    "colector": "repositorios",
+    "fecha_pub": "2026-07-08",
+    "fecha_pub_raw": "2026-07-08",
+    "snippet": "Working paper (English + Spanish versions included). Governments evaluate mano-dura security policies against recorded crime, but recorded crime is a censored, endogenous measurement: whether a victim files a police comp",
+    "score": 2,
+    "temas": [
+      "sociales"
+    ],
+    "alerta": "",
+    "del_dia": true,
+    "nuevo": false,
+    "query": "openaire:ENAPRES"
   }
 ]

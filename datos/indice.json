@@ -1,9 +1,17 @@
 {
-  "actualizado": "2026-12-15 10:29",
+  "actualizado": "2026-12-15 17:42",
   "max_live": 31,
   "dias": [
     {
       "dia": "2026-12-15",
+      "n": 0,
+      "n_del_dia": 0,
+      "n_nuevo": 0,
+      "actualizado": "",
+      "colectores": {}
+    },
+    {
+      "dia": "2026-12-11",
       "n": 0,
       "n_del_dia": 0,
       "n_nuevo": 0,
@@ -66,8 +74,20 @@
           "ok": true
         },
         "academico": {
-          "n": 29,
-          "crudo": 29,
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
           "error": "",
           "ok": true
         }
@@ -249,8 +269,20 @@
           "ok": true
         },
         "academico": {
-          "n": 29,
-          "crudo": 29,
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
           "error": "",
           "ok": true
         }
@@ -314,11 +346,38 @@
       }
     },
     {
+      "dia": "2026-11-06",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 17:42",
+      "colectores": {
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
       "dia": "2026-11-05",
       "n": 1,
       "n_del_dia": 1,
       "n_nuevo": 1,
-      "actualizado": "2026-12-15 10:29",
+      "actualizado": "2026-12-15 17:42",
       "colectores": {
         "oficial": {
           "n": 9,
@@ -369,8 +428,20 @@
           "ok": true
         },
         "academico": {
-          "n": 29,
-          "crudo": 29,
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
           "error": "",
           "ok": true
         }
@@ -381,7 +452,7 @@
       "n": 1,
       "n_del_dia": 1,
       "n_nuevo": 1,
-      "actualizado": "2026-12-15 10:29",
+      "actualizado": "2026-12-15 17:42",
       "colectores": {
         "oficial": {
           "n": 9,
@@ -432,8 +503,20 @@
           "ok": true
         },
         "academico": {
-          "n": 29,
-          "crudo": 29,
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
           "error": "",
           "ok": true
         }
@@ -633,7 +716,7 @@
       "n": 1,
       "n_del_dia": 1,
       "n_nuevo": 1,
-      "actualizado": "2026-12-15 10:29",
+      "actualizado": "2026-12-15 17:42",
       "colectores": {
         "oficial": {
           "n": 9,
@@ -684,8 +767,20 @@
           "ok": true
         },
         "academico": {
-          "n": 29,
-          "crudo": 29,
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
           "error": "",
           "ok": true
         }
@@ -810,8 +905,20 @@
           "ok": true
         },
         "academico": {
-          "n": 29,
-          "crudo": 29,
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
           "error": "",
           "ok": true
         }
@@ -822,7 +929,7 @@
       "n": 1,
       "n_del_dia": 1,
       "n_nuevo": 1,
-      "actualizado": "2026-12-15 10:29",
+      "actualizado": "2026-12-15 17:42",
       "colectores": {
         "oficial": {
           "n": 9,
@@ -873,8 +980,20 @@
           "ok": true
         },
         "academico": {
-          "n": 29,
-          "crudo": 29,
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
           "error": "",
           "ok": true
         }
@@ -885,7 +1004,7 @@
       "n": 1,
       "n_del_dia": 1,
       "n_nuevo": 1,
-      "actualizado": "2026-12-15 10:29",
+      "actualizado": "2026-12-15 17:42",
       "colectores": {
         "oficial": {
           "n": 9,
@@ -936,8 +1055,20 @@
           "ok": true
         },
         "academico": {
-          "n": 29,
-          "crudo": 29,
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
           "error": "",
           "ok": true
         }
@@ -948,7 +1079,7 @@
       "n": 2,
       "n_del_dia": 2,
       "n_nuevo": 2,
-      "actualizado": "2026-12-15 10:29",
+      "actualizado": "2026-12-15 17:42",
       "colectores": {
         "oficial": {
           "n": 9,
@@ -999,8 +1130,20 @@
           "ok": true
         },
         "academico": {
-          "n": 29,
-          "crudo": 29,
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
           "error": "",
           "ok": true
         }
@@ -1008,10 +1151,10 @@
     },
     {
       "dia": "2026-09-01",
-      "n": 1,
-      "n_del_dia": 1,
-      "n_nuevo": 1,
-      "actualizado": "2026-12-15 10:29",
+      "n": 2,
+      "n_del_dia": 2,
+      "n_nuevo": 2,
+      "actualizado": "2026-12-15 17:42",
       "colectores": {
         "oficial": {
           "n": 9,
@@ -1062,8 +1205,20 @@
           "ok": true
         },
         "academico": {
-          "n": 29,
-          "crudo": 29,
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
           "error": "",
           "ok": true
         }
@@ -1322,6 +1477,60 @@
       }
     },
     {
+      "dia": "2026-08-19",
+      "n": 1,
+      "n_del_dia": 1,
+      "n_nuevo": 1,
+      "actualizado": "2026-12-15 17:42",
+      "colectores": {
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
+      "dia": "2026-07-31",
+      "n": 6,
+      "n_del_dia": 6,
+      "n_nuevo": 6,
+      "actualizado": "2026-12-15 17:42",
+      "colectores": {
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "academico": {
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
+          "error": "",
+          "ok": true
+        }
+      }
+    },
+    {
       "dia": "2026-07-21",
       "n": 3,
       "n_del_dia": 3,
@@ -1512,10 +1721,10 @@
     },
     {
       "dia": "2026-07-08",
-      "n": 3,
-      "n_del_dia": 3,
-      "n_nuevo": 2,
-      "actualizado": "2026-12-15 10:29",
+      "n": 5,
+      "n_del_dia": 5,
+      "n_nuevo": 3,
+      "actualizado": "2026-12-15 17:42",
       "colectores": {
         "gobpe": {
           "n": 9,
@@ -1566,8 +1775,20 @@
           "ok": true
         },
         "academico": {
-          "n": 29,
-          "crudo": 29,
+          "n": 31,
+          "crudo": 31,
+          "error": "",
+          "ok": true
+        },
+        "gobpe_estado": {
+          "n": 13,
+          "crudo": 13,
+          "error": "",
+          "ok": true
+        },
+        "repositorios": {
+          "n": 3,
+          "crudo": 3,
           "error": "",
           "ok": true
         }
@@ -1635,261 +1856,37 @@
           "ok": true
         }
       }
-    },
+    }
+  ],
+  "archivo": [
     {
       "dia": "2026-07-01",
-      "n": 2,
-      "n_del_dia": 2,
-      "n_nuevo": 1,
-      "actualizado": "2026-12-15 10:29",
-      "colectores": {
-        "oficial": {
-          "n": 9,
-          "crudo": 9,
-          "error": "",
-          "ok": true
-        },
-        "gobpe": {
-          "n": 9,
-          "crudo": 9,
-          "error": "",
-          "ok": true
-        },
-        "medios": {
-          "n": 25,
-          "crudo": 25,
-          "error": "",
-          "ok": true
-        },
-        "gnews": {
-          "n": 3,
-          "crudo": 3,
-          "error": "",
-          "ok": true
-        },
-        "feeds": {
-          "n": 0,
-          "crudo": 0,
-          "error": "",
-          "ok": true
-        },
-        "youtube": {
-          "n": 0,
-          "crudo": 5,
-          "error": "",
-          "ok": true
-        },
-        "gdelt": {
-          "n": 0,
-          "crudo": 0,
-          "error": "",
-          "ok": true
-        },
-        "bing": {
-          "n": 2,
-          "crudo": 2,
-          "error": "",
-          "ok": true
-        },
-        "academico": {
-          "n": 29,
-          "crudo": 29,
-          "error": "",
-          "ok": true
-        }
-      }
+      "n": 3,
+      "archivo": "2026-07-01.jsonl.gz",
+      "bytes": 831,
+      "archivado": "2026-12-15 17:42"
     },
     {
       "dia": "2026-06-12",
       "n": 4,
-      "n_del_dia": 4,
-      "n_nuevo": 2,
-      "actualizado": "2026-12-15 10:29",
-      "colectores": {
-        "gobpe": {
-          "n": 9,
-          "crudo": 9,
-          "error": "",
-          "ok": true
-        },
-        "oficial": {
-          "n": 9,
-          "crudo": 9,
-          "error": "",
-          "ok": true
-        },
-        "medios": {
-          "n": 25,
-          "crudo": 25,
-          "error": "",
-          "ok": true
-        },
-        "gnews": {
-          "n": 3,
-          "crudo": 3,
-          "error": "",
-          "ok": true
-        },
-        "feeds": {
-          "n": 0,
-          "crudo": 0,
-          "error": "",
-          "ok": true
-        },
-        "youtube": {
-          "n": 0,
-          "crudo": 5,
-          "error": "",
-          "ok": true
-        },
-        "gdelt": {
-          "n": 0,
-          "crudo": 0,
-          "error": "",
-          "ok": true
-        },
-        "bing": {
-          "n": 2,
-          "crudo": 2,
-          "error": "",
-          "ok": true
-        },
-        "academico": {
-          "n": 29,
-          "crudo": 29,
-          "error": "",
-          "ok": true
-        }
-      }
+      "archivo": "2026-06-12.jsonl.gz",
+      "bytes": 1722,
+      "archivado": "2026-12-15 17:42"
     },
     {
       "dia": "2026-06-01",
       "n": 1,
-      "n_del_dia": 1,
-      "n_nuevo": 1,
-      "actualizado": "2026-12-15 10:29",
-      "colectores": {
-        "oficial": {
-          "n": 9,
-          "crudo": 9,
-          "error": "",
-          "ok": true
-        },
-        "gobpe": {
-          "n": 9,
-          "crudo": 9,
-          "error": "",
-          "ok": true
-        },
-        "medios": {
-          "n": 25,
-          "crudo": 25,
-          "error": "",
-          "ok": true
-        },
-        "gnews": {
-          "n": 3,
-          "crudo": 3,
-          "error": "",
-          "ok": true
-        },
-        "feeds": {
-          "n": 0,
-          "crudo": 0,
-          "error": "",
-          "ok": true
-        },
-        "youtube": {
-          "n": 0,
-          "crudo": 5,
-          "error": "",
-          "ok": true
-        },
-        "gdelt": {
-          "n": 0,
-          "crudo": 0,
-          "error": "",
-          "ok": true
-        },
-        "bing": {
-          "n": 2,
-          "crudo": 2,
-          "error": "",
-          "ok": true
-        },
-        "academico": {
-          "n": 29,
-          "crudo": 29,
-          "error": "",
-          "ok": true
-        }
-      }
+      "archivo": "2026-06-01.jsonl.gz",
+      "bytes": 539,
+      "archivado": "2026-12-15 17:42"
     },
     {
       "dia": "2026-05-18",
       "n": 1,
-      "n_del_dia": 1,
-      "n_nuevo": 1,
-      "actualizado": "2026-12-15 10:29",
-      "colectores": {
-        "oficial": {
-          "n": 9,
-          "crudo": 9,
-          "error": "",
-          "ok": true
-        },
-        "gobpe": {
-          "n": 9,
-          "crudo": 9,
-          "error": "",
-          "ok": true
-        },
-        "medios": {
-          "n": 25,
-          "crudo": 25,
-          "error": "",
-          "ok": true
-        },
-        "gnews": {
-          "n": 3,
-          "crudo": 3,
-          "error": "",
-          "ok": true
-        },
-        "feeds": {
-          "n": 0,
-          "crudo": 0,
-          "error": "",
-          "ok": true
-        },
-        "youtube": {
-          "n": 0,
-          "crudo": 5,
-          "error": "",
-          "ok": true
-        },
-        "gdelt": {
-          "n": 0,
-          "crudo": 0,
-          "error": "",
-          "ok": true
-        },
-        "bing": {
-          "n": 2,
-          "crudo": 2,
-          "error": "",
-          "ok": true
-        },
-        "academico": {
-          "n": 29,
-          "crudo": 29,
-          "error": "",
-          "ok": true
-        }
-      }
-    }
-  ],
-  "archivo": [
+      "archivo": "2026-05-18.jsonl.gz",
+      "bytes": 304,
+      "archivado": "2026-12-15 17:42"
+    },
     {
       "dia": "2026-05-15",
       "n": 4,
@@ -1964,8 +1961,15 @@
       "dia": "2026-04-01",
       "n": 2,
       "archivo": "2026-04-01.jsonl.gz",
-      "bytes": 1392,
-      "archivado": "2026-12-15 10:29"
+      "bytes": 1490,
+      "archivado": "2026-12-15 17:42"
+    },
+    {
+      "dia": "2026-03-27",
+      "n": 1,
+      "archivo": "2026-03-27.jsonl.gz",
+      "bytes": 395,
+      "archivado": "2026-12-15 17:42"
     },
     {
       "dia": "2026-03-23",
@@ -1975,18 +1979,25 @@
       "archivado": "2026-12-15 10:29"
     },
     {
+      "dia": "2026-03-20",
+      "n": 1,
+      "archivo": "2026-03-20.jsonl.gz",
+      "bytes": 427,
+      "archivado": "2026-12-15 17:42"
+    },
+    {
       "dia": "2026-03-18",
       "n": 1,
       "archivo": "2026-03-18.jsonl.gz",
-      "bytes": 392,
-      "archivado": "2026-12-15 10:29"
+      "bytes": 452,
+      "archivado": "2026-12-15 17:42"
     },
     {
       "dia": "2026-03-16",
-      "n": 5,
+      "n": 6,
       "archivo": "2026-03-16.jsonl.gz",
-      "bytes": 1518,
-      "archivado": "2026-12-15 10:29"
+      "bytes": 1859,
+      "archivado": "2026-12-15 17:42"
     },
     {
       "dia": "2026-03-11",
@@ -1997,10 +2008,10 @@
     },
     {
       "dia": "2026-02-11",
-      "n": 2,
+      "n": 3,
       "archivo": "2026-02-11.jsonl.gz",
-      "bytes": 773,
-      "archivado": "2026-12-15 10:29"
+      "bytes": 1058,
+      "archivado": "2026-12-15 17:42"
     },
     {
       "dia": "2026-01-30",
@@ -2020,8 +2031,8 @@
       "dia": "2026-01-21",
       "n": 3,
       "archivo": "2026-01-21.jsonl.gz",
-      "bytes": 1057,
-      "archivado": "2026-12-15 10:29"
+      "bytes": 1141,
+      "archivado": "2026-12-15 17:42"
     },
     {
       "dia": "2026-01-19",
@@ -2039,10 +2050,10 @@
     },
     {
       "dia": "2026-01-01",
-      "n": 12,
+      "n": 14,
       "archivo": "2026-01-01.jsonl.gz",
-      "bytes": 2269,
-      "archivado": "2026-12-15 10:29"
+      "bytes": 2979,
+      "archivado": "2026-12-15 17:42"
     }
   ]
 }

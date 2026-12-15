@@ -1,5 +1,26 @@
 [
   {
+    "titulo": "Acceso a los Servicios Básicos en el Perú  - año móvil: Julio 2025 - Junio 2026",
+    "url": "https://www.gob.pe/institucion/inei/informes-publicaciones/8546395-acceso-a-los-servicios-basicos-en-el-peru-ano-movil-julio-2025-junio-2026",
+    "fuente": "gob.pe/INEI",
+    "colector": "gobpe_estado",
+    "fecha_pub": "2026-09-01",
+    "fecha_pub_raw": "2026-09-01",
+    "snippet": "la Encuesta Nacional de Programas Presupuestales (ENAPRES), antes denominada Encuesta Nacional de Programas Estratégicos.",
+    "score": 7,
+    "temas": [
+      "basicos",
+      "contexto",
+      "sociales"
+    ],
+    "alerta": "",
+    "del_dia": true,
+    "nuevo": true,
+    "query": "gob.pe:publicaciones-estado",
+    "pdf_url": "https://cdn.www.gob.pe/uploads/document/file/10549639/8546395-acceso-a-los-servicios-basicos-en-el-peru-ano-movil-julio-2025-junio-2026.pdf",
+    "doc_tipo": "Publicación"
+  },
+  {
     "titulo": "Modelo Prolab: Movilidad activa",
     "url": "http://hdl.handle.net/20.500.12404/35444",
     "fuente": "OpenAlex/Communities in DSpace (Pontifical Catholic University of Peru)",
@@ -16,6 +37,9 @@
     "alerta": "",
     "del_dia": true,
     "nuevo": true,
-    "query": "openalex:\"Encuesta Nacional de Programas Presupuestales\""
+    "query": "openalex:\"Encuesta Nacional de Programas Presupuestales\"",
+    "pdf_url": "https://tesis.pucp.edu.pe/bitstreams/61489d24-0f75-4196-a52b-d0eff5ae5d6e/download",
+    "doc_tipo": "Tesis",
+    "match_fulltext": true
   }
 ]

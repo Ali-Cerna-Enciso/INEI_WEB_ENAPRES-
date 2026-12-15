@@ -32,6 +32,13 @@ QUERIES_RED = {
     "youtube.com": (
         "ENAPRES site:youtube.com",
     ),
+    "linkedin.com": (
+        '"ENAPRES" (INEI OR Perú OR encuesta) site:linkedin.com',
+        'site:linkedin.com "Encuesta Nacional de Programas Presupuestales"',
+    ),
+    "reddit.com": (
+        '"ENAPRES" (INEI OR Perú) site:reddit.com',
+    ),
 }
 
 

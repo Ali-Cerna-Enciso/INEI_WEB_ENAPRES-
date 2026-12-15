@@ -131,9 +131,22 @@ minsa.gob.pe | MINSA |
 mef.gob.pe | MEF |
 webinei.inei.gob.pe | WebINEI |
 
+# --- Think tanks y centros de investigación ---
+ipe.org.pe | IPE |
+comexperu.org.pe | ComexPerú |
+grade.org.pe | GRADE |
+iep.org.pe | IEP |
+cies.org.pe | CIES |
+bcrp.gob.pe | BCRP |
+propuestaciudadana.org.pe | Propuesta Ciudadana |
+videnza.org | Videnza |
+limacomovamos.org | Lima Cómo Vamos |
+
 [redes]
 facebook.com | Facebook | INEI: facebook.com/INEIpaginaOficial (Google indexa; pfbid/share a menudo piden login)
 x.com | X | INEI: @INEI_oficial (API de pago: solo lo que Google indexó)
 instagram.com | Instagram | (login wall: solo lo indexado)
 tiktok.com | TikTok | Solo #ENAPRES o el nombre largo; ENAPRES suelto en TikTok trae ruido
 youtube.com | YouTube | (RSS + yt_search.py)
+linkedin.com | LinkedIn | Anclado a INEI/Perú/encuesta para evitar ruido de "en Après"
+reddit.com | Reddit | Hilos sobre datos INEI/ENAPRES en Perú

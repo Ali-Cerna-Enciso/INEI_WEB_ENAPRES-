@@ -89,7 +89,7 @@ def item_desde_fila(row: dict, colector: str, _corrida: str, urls_previos: set[s
     if fecha.year < hoy.year:
         return None
     temas = [t for t in (row.get("temas") or "").split(";") if t]
-    return {
+    it = {
         "titulo": titulo,
         "url": url,
         "fuente": (row.get("fuente") or "").strip(),
@@ -104,6 +104,22 @@ def item_desde_fila(row: dict, colector: str, _corrida: str, urls_previos: set[s
         "nuevo": norm_url(url) not in urls_previos,
         "query": row.get("query") or "",
     }
+    for extra in ("pdf_url", "doc_tipo", "match_fulltext"):
+        val = row.get(extra)
+        if val:
+            it[extra] = val
+    return it
+
+
+def _fusionar_meta(prev: dict, nuevo: dict) -> dict:
+    """Si ganan en score reemplaza; si empatan, completa metadatos opcionales."""
+    if int(nuevo.get("score") or 0) > int(prev.get("score") or 0):
+        return nuevo
+    out = dict(prev)
+    for k in ("pdf_url", "doc_tipo", "match_fulltext"):
+        if nuevo.get(k) and not out.get(k):
+            out[k] = nuevo[k]
+    return out
 
 
 def _dedup(items: list[dict]) -> list[dict]:
@@ -111,8 +127,7 @@ def _dedup(items: list[dict]) -> list[dict]:
     for it in items:
         key = titulo_clave(it.get("titulo", ""), it.get("fuente", "")) or norm_url(it["url"])
         prev = best.get(key)
-        if prev is None or it["score"] > prev["score"]:
-            best[key] = it
+        best[key] = it if prev is None else _fusionar_meta(prev, it)
     out = list(best.values())
     out.sort(key=lambda r: (not r.get("nuevo"), -r["score"], r.get("fuente") or ""))
     return out
@@ -124,8 +139,7 @@ def merge_dia(dia_iso: str, nuevos: list[dict], colectores_extra: dict | None = 
     for it in existentes + nuevos:
         key = titulo_clave(it.get("titulo", ""), it.get("fuente", "")) or norm_url(it.get("url", ""))
         prev = best.get(key)
-        if prev is None or int(it.get("score") or 0) > int(prev.get("score") or 0):
-            best[key] = it
+        best[key] = it if prev is None else _fusionar_meta(prev, it)
     items = _dedup(list(best.values()))
     cols = dict(meta.get("colectores") or {})
     if colectores_extra:
@@ -211,18 +225,24 @@ def _archivar(dia_iso: str) -> Path:
     items = read_json(carpeta / "menciones.json", [])
     ARCHIVO.mkdir(parents=True, exist_ok=True)
     dest = ARCHIVO / f"{dia_iso}.jsonl.gz"
-    compactos = [{
-        "dia": dia_iso,
-        "titulo": it.get("titulo", ""),
-        "url": it.get("url", ""),
-        "fuente": it.get("fuente", ""),
-        "colector": it.get("colector", ""),
-        "fecha_pub": it.get("fecha_pub", ""),
-        "score": it.get("score", 0),
-        "temas": it.get("temas") or [],
-        "snippet": (it.get("snippet") or "")[:200],
-        "alerta": it.get("alerta") or "",
-    } for it in items]
+    compactos = []
+    for it in items:
+        c = {
+            "dia": dia_iso,
+            "titulo": it.get("titulo", ""),
+            "url": it.get("url", ""),
+            "fuente": it.get("fuente", ""),
+            "colector": it.get("colector", ""),
+            "fecha_pub": it.get("fecha_pub", ""),
+            "score": it.get("score", 0),
+            "temas": it.get("temas") or [],
+            "snippet": (it.get("snippet") or "")[:200],
+            "alerta": it.get("alerta") or "",
+        }
+        for extra in ("pdf_url", "doc_tipo", "match_fulltext"):
+            if it.get(extra):
+                c[extra] = it[extra]
+        compactos.append(c)
     # Una mención tardía recrea el día en live; al rotarlo de nuevo se suma a lo
     # ya archivado en vez de reemplazarlo.
     urls = {c["url"] for c in compactos}

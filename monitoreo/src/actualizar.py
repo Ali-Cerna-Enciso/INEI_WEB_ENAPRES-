@@ -24,12 +24,14 @@ import medios_fetch  # noqa: E402
 import noticias_actualizar  # noqa: E402
 import oficial_fetch  # noqa: E402
 import openalex_fetch  # noqa: E402
+import repositorios_fetch  # noqa: E402
 import rss_fetch  # noqa: E402
 import yt_search  # noqa: E402
 
 COLECTORES = (
     ("oficial", oficial_fetch.recolectar),
     ("gobpe", gobpe_fetch.recolectar),
+    ("gobpe_estado", gobpe_fetch.recolectar_estado),
     ("medios", medios_fetch.recolectar),
     ("gnews", rss_fetch.recolectar),
     ("feeds", feed_poll.recolectar),
@@ -37,7 +39,11 @@ COLECTORES = (
     ("gdelt", gdelt_fetch.recolectar),
     ("bing", bing_fetch.recolectar),
     ("academico", openalex_fetch.recolectar),
+    ("repositorios", repositorios_fetch.recolectar),
 )
+
+# Fuentes de ritmo diario (académico / publicaciones estatales): bastan 1 vez al día.
+COLECTORES_LENTOS = frozenset({"academico", "repositorios", "gobpe_estado"})
 
 
 def correr(dia: str | None = None, solo: list[str] | None = None, on_paso=None,
@@ -50,9 +56,14 @@ def correr(dia: str | None = None, solo: list[str] | None = None, on_paso=None,
         resultado = {"meta": {"n": 0, "dias_tocados": [], "solo_noticias": True}}
     else:
         elegidos = {s.strip().lower() for s in (solo or []) if s.strip()}
+        correr_lentos = os.environ.get("CORRER_LENTOS", "1").strip().lower() not in (
+            "0", "false", "no")
         por_colector = {}
         for nombre, fn in COLECTORES:
             if elegidos and nombre not in elegidos:
+                continue
+            if not elegidos and not correr_lentos and nombre in COLECTORES_LENTOS:
+                print(f"SKIP {nombre}: corrida rápida (CORRER_LENTOS=0)")
                 continue
             if on_paso:
                 on_paso(nombre, "inicio")

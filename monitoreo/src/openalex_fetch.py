@@ -10,8 +10,20 @@ from filtro import alerta_titulo, guardar_csv, hoy_lima, load_taxonomy, norm, re
 
 API = "https://api.openalex.org/works"
 QUERIES = ["ENAPRES", '"Encuesta Nacional de Programas Presupuestales"']
-CAMPOS = ("id,doi,display_name,publication_date,primary_location,"
-          "abstract_inverted_index,authorships")
+CAMPOS = ("id,doi,display_name,publication_date,type,primary_location,"
+          "open_access,abstract_inverted_index,authorships")
+MAILTO = os.environ.get("OPENALEX_MAILTO", "monitoreo-enapres@users.noreply.github.com")
+
+TIPOS_DOC = {
+    "article": "Artículo",
+    "review": "Revisión",
+    "preprint": "Preprint",
+    "dissertation": "Tesis",
+    "report": "Informe",
+    "book-chapter": "Capítulo",
+    "book": "Libro",
+    "dataset": "Dataset",
+}
 
 
 def fetch(query):
@@ -21,6 +33,7 @@ def fetch(query):
         "sort": "publication_date:desc",
         "per-page": "100",
         "select": CAMPOS,
+        "mailto": MAILTO,
     }
     url = API + "?" + urllib.parse.urlencode(params)
     return json.loads(request(url, timeout=40).decode("utf-8", "replace")).get("results") or []
@@ -40,7 +53,15 @@ def es_peruano(work, texto_norm):
             return True
         if any(i.get("country_code") == "PE" for i in a.get("institutions") or []):
             return True
-    return any(w in texto_norm for w in ("peru", "inei"))
+    return any(w in texto_norm for w in ("peru", "inei", "lima", "mininter", "minsa", "midis"))
+
+
+def _pdf_url(work, loc):
+    pdf = (loc.get("pdf_url") or "").strip()
+    if pdf:
+        return pdf
+    oa = (work.get("open_access") or {}).get("oa_url") or ""
+    return oa.strip() if oa.strip().lower().endswith(".pdf") else ""
 
 
 def recolectar():
@@ -68,17 +89,36 @@ def recolectar():
             # catalanes, latín medieval); solo se confía en ella si el trabajo es peruano.
             if not es_peruano(w, f"{nt} {nd} {norm(fuente)}"):
                 continue
-            # El ancla está en el texto completo, que no viene en la respuesta; se
-            # agrega para que score() aplique solo temas y vetos.
+            ancla_visible = any(a in nt or a in nd for a in ancla)
+            # El ancla puede estar solo en el texto completo (PDF), que no viene en la
+            # respuesta; se agrega para que score() aplique temas y vetos.
             r = score(nt, nd + " " + norm(q.strip('"')), ancla, temas, excl)
             if r is None or not titulo or not url:
                 continue
             s, cats, veto = r
             alert = ";".join(x for x in (veto, alerta_titulo(nt)) if x)
-            rows.append({"fecha_pub": w.get("publication_date") or "",
-                         "fuente": "OpenAlex/" + fuente, "titulo": titulo,
-                         "snippet": abstract[:220], "url": url, "query": f"openalex:{q}",
-                         "score": s, "temas": ";".join(cats), "alerta_ruido": alert})
+            doc_tipo = TIPOS_DOC.get((w.get("type") or "").lower(), "")
+            pdf = _pdf_url(w, loc)
+            if pdf == url:
+                pdf = ""
+            row = {
+                "fecha_pub": w.get("publication_date") or "",
+                "fuente": "OpenAlex/" + fuente,
+                "titulo": titulo,
+                "snippet": abstract[:220],
+                "url": url,
+                "query": f"openalex:{q}",
+                "score": s,
+                "temas": ";".join(cats),
+                "alerta_ruido": alert,
+            }
+            if doc_tipo:
+                row["doc_tipo"] = doc_tipo
+            if pdf:
+                row["pdf_url"] = pdf
+            if not ancla_visible:
+                row["match_fulltext"] = True
+            rows.append(row)
     rows.sort(key=lambda r: -r["score"])
     return rows
 
