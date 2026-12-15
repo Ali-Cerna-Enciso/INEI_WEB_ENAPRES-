@@ -1,10 +1,12 @@
-"""Repositorios académicos abiertos: LA Referencia (ALICIA Perú) y OpenAIRE."""
+"""Repositorios académicos abiertos: LA Referencia (ALICIA Perú), OpenAIRE y
+repositorios universitarios peruanos DSpace 7 (búsqueda en texto completo)."""
 import json
 import os
 import re
 import sys
 import time
 import urllib.parse
+from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from filtro import (alerta_titulo, clean_html, guardar_csv, hoy_lima,
@@ -24,6 +26,37 @@ FORMATOS_LAREF = {
     "book": "Libro",
     "bookpart": "Capítulo",
     "conferenceobject": "Ponencia",
+}
+
+# DSpace 7 indexa el texto completo de los PDF; LA Referencia solo cosecha metadatos
+# (2026-12-15: 4 resultados ENAPRES en LA Referencia vs 167 en estos repositorios).
+DSPACE_PE = {
+    "UPC": "repositorioacademico.upc.edu.pe",
+    "UPCH": "repositorio.upch.edu.pe",
+    "USIL": "repositorio.usil.edu.pe",
+    "UNFV": "repositorio.unfv.edu.pe",
+    "UNCP": "repositorio.uncp.edu.pe",
+    "UNSAAC": "repositorio.unsaac.edu.pe",
+    "UNSA": "repositorio.unsa.edu.pe",
+    "UPeU": "repositorio.upeu.edu.pe",
+    "UNC": "repositorio.unc.edu.pe",
+    "UNI": "repositorio.uni.edu.pe",
+    "PUCP": "repositorio.pucp.edu.pe",
+    "UCSM": "repositorio.ucsm.edu.pe",
+    "UARM": "repositorio.uarm.edu.pe",
+    "ESAN": "repositorio.esan.edu.pe",
+    "UNJBG": "repositorio.unjbg.edu.pe",
+    "UNAP": "repositorio.unap.edu.pe",
+    "UNAS": "repositorio.unas.edu.pe",
+}
+
+# El WAF de UPC responde 403 a un UA de navegador sin JS; uno de bot honesto pasa.
+HEADERS_DSPACE = {"Accept": "application/json", "User-Agent": "Mozilla/5.0 monitoreo-enapres"}
+
+TIPOS_DSPACE = {
+    "c_7a1f": "Tesis", "c_bdcc": "Tesis", "c_db06": "Tesis", "c_46ec": "Tesis",
+    "thesis": "Tesis", "c_6501": "Artículo", "article": "Artículo",
+    "c_93fc": "Informe", "report": "Informe", "c_2f33": "Libro", "book": "Libro",
 }
 
 PISTAS_PE = ("peru", "inei", "lima", "arequipa", "cusco", "piura", "trujillo",
@@ -238,11 +271,88 @@ def _recolectar_lareferencia(anio, ancla, temas, excl):
     return rows
 
 
+def _md(md, campo):
+    return [clean_html(v.get("value") or "") for v in md.get(campo) or []]
+
+
+def _tipo_dspace(md):
+    for t in _md(md, "dc.type"):
+        clave = t.rstrip("/").rsplit("/", 1)[-1].lower()
+        for k, v in TIPOS_DSPACE.items():
+            if k in clave:
+                return v
+    return ""
+
+
+def _buscar_dspace(sigla, host):
+    url_api = (f"https://{host}/server/api/discover/search/objects?"
+               + urllib.parse.urlencode({"query": "ENAPRES", "size": "40",
+                                         "sort": "dc.date.accessioned,DESC"}))
+    try:
+        data = json.loads(request(url_api, timeout=30, headers=HEADERS_DSPACE)
+                          .decode("utf-8", "replace"))
+    except Exception as e:
+        print(f"[AVISO] dspace {sigla} falló: {e}")
+        return sigla, host, []
+    so = (data.get("_embedded") or {}).get("searchResult") or {}
+    objs = (so.get("_embedded") or {}).get("objects") or []
+    return sigla, host, [((o.get("_embedded") or {}).get("indexableObject") or {}) for o in objs]
+
+
+def _recolectar_dspace(anio, ancla, temas, excl):
+    """Fecha = ingreso al repositorio (cuándo aparece la mención), siempre que el
+    trabajo sea del año o del anterior: evita contar digitalizaciones de tesis antiguas."""
+    with ThreadPoolExecutor(8) as ex:
+        resultados = list(ex.map(lambda kv: _buscar_dspace(*kv), DSPACE_PE.items()))
+    rows = []
+    for sigla, host, items in resultados:
+        for it in items:
+            md = it.get("metadata") or {}
+            ingreso = parse_fecha((_md(md, "dc.date.accessioned") or [""])[0][:10])
+            emitido = (_md(md, "dc.date.issued") or [""])[0][:4]
+            if not ingreso or ingreso.year != anio:
+                continue
+            if not emitido.isdigit() or int(emitido) < anio - 1:
+                continue
+            titulo = (_md(md, "dc.title") or [it.get("name") or ""])[0]
+            resumen = " ".join(_md(md, "dc.description.abstract"))
+            materias = " ".join(_md(md, "dc.subject"))
+            url = next((u for u in _md(md, "dc.identifier.uri") if u.startswith("http")),
+                       f"https://{host}/items/{it.get('uuid', '')}")
+            if not titulo or not it.get("uuid"):
+                continue
+            nt, nd = norm(titulo), norm(f"{resumen} {materias}")
+            ancla_visible = any(a in nt or a in nd for a in ancla)
+            r = score(nt, nd + " enapres", ancla, temas, excl)
+            if r is None:
+                continue
+            s, cats, veto = r
+            row = {
+                "fecha_pub": ingreso.isoformat(),
+                "fuente": f"Repositorio {sigla}",
+                "titulo": titulo,
+                "snippet": resumen[:220],
+                "url": url,
+                "query": f"dspace:{sigla}:ENAPRES",
+                "score": s,
+                "temas": ";".join(cats),
+                "alerta_ruido": ";".join(x for x in (veto, alerta_titulo(nt)) if x),
+            }
+            doc_tipo = _tipo_dspace(md)
+            if doc_tipo:
+                row["doc_tipo"] = doc_tipo
+            if not ancla_visible:
+                row["match_fulltext"] = True
+            rows.append(row)
+    return rows
+
+
 def recolectar():
     ancla, temas, excl = load_taxonomy()
     anio = hoy_lima().year
     rows = _recolectar_openaire(anio, ancla, temas, excl)
     rows.extend(_recolectar_lareferencia(anio, ancla, temas, excl))
+    rows.extend(_recolectar_dspace(anio, ancla, temas, excl))
     rows.sort(key=lambda r: (r["fecha_pub"], r["score"]), reverse=True)
     return rows
 
@@ -250,8 +360,8 @@ def recolectar():
 def main():
     rows = recolectar()
     out = guardar_csv("repositorios", rows)
-    print(f"OK {len(rows)} trabajos en repositorios (OpenAIRE + LA Referencia) -> {out}")
-    for r in rows[:12]:
+    print(f"OK {len(rows)} trabajos en repositorios (OpenAIRE + LA Referencia + DSpace) -> {out}")
+    for r in rows[:40]:
         tipo = f"[{r['doc_tipo']}] " if r.get("doc_tipo") else ""
         print(f"  [{r['score']}] {r['fecha_pub']} {r['fuente'][:35]} | {tipo}{r['titulo'][:75]}")
 
