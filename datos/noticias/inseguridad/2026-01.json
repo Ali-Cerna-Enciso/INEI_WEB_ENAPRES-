@@ -1,6 +1,6 @@
 {
   "mes": "2026-01",
-  "actualizado": "2026-12-11 16:34",
+  "actualizado": "2026-12-15 07:00",
   "items": [
     {
       "id": "8e0e04fef25e5005",
@@ -3146,6 +3146,29 @@
       "agregado": "2026-11-15 07:26"
     },
     {
+      "id": "0e516f7b420c79bf",
+      "url": "https://www.dw.com/es/per%C3%BA-reglamenta-ley-para-luchar-contra-extorsi%C3%B3n-y-sicariato/a-75557455",
+      "url_canon": "https://www.dw.com/es/per%C3%BA-reglamenta-ley-para-luchar-contra-extorsi%C3%B3n-y-sicariato/a-75557455",
+      "titulo": "Perú reglamenta ley para luchar contra extorsión y sicariato",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-01-18",
+      "fecha_hecho": null,
+      "snippet": "El Gobierno de Transición de Perú, que preside José Jerí, aprobó este domingo (18.01.2026) el reglamento de la nueva ley contra los delitos de extorsión y sicariato con lo que, aseguró, el Estado ...",
+      "temas": [
+        "Extorsión",
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [],
+      "score": 5,
+      "query": "bing:sicariato Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-15 07:00"
+    },
+    {
       "id": "1391b97cea79dc3c",
       "url": "https://www.telesurtv.net/peru-aprueba-ley-extorsion-sicariato/",
       "url_canon": "https://www.telesurtv.net/peru-aprueba-ley-extorsion-sicariato",
@@ -5843,5 +5866,5 @@
       "descartar": false
     }
   ],
-  "n": 259
+  "n": 260
 }
