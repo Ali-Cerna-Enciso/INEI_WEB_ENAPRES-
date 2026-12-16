@@ -1,6 +1,6 @@
 {
   "mes": "2026-04",
-  "actualizado": "2026-12-14 00:41",
+  "actualizado": "2026-12-15 19:53",
   "items": [
     {
       "id": "0cac60cdfebbc9e7",
@@ -1668,6 +1668,30 @@
       "agregado": "2026-09-18 12:28",
       "tipo_fuente": "Noticias/reportes",
       "descartar": false
+    },
+    {
+      "id": "94fb2984b6e0c5c0",
+      "url": "https://elcomercio.pe/peru/la-libertad/trujillo-condenan-a-30-anos-a-integrantes-de-los-pulpos-por-secuestro-de-estudiante-ultimas-noticia/",
+      "url_canon": "https://elcomercio.pe/peru/la-libertad/trujillo-condenan-a-30-anos-a-integrantes-de-los-pulpos-por-secuestro-de-estudiante-ultimas-noticia",
+      "titulo": "Trujillo: condenan a 30 años a integrantes de ‘Los Pulpos’ por secuestro de estudiante",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-04-22",
+      "fecha_hecho": null,
+      "snippet": "El Poder Judicial dio un duro golpe a la criminalidad en Trujillo al condenar a miembros de la organización criminal ‘Los Pulpos’ por el secuestro de una estudiante. El Tercer Juzgado Penal Colegiado ...",
+      "temas": [
+        "Secuestro"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Trujillo"
+      ],
+      "score": 2,
+      "query": "bing:\"Los Pulpos\" Trujillo",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-15 19:53"
     },
     {
       "id": "ce1cc1b8e10c2e29",
@@ -5197,5 +5221,5 @@
       "descartar": false
     }
   ],
-  "n": 228
+  "n": 229
 }

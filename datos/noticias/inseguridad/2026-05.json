@@ -1,6 +1,6 @@
 {
   "mes": "2026-05",
-  "actualizado": "2026-12-11 16:34",
+  "actualizado": "2026-12-15 19:53",
   "items": [
     {
       "id": "afe3597b96dcb38e",
@@ -1584,6 +1584,30 @@
       "agregado": "2026-09-18 12:28",
       "tipo_fuente": "Noticias/reportes",
       "descartar": false
+    },
+    {
+      "id": "0f8ef0437c10bbd0",
+      "url": "https://www.laprensa.hn/honduras/honduras-laceiba-masacre-rigores-policia-conflictoagrario-investigacion-operativos-GL30801474",
+      "url_canon": "https://www.laprensa.hn/honduras/honduras-laceiba-masacre-rigores-policia-conflictoagrario-investigacion-operativos-GL30801474",
+      "titulo": "Evalúan hotel incautado en Colón para albergar policías que investigan masacre",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-05-25",
+      "fecha_hecho": null,
+      "snippet": "En el marco de un plan para dar con los responsables de la masacre en la comunidad de Rigores en Trujillo, Colón, los altos mandos policiales, inspeccionaron el edificio donde funcionaba el hotel ...",
+      "temas": [
+        "Homicidio / sicariato"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Trujillo"
+      ],
+      "score": 3,
+      "query": "bing:\"masacre\" Trujillo",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-15 19:53"
     },
     {
       "id": "a9a2cf2052d9dc3e",
@@ -7147,5 +7171,5 @@
       "descartar": false
     }
   ],
-  "n": 316
+  "n": 317
 }
