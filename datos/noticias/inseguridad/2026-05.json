@@ -1,6 +1,6 @@
 {
   "mes": "2026-05",
-  "actualizado": "2026-12-15 19:53",
+  "actualizado": "2026-12-16 10:46",
   "items": [
     {
       "id": "afe3597b96dcb38e",
@@ -6619,6 +6619,30 @@
       "descartar": false
     },
     {
+      "id": "77cfea962f0b276c",
+      "url": "https://www.infobae.com/video/peru/robo-en-vivo-asaltan-tienda-de-celulares-durante-transmision-por-tiktok-en-chimbote/B2pjGPVF/",
+      "url_canon": "https://www.infobae.com/video/peru/robo-en-vivo-asaltan-tienda-de-celulares-durante-transmision-por-tiktok-en-chimbote/B2pjGPVF",
+      "titulo": "Robo en vivo: Asaltan tienda de celulares durante transmisión por TikTok en Chimbote",
+      "fuente": "bing",
+      "tipo_fuente": "Noticias/reportes",
+      "colector": "bing",
+      "fecha_pub": "2026-05-03",
+      "fecha_hecho": null,
+      "snippet": "Una trabajadora de una tienda de celulares en Nuevo Chimbote fue víctima de un asalto a mano armada mientras realizaba una transmisión en vivo por TikTok para promocionar sus productos. El video captó ...",
+      "temas": [
+        "Asalto a mano armada"
+      ],
+      "descartar": false,
+      "ubigeo": [
+        "Chimbote"
+      ],
+      "score": 3,
+      "query": "bing:\"mano armada\" Perú",
+      "area": "inseguridad",
+      "cluster_id": null,
+      "agregado": "2026-12-16 10:46"
+    },
+    {
       "id": "d26203f87a009e64",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLUtCOXh5LVROaTZzdnJkLUFfbWlpemF1MXc3MXk2OTNBdGlaMjR3WjdDYWdpZWtBZUhkVEFKVVBrcEUweGVPTEUyR29Jc0xIeVJjekVPVFpmNlZQZFVRS2tMWFV4TkhWdEVLRzBXODJEUVV2eDdXc0tIaVlKZ25CMXlrbXIwODhTR21BYmsxNA?oc=5",
       "url_canon": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLUtCOXh5LVROaTZzdnJkLUFfbWlpemF1MXc3MXk2OTNBdGlaMjR3WjdDYWdpZWtBZUhkVEFKVVBrcEUweGVPTEUyR29Jc0xIeVJjekVPVFpmNlZQZFVRS2tMWFV4TkhWdEVLRzBXODJEUVV2eDdXc0tIaVlKZ25CMXlrbXIwODhTR21BYmsxNA",
@@ -7171,5 +7195,5 @@
       "descartar": false
     }
   ],
-  "n": 317
+  "n": 318
 }
