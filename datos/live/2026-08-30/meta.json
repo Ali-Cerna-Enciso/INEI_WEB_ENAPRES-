@@ -1,7 +1,7 @@
 {
   "dia": "2026-08-30",
-  "actualizado": "2026-12-15 19:51",
-  "revisado": "2026-12-15 19:51",
+  "actualizado": "2026-12-16 01:02",
+  "revisado": "2026-12-16 01:02",
   "n": 6,
   "n_del_dia": 6,
   "n_nuevo": 4,
@@ -19,8 +19,8 @@
       "ok": true
     },
     "medios": {
-      "n": 23,
-      "crudo": 23,
+      "n": 24,
+      "crudo": 24,
       "error": "",
       "ok": true
     },
@@ -55,8 +55,20 @@
       "ok": true
     },
     "academico": {
-      "n": 29,
-      "crudo": 29,
+      "n": 31,
+      "crudo": 31,
+      "error": "",
+      "ok": true
+    },
+    "gobpe_estado": {
+      "n": 13,
+      "crudo": 13,
+      "error": "",
+      "ok": true
+    },
+    "repositorios": {
+      "n": 23,
+      "crudo": 23,
       "error": "",
       "ok": true
     }

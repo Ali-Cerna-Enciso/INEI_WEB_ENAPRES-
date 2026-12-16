@@ -1,14 +1,74 @@
 {
   "dia": "2026-09-23",
-  "actualizado": "2026-12-15 17:57",
-  "revisado": "2026-12-15 17:57",
+  "actualizado": "2026-12-16 01:02",
+  "revisado": "2026-12-16 01:02",
   "n": 1,
   "n_del_dia": 1,
   "n_nuevo": 1,
   "colectores": {
     "repositorios": {
+      "n": 23,
+      "crudo": 23,
+      "error": "",
+      "ok": true
+    },
+    "oficial": {
+      "n": 9,
+      "crudo": 9,
+      "error": "",
+      "ok": true
+    },
+    "gobpe": {
+      "n": 9,
+      "crudo": 9,
+      "error": "",
+      "ok": true
+    },
+    "gobpe_estado": {
+      "n": 13,
+      "crudo": 13,
+      "error": "",
+      "ok": true
+    },
+    "medios": {
       "n": 24,
       "crudo": 24,
+      "error": "",
+      "ok": true
+    },
+    "gnews": {
+      "n": 3,
+      "crudo": 3,
+      "error": "",
+      "ok": true
+    },
+    "feeds": {
+      "n": 0,
+      "crudo": 0,
+      "error": "",
+      "ok": true
+    },
+    "youtube": {
+      "n": 0,
+      "crudo": 5,
+      "error": "",
+      "ok": true
+    },
+    "gdelt": {
+      "n": 0,
+      "crudo": 0,
+      "error": "",
+      "ok": true
+    },
+    "bing": {
+      "n": 2,
+      "crudo": 2,
+      "error": "",
+      "ok": true
+    },
+    "academico": {
+      "n": 31,
+      "crudo": 31,
       "error": "",
       "ok": true
     }
